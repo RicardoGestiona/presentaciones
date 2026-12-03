@@ -156,6 +156,8 @@
         }
 
         .cfg {
+            opacity: 0;
+            visibility: hidden;
             position: absolute;
             top: 20px;
             left: var(--x);
@@ -172,6 +174,8 @@
         }
 
         .cfg.visible {
+            opacity: 1;
+            visibility: visible;
             border-color: var(--color-primary);
             transition: opacity 0.5s ease, visibility 0s linear 0s, border-color 0.4s ease 1.9s;
         }
@@ -471,6 +475,20 @@
             transition-delay: 1.9s;
         }
 
+        /* Lienzos de las diapositivas 5–7: los pasos se encadenan solos al entrar en la diapositiva
+           (navigation.js marca la diapositiva actual con .is-current; el script del final añade .visible) */
+        .cfg-step:not(.cfg) {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+        }
+
+        .cfg-step:not(.cfg).visible {
+            opacity: 1;
+            visibility: visible;
+            transition: opacity 0.5s ease, visibility 0s linear 0s;
+        }
+
         @media (prefers-reduced-motion: reduce) {
             .cfg, .cfg *, .cfg *::after { transition-duration: 0s !important; transition-delay: 0s !important; animation: none !important; }
         }
@@ -560,6 +578,23 @@
         .synthetic-note i {
             color: var(--color-primary-light);
         }
+
+        /* 02 · Cierre: escalera de madurez data driven */
+        .stairs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: end; height: 400px; }
+        .stair {
+            display: flex; flex-direction: column; justify-content: flex-start;
+            height: var(--h); padding: 20px 22px;
+            border-radius: var(--radius-md) var(--radius-md) 0 0;
+            background: var(--color-bg-light); border-top: 4px solid var(--color-primary);
+        }
+        .stair-num { margin: 0 0 8px; font-size: 15px; font-weight: 700; letter-spacing: 1px; color: var(--color-primary-dark); }
+        .stair h3 { margin: 0 0 6px; font-size: 20px; line-height: 1.2; color: var(--color-text-dark); }
+        .stair p { margin: 0; font-size: 15px; line-height: 1.4; color: var(--color-text-muted); }
+        .stair--goal { background: var(--color-bg-dark); border-top-color: var(--color-primary-light); }
+        .stair--goal .stair-num { color: var(--color-primary-light); }
+        .stair--goal h3 { color: var(--color-white); }
+        .stair--goal p { color: var(--color-accent); }
+        .stairs-base { height: 4px; border-radius: 2px; background: var(--color-border); }
 
         /* ---------- 03 · Developers: esquemas de flujo estilo n8n ---------- */
         .flow-tags {
@@ -1305,28 +1340,28 @@
         </div>
     </section>
 
-    <!-- 5. ADMIN · Publica el trámite en la Sede electrónica — lienzo animado: cada clic configura un paso (Sede, trámites externos, tesauros y OVT; valores de ejemplo ilustrativos) -->
+    <!-- 5. ADMIN · Novedades sede electrónica — lienzo animado automático al entrar en la diapositiva (Sede, trámites externos, tesauros y OVT; valores de ejemplo ilustrativos) -->
     <section class="slide-container point-slide" aria-label="Novedades: Configuración en la Sede: carpeta ciudadana, documentación con condicionantes, tesauro Parcela e inmueble y Oficina Virtual Tributaria">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
-        <h2 class="slide-title">Publica el trámite en la Sede electrónica</h2>
+        <h2 class="slide-title">Novedades sede electrónica</h2>
         <div class="content-area">
-            <div class="cfg-canvas" role="img" aria-label="Configuración en la Sede: carpeta ciudadana, documentación con condicionantes, tesauro Parcela e inmueble y Oficina Virtual Tributaria">
+            <div class="cfg-canvas cfg-canvas--auto" role="img" aria-label="Configuración en la Sede: carpeta ciudadana, documentación con condicionantes, tesauro Parcela e inmueble y Oficina Virtual Tributaria">
                 <svg class="cfg-edges" viewBox="0 0 1152 372" width="1152" height="372" aria-hidden="true">
-                    <g class="phase phase--fade" data-phase="2">
+                    <g class="cfg-step" data-step="2">
                         <path id="a1-e1" class="flow-edge flow-edge--cross" d="M252 186 L300 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a1-e1"/></animateMotion></circle>
                     </g>
-                    <g class="phase phase--fade" data-phase="3">
+                    <g class="cfg-step" data-step="3">
                         <path id="a1-e2" class="flow-edge flow-edge--cross" d="M552 186 L600 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a1-e2"/></animateMotion></circle>
                     </g>
-                    <g class="phase phase--fade" data-phase="4">
+                    <g class="cfg-step" data-step="4">
                         <path id="a1-e3" class="flow-edge flow-edge--cross" d="M852 186 L900 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a1-e3"/></animateMotion></circle>
                     </g>
                 </svg>
-                <div class="cfg phase phase--fade" data-phase="1" style="--x: 0px;">
+                <div class="cfg cfg-step" data-step="1" style="--x: 0px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span><p class="cfg-title">Sede electrónica</p></div>
                     <p class="cfg-area">Sede</p>
@@ -1336,7 +1371,7 @@
                         <div class="cfg-switch">Visible para apoderados<span class="cfg-toggle" style="--d: 1.3s;"></span></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="2" style="--x: 300px;">
+                <div class="cfg cfg-step" data-step="2" style="--x: 300px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-file-circle-check" aria-hidden="true"></i></span><p class="cfg-title">Documentación de trámite externo</p></div>
                     <p class="cfg-area">Trámites externos</p>
@@ -1345,7 +1380,7 @@
                         <div><p class=cfg-label>Documento a aportar</p><div class="cfg-chips"><span class="cfg-chip cfg-chip--result" style="--d: 1.8s;"><i class="fa-solid fa-check" aria-hidden="true"></i> Aportar proyecto técnico</span></div></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="3" style="--x: 600px;">
+                <div class="cfg cfg-step" data-step="3" style="--x: 600px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></span><p class="cfg-title">Tesauro «Parcela e inmueble»</p></div>
                     <p class="cfg-area">Tesauros</p>
@@ -1355,7 +1390,7 @@
                         <div><p class="cfg-label">Vista previa en el formulario</p><div class="cfg-input"><span class="cfg-type" style="--d: 1.4s;">Calle Mayor, 1</span></div></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="4" style="--x: 900px;">
+                <div class="cfg cfg-step" data-step="4" style="--x: 900px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span><p class="cfg-title">Oficina Virtual Tributaria</p></div>
                     <p class="cfg-area">Sede · Ingresos</p>
@@ -1368,28 +1403,28 @@
         </div>
     </section>
 
-    <!-- 6. ADMIN · Diseña el circuito de resolución — lienzo animado: cada clic configura un paso (circuitos de resolución, ICIO, liquidación y permisos; firmantes de ejemplo) -->
+    <!-- 6. ADMIN · Novedades módulo de gestión de ingresos — lienzo animado automático al entrar en la diapositiva (circuitos de resolución, ICIO, liquidación y permisos; firmantes de ejemplo) -->
     <section class="slide-container point-slide" aria-label="Novedades: Configuración del circuito de resolución: cálculo del ICIO, estados de la liquidación, circuito de firma y permisos de recaudación">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
-        <h2 class="slide-title">Diseña el circuito de resolución</h2>
+        <h2 class="slide-title">Novedades módulo de gestión de ingresos</h2>
         <div class="content-area">
-            <div class="cfg-canvas" role="img" aria-label="Configuración del circuito de resolución: cálculo del ICIO, estados de la liquidación, circuito de firma y permisos de recaudación">
+            <div class="cfg-canvas cfg-canvas--auto" role="img" aria-label="Configuración del circuito de resolución: cálculo del ICIO, estados de la liquidación, circuito de firma y permisos de recaudación">
                 <svg class="cfg-edges" viewBox="0 0 1152 372" width="1152" height="372" aria-hidden="true">
-                    <g class="phase phase--fade" data-phase="2">
+                    <g class="cfg-step" data-step="2">
                         <path id="a2-e1" class="flow-edge flow-edge--cross" d="M252 186 L300 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a2-e1"/></animateMotion></circle>
                     </g>
-                    <g class="phase phase--fade" data-phase="3">
+                    <g class="cfg-step" data-step="3">
                         <path id="a2-e2" class="flow-edge flow-edge--cross" d="M552 186 L600 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a2-e2"/></animateMotion></circle>
                     </g>
-                    <g class="phase phase--fade" data-phase="4">
+                    <g class="cfg-step" data-step="4">
                         <path id="a2-e3" class="flow-edge flow-edge--cross" d="M852 186 L900 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a2-e3"/></animateMotion></circle>
                     </g>
                 </svg>
-                <div class="cfg phase phase--fade" data-phase="1" style="--x: 0px;">
+                <div class="cfg cfg-step" data-step="1" style="--x: 0px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></span><p class="cfg-title">Autoliquidación del ICIO</p></div>
                     <p class="cfg-area">Ingresos</p>
@@ -1399,7 +1434,7 @@
                         <div class="cfg-switch">Liquidación definitiva<span class="cfg-toggle" style="--d: 1.4s;"></span></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="2" style="--x: 300px;">
+                <div class="cfg cfg-step" data-step="2" style="--x: 300px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><p class="cfg-title">Estados de la liquidación</p></div>
                     <p class="cfg-area">Tramitación</p>
@@ -1408,7 +1443,7 @@
                         <div class="cfg-switch">Búsqueda avanzada<span class="cfg-toggle" style="--d: 1.6s;"></span></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="3" style="--x: 600px;">
+                <div class="cfg cfg-step" data-step="3" style="--x: 600px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></span><p class="cfg-title">Circuito de firma</p></div>
                     <p class="cfg-area">Circuitos de resolución</p>
@@ -1417,7 +1452,7 @@
                         <div><p class="cfg-label">Documento resultante</p><div class="cfg-input"><span class="cfg-type" style="--d: 1.5s;">Resolución firmada</span></div></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="4" style="--x: 900px;">
+                <div class="cfg cfg-step" data-step="4" style="--x: 900px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></span><p class="cfg-title">Permisos de Recaudación</p></div>
                     <p class="cfg-area">Permisos</p>
@@ -1431,28 +1466,20 @@
         </div>
     </section>
 
-    <!-- 7. ADMIN · Notifica y conecta con sistemas externos — lienzo animado: cada clic configura un paso (notificaciones y operaciones externas; textos de ejemplo) -->
-    <section class="slide-container point-slide" aria-label="Novedades: Configuración de notificaciones y operaciones externas: carta de pago unificada, remesas, remisión a ejecutiva e importación C60">
+    <!-- 7. ADMIN · Sistema de cobros — lienzo animado automático al entrar en la diapositiva (carta de pago e importación C60; textos de ejemplo) -->
+    <section class="slide-container point-slide" aria-label="Novedades: Configuración del sistema de cobros: notificación con carta de pago unificada e importación de ficheros C60">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
-        <h2 class="slide-title">Notifica y conecta con sistemas externos</h2>
+        <h2 class="slide-title">Sistema de cobros</h2>
         <div class="content-area">
-            <div class="cfg-canvas" role="img" aria-label="Configuración de notificaciones y operaciones externas: carta de pago unificada, remesas, remisión a ejecutiva e importación C60">
+            <div class="cfg-canvas cfg-canvas--auto" role="img" aria-label="Configuración del sistema de cobros: notificación con carta de pago unificada e importación de ficheros C60">
                 <svg class="cfg-edges" viewBox="0 0 1152 372" width="1152" height="372" aria-hidden="true">
-                    <g class="phase phase--fade" data-phase="2">
-                        <path id="a3-e1" class="flow-edge flow-edge--cross" d="M252 186 L300 186"/>
+                    <g class="cfg-step" data-step="2">
+                        <path id="a3-e1" class="flow-edge flow-edge--cross" d="M502 186 L650 186"/>
                         <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a3-e1"/></animateMotion></circle>
                     </g>
-                    <g class="phase phase--fade" data-phase="3">
-                        <path id="a3-e2" class="flow-edge flow-edge--cross" d="M552 186 L600 186"/>
-                        <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a3-e2"/></animateMotion></circle>
-                    </g>
-                    <g class="phase phase--fade" data-phase="4">
-                        <path id="a3-e3" class="flow-edge flow-edge--cross" d="M852 186 L900 186"/>
-                        <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#a3-e3"/></animateMotion></circle>
-                    </g>
                 </svg>
-                <div class="cfg phase phase--fade" data-phase="1" style="--x: 0px;">
+                <div class="cfg cfg-step" data-step="1" style="--x: 250px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></span><p class="cfg-title">Notificación y carta de pago</p></div>
                     <p class="cfg-area">Notificaciones</p>
@@ -1462,26 +1489,7 @@
                         <div><p class="cfg-label">Plazos de pago</p><div class="cfg-input"><span class="cfg-type" style="--d: 1.4s;">Periodo voluntario de pago</span></div></div>
                     </div>
                 </div>
-                <div class="cfg phase phase--fade" data-phase="2" style="--x: 300px;">
-                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
-                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span><p class="cfg-title">Remesa de notificaciones</p></div>
-                    <p class="cfg-area">Notificaciones</p>
-                    <div class="cfg-body">
-                        <div><p class="cfg-label">Emisión de la remesa</p><div class="cfg-bar" style="--d: 0.4s;"></div></div>
-                        <div><p class=cfg-label>Estados de recepción</p><div class="cfg-chips"><span class="cfg-chip cfg-chip--result" style="--d: 1.3s;">Acusado</span><span class="cfg-chip" style="--d: 1.5s;">Rechazado</span><span class="cfg-chip" style="--d: 1.7s;">Expirado</span></div></div>
-                    </div>
-                </div>
-                <div class="cfg phase phase--fade" data-phase="3" style="--x: 600px;">
-                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
-                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span><p class="cfg-title">Operaciones externas</p></div>
-                    <p class="cfg-area">Reglada tributaria</p>
-                    <div class="cfg-body">
-                        <div class="cfg-send"><span class="cfg-send-box cfg-send-box--g">Gestiona</span><span class="cfg-send-arrow" style="--d: 0.6s;"></span><span class="cfg-send-box cfg-send-box--x">Recaudación externa</span></div>
-                        <div><p class="cfg-label">Operación</p><div class="cfg-select" style="--d: 0.9s;"><span class="cfg-ph">Seleccionar…</span><span class="cfg-val">Remisión en ejecutiva</span></div></div>
-                        <div class="cfg-switch">Condicionantes de la reglada<span class="cfg-toggle" style="--d: 1.4s;"></span></div>
-                    </div>
-                </div>
-                <div class="cfg phase phase--fade" data-phase="4" style="--x: 900px;">
+                <div class="cfg cfg-step" data-step="2" style="--x: 650px;">
                     <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
                     <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-file-import" aria-hidden="true"></i></span><p class="cfg-title">Importación de ficheros C60</p></div>
                     <p class="cfg-area">Recaudación</p>
@@ -1494,7 +1502,7 @@
         </div>
     </section>
 
-    <!-- 8. PUNTO 01 · ADMINISTRACIÓN AVANZADA: quién configura todo esto (12 = pasos configurados en las diapositivas 6–8) -->
+    <!-- 8. PUNTO 01 · ADMINISTRACIÓN AVANZADA: quién configura todo esto (10 = pantallas configuradas en las diapositivas 5–7) -->
     <section class="slide-container point-slide" aria-label="01 Administración avanzada: quién configura las novedades">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada de Gestiona</p>
@@ -1505,7 +1513,7 @@
                     <p class="who-answer phase phase--fade" data-phase="2">Personal <strong>certificado en Administración avanzada de Gestiona</strong>: capacitado para adaptar procedimientos, plantillas y circuitos a cada versión, sin esperar a terceros.</p>
                 </div>
                 <div class="who-stat phase phase--slide-right" data-phase="1">
-                    <p class="who-stat-value">12</p>
+                    <p class="who-stat-value">10</p>
                     <p class="who-stat-label">pantallas de configuración<br>en una sola versión</p>
                 </div>
             </div>
@@ -1522,12 +1530,75 @@
         </div>
     </section>
 
-    <!-- 10. PUNTO 02 · ANALÍTICA DE DATOS — animación real del cuadro de mando (de certificaciones-gestiona-2027.html).
+    <!-- 10. PUNTO 02 · ANALÍTICA — Introducción: configuración y elección de datasets para componer un cuadro de mando.
+         Medidas y dimensiones tomadas del cuadro de mando del GIF de la diapositiva siguiente. -->
+    <section class="slide-container point-slide" aria-label="02 Analítica de Datos: configuración y elección de datasets">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">02 · Analítica de Datos</p>
+        <h2 class="slide-title">Un cuadro de mando empieza mucho antes del gráfico</h2>
+        <div class="content-area">
+            <div class="cfg-canvas" role="img" aria-label="Pasos para componer un cuadro de mando: elegir los datasets, definir medidas y dimensiones, configurar filtros y permisos, y componer los gráficos.">
+                <svg class="cfg-edges" viewBox="0 0 1152 372" width="1152" height="372" aria-hidden="true">
+                    <g class="phase phase--fade" data-phase="2">
+                        <path id="an-e1" class="flow-edge flow-edge--cross" d="M252 186 L300 186"/>
+                        <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#an-e1"/></animateMotion></circle>
+                    </g>
+                    <g class="phase phase--fade" data-phase="3">
+                        <path id="an-e2" class="flow-edge flow-edge--cross" d="M552 186 L600 186"/>
+                        <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#an-e2"/></animateMotion></circle>
+                    </g>
+                    <g class="phase phase--fade" data-phase="4">
+                        <path id="an-e3" class="flow-edge flow-edge--cross" d="M852 186 L900 186"/>
+                        <circle class="flow-packet" r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#an-e3"/></animateMotion></circle>
+                    </g>
+                </svg>
+                <div class="cfg phase phase--fade" data-phase="1" style="--x: 0px;">
+                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><p class="cfg-title">Elige los datasets</p></div>
+                    <p class="cfg-area">Fuentes de datos</p>
+                    <div class="cfg-body">
+                        <div><p class="cfg-label">Información disponible</p><div class="cfg-chips"><span class="cfg-chip" style="--d: 0.4s;"><i class="fa-solid fa-check" aria-hidden="true"></i> Liquidaciones</span><span class="cfg-chip" style="--d: 0.7s;"><i class="fa-solid fa-check" aria-hidden="true"></i> Recaudación</span><span class="cfg-chip" style="--d: 1.0s;"><i class="fa-solid fa-check" aria-hidden="true"></i> Terceros</span><span class="cfg-chip" style="--d: 1.2s;">Registro</span><span class="cfg-chip" style="--d: 1.3s;">Expedientes</span></div></div>
+                        <div><p class="cfg-label">Periodo</p><div class="cfg-select" style="--d: 1.5s;"><span class="cfg-ph">Seleccionar…</span><span class="cfg-val">Ejercicios 2024–2026</span></div></div>
+                    </div>
+                </div>
+                <div class="cfg phase phase--fade" data-phase="2" style="--x: 300px;">
+                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i></span><p class="cfg-title">Define medidas y dimensiones</p></div>
+                    <p class="cfg-area">Modelo</p>
+                    <div class="cfg-body">
+                        <div><p class="cfg-label">Medidas</p><div class="cfg-chips"><span class="cfg-chip cfg-chip--result" style="--d: 0.4s;">Importe a cobrar</span><span class="cfg-chip cfg-chip--result" style="--d: 0.6s;">Recaudado</span><span class="cfg-chip cfg-chip--result" style="--d: 0.8s;">N.º actos</span></div></div>
+                        <div><p class="cfg-label">Dimensiones</p><div class="cfg-chips"><span class="cfg-chip" style="--d: 1.1s;">Tasa</span><span class="cfg-chip" style="--d: 1.3s;">Clasificación económica</span><span class="cfg-chip" style="--d: 1.5s;">Estado del pago</span><span class="cfg-chip" style="--d: 1.7s;">Fecha del acto</span></div></div>
+                    </div>
+                </div>
+                <div class="cfg phase phase--fade" data-phase="3" style="--x: 600px;">
+                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-filter" aria-hidden="true"></i></span><p class="cfg-title">Configura filtros y permisos</p></div>
+                    <p class="cfg-area">Gobierno del dato</p>
+                    <div class="cfg-body">
+                        <div><p class="cfg-label">Filtro por defecto</p><div class="cfg-select" style="--d: 0.5s;"><span class="cfg-ph">Seleccionar…</span><span class="cfg-val">Tasa · Todas</span></div></div>
+                        <div class="cfg-switch">Exenciones y bonificaciones<span class="cfg-toggle" style="--d: 0.9s;"></span></div>
+                        <div class="cfg-switch">Visible para Tesorería<span class="cfg-toggle" style="--d: 1.3s;"></span></div>
+                        <div class="cfg-switch">Visible para Intervención<span class="cfg-toggle" style="--d: 1.6s;"></span></div>
+                    </div>
+                </div>
+                <div class="cfg phase phase--fade" data-phase="4" style="--x: 900px;">
+                    <span class="cfg-done" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                    <div class="cfg-head"><span class="cfg-icon"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i></span><p class="cfg-title">Compón el cuadro de mando</p></div>
+                    <p class="cfg-area">Visualización</p>
+                    <div class="cfg-body">
+                        <div><p class="cfg-label">Gráficos</p><div class="cfg-chips"><span class="cfg-chip" style="--d: 0.4s;"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Indicadores clave</span><span class="cfg-chip" style="--d: 0.7s;"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Distribución por tasa</span><span class="cfg-chip" style="--d: 1.0s;"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Importe por clasificación</span><span class="cfg-chip" style="--d: 1.3s;"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Evolución temporal</span><span class="cfg-chip cfg-chip--result" style="--d: 1.6s;"><i class="fa-solid fa-table" aria-hidden="true"></i> Tabla de control</span></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. PUNTO 02 · ANALÍTICA DE DATOS — animación real del cuadro de mando (de certificaciones-gestiona-2027.html).
          Datos sintéticos de demostración (confirmado por Ricardo, 2026-12-03). -->
     <section class="slide-container point-slide" aria-label="02 Analítica de Datos: cuadro de mando tributario">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">02 · Analítica de Datos</p>
-        <h2 class="slide-title">Configura y explota la analítica de datos de Gestiona</h2>
+        <h2 class="slide-title">Así se ve: cuadro de mando tributario</h2>
         <div class="content-area">
             <figure class="analitica-media">
                 <img src="img/analitica-cuadro-mando.gif" alt="Cuadro de mando tributario en Gestiona: importes por tasa y por clasificación económica, recaudado, bonificado y pendiente de cobro, evolución de autoliquidaciones y liquidaciones, y tabla de control filtrable.">
@@ -1536,7 +1607,39 @@
         </div>
     </section>
 
-    <!-- 11. SEPARADOR 03 · Gestiona for Developers -->
+    <!-- 12. PUNTO 02 · ANALÍTICA — Cierre: estrategia data driven de la entidad -->
+    <section class="slide-container point-slide" aria-label="02 Analítica de Datos: hacia una entidad data driven">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">02 · Analítica de Datos</p>
+        <h2 class="slide-title">Hacia una entidad que decide con datos</h2>
+        <div class="content-area">
+            <div class="stairs">
+                <div class="stair phase" data-phase="1" style="--h: 190px;">
+                    <p class="stair-num">01</p>
+                    <h3>Datos dispersos</h3>
+                    <p>Cada área consulta sus propios listados</p>
+                </div>
+                <div class="stair phase" data-phase="2" style="--h: 260px;">
+                    <p class="stair-num">02</p>
+                    <h3>Cuadros de mando por área</h3>
+                    <p>Ingresos, Tesorería o Registro miden su actividad</p>
+                </div>
+                <div class="stair phase" data-phase="3" style="--h: 330px;">
+                    <p class="stair-num">03</p>
+                    <h3>Indicadores compartidos</h3>
+                    <p>Objetivos comunes con seguimiento periódico</p>
+                </div>
+                <div class="stair stair--goal phase" data-phase="4" style="--h: 400px;">
+                    <p class="stair-num">04</p>
+                    <h3>Estrategia data driven</h3>
+                    <p>Planificación, recaudación y servicio guiados por indicadores</p>
+                </div>
+            </div>
+            <div class="stairs-base" aria-hidden="true"></div>
+        </div>
+    </section>
+
+    <!-- 13. SEPARADOR 03 · Gestiona for Developers -->
     <section class="slide-container" aria-label="Separador 03: Gestiona for Developers">
         <div class="section-title-layout">
             <p class="divider-num" aria-hidden="true">03</p>
@@ -1546,7 +1649,7 @@
         </div>
     </section>
 
-    <!-- 12. PUNTO 03 · DEVELOPERS — Mensaje 1: integración con el módulo de registro
+    <!-- 14. PUNTO 03 · DEVELOPERS — Mensaje 1: integración con el módulo de registro
          Lienzo 1152 × 345. Franja Gestiona 0–170 (nodos top 46, conector y = 80); franja externa 180–345 (nodos top 226, conector y = 260). -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: integración con el módulo de registro">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
@@ -1596,8 +1699,8 @@
         </div>
     </section>
 
-    <!-- 13. PUNTO 03 · DEVELOPERS — Mensaje 2: recepción de documentación externa (firma y remesas)
-         Misma geometría que la diapositiva 12. -->
+    <!-- 15. PUNTO 03 · DEVELOPERS — Mensaje 2: recepción de documentación externa (firma y remesas)
+         Misma geometría que la diapositiva 14. -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: recepción de documentación externa">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">03 · Gestiona for Developers</p>
@@ -1660,7 +1763,7 @@
         </div>
     </section>
 
-    <!-- 14. PUNTO 03 · DEVELOPERS — Mensaje 3: consulta a sistemas externos para la tramitación reglada
+    <!-- 16. PUNTO 03 · DEVELOPERS — Mensaje 3: consulta a sistemas externos para la tramitación reglada
          Lienzo 1152 × 345. Franja Gestiona 0–200: fila central top 66 (conector y = 100), IF con salidas y = 81 / 109,
          rama true top 8 (y = 42), rama false top 124 (y = 158). Franja externa 210–345: nodo top 236 (y = 270). -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: consulta a sistemas externos">
@@ -1731,7 +1834,7 @@
         </div>
     </section>
 
-    <!-- 15. LA IA LLEGA A GESTIONA (ia_gestiona.pptx): elemento transversal que potencia las tres certificaciones; común a todos los seminarios.
+    <!-- 17. LA IA LLEGA A GESTIONA (ia_gestiona.pptx): elemento transversal que potencia las tres certificaciones; común a todos los seminarios.
          Imagen compartida en ../assets/img/ia-gestiona-search.jpg para reutilizarla en otras presentaciones. -->
     <section class="slide-container ia-slide" aria-label="La IA llega a Gestiona: potenciador transversal de las tres certificaciones">
         <img class="ia-photo" src="../assets/img/ia-gestiona-search.jpg" alt="" aria-hidden="true">
@@ -1749,7 +1852,7 @@
         </div>
     </section>
 
-    <!-- 16. CAMINO A LA CERTIFICACIÓN: carretera con cuatro hitos y meta.
+    <!-- 18. CAMINO A LA CERTIFICACIÓN: carretera con cuatro hitos y meta.
          Lienzo 1152 × 420. Hitos: 1 (130,300) · 2 (380,160) · 3 (630,300) · 4 (880,160) · meta (1050,250). -->
     <section class="slide-container" aria-label="Así es tu camino a la certificación">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
@@ -1805,7 +1908,7 @@
         </div>
     </section>
 
-    <!-- 17. CIERRE: llamada a la acción con QR + contacto de la ponente (info_ponente.pptx, diapositivas 1 y 3)
+    <!-- 19. CIERRE: llamada a la acción con QR + contacto de la ponente (info_ponente.pptx, diapositivas 1 y 3)
          El QR original apunta a https://scanned.page/woEYt7 (acortador del generador de QR). -->
     <section class="slide-container" aria-label="Cierre: inscripción y contacto">
         <div class="section-title-layout">
@@ -1836,5 +1939,35 @@
 
 </main>
 <script src="../assets/js/navigation.js"></script>
+<script>
+    // Lienzos automáticos (diapositivas 5–7): encadena los pasos sin clic al entrar en la diapositiva.
+    (function () {
+        var STEP_MS = 1700;
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        document.querySelectorAll(".cfg-canvas--auto").forEach(function (canvas) {
+            var slide = canvas.closest(".slide-container");
+            var steps = Array.from(canvas.querySelectorAll(".cfg-step"));
+            var timers = [];
+            function play() {
+                steps.forEach(function (el) {
+                    var delay = reduced ? 0 : (Number(el.dataset.step) - 1) * STEP_MS + 300;
+                    timers.push(setTimeout(function () { el.classList.add("visible"); }, delay));
+                });
+            }
+            function reset() {
+                timers.forEach(clearTimeout);
+                timers = [];
+                steps.forEach(function (el) { el.classList.remove("visible"); });
+            }
+            var wasCurrent = false;
+            new MutationObserver(function () {
+                var isCurrent = slide.classList.contains("is-current");
+                if (isCurrent === wasCurrent) return;
+                wasCurrent = isCurrent;
+                if (isCurrent) { play(); } else { reset(); }
+            }).observe(slide, { attributes: true, attributeFilter: ["class"] });
+        });
+    })();
+</script>
 </body>
 </html>
