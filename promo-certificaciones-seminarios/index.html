@@ -150,7 +150,7 @@
             color: var(--color-text-subtle);
         }
 
-        /* 02 · Analiza */
+        /* 02 · Analítica de Datos */
         .analiza-tiles .tile {
             padding: 22px 26px;
         }
@@ -477,6 +477,17 @@
             color: var(--color-accent);
         }
 
+        /* Verde menta de Gestiona (#5fffdf, --color-accent del :root). La marca gestiona-avanza
+           redefine --color-accent a cian, así que se fija como token local del deck. */
+        .hook-text {
+            --color-highlight: #5fffdf;
+        }
+
+        .hook-highlight {
+            font-weight: 700;
+            color: var(--color-highlight);
+        }
+
         .journey-steps {
             width: 1100px;
             margin-left: auto;
@@ -644,7 +655,7 @@
             <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="" aria-hidden="true">
             <h2>Lo que has visto hoy es solo el principio</h2>
             <hr aria-hidden="true">
-            <p class="hook-text">Las certificaciones Gestiona Avanza convierten lo aprendido en este webinar en dominio real de la plataforma, con práctica guiada y acreditación oficial.</p>
+            <p class="hook-text">Las certificaciones Gestiona Avanza convierten lo aprendido en este webinar en <strong class="hook-highlight">dominio real de la plataforma</strong>, con práctica guiada y acreditación oficial.</p>
         </div>
     </section>
 
@@ -693,7 +704,7 @@
                 </div>
                 <div class="step-card phase" data-phase="2">
                     <div class="step-number">02</div>
-                    <h3>Analiza</h3>
+                    <h3>Analítica de Datos</h3>
                     <p>Gestiona el área con cuadros de mando</p>
                 </div>
                 <div class="step-card phase" data-phase="3">
@@ -732,11 +743,11 @@
         </div>
     </section>
 
-    <!-- 6. PUNTO 02 · ANALIZA
+    <!-- 6. PUNTO 02 · ANALÍTICA DE DATOS
          PROPUESTA de enfoque tributario redactada sin material de origen: pendiente de revisión. -->
-    <section class="slide-container point-slide" aria-label="02 Analiza en el ámbito tributario">
+    <section class="slide-container point-slide" aria-label="02 Analítica de Datos en el ámbito tributario">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
-        <p class="point-kicker">02 · Analiza</p>
+        <p class="point-kicker">02 · Analítica de Datos</p>
         <h2 class="slide-title">Convierte la actividad tributaria en cuadros de mando</h2>
         <p class="point-lead">Diseña tú los indicadores que necesita el área para decidir con datos.</p>
         <div class="content-area">
