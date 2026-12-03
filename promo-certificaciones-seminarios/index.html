@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificaciones Gestiona Avanza — Ámbito tributario</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/corporate.css">
+    <style>
+        /* ---------- Marca ---------- */
+        .cover-logo {
+            display: block;
+            width: 380px;
+            height: auto;
+            margin: -60px auto 72px;
+        }
+
+        .brand-isotipo {
+            position: absolute;
+            top: 28px;
+            right: 32px;
+            width: 36px;
+            height: auto;
+            z-index: 5;
+            pointer-events: none;
+        }
+
+        .dark-logo {
+            display: block;
+            width: 240px;
+            height: auto;
+            margin: 0 auto 36px;
+        }
+
+        /* ---------- Índice: tres itinerarios ---------- */
+        .points-steps {
+            width: 1100px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .points-steps .step-card {
+            padding: 28px 28px 24px;
+        }
+
+        .points-steps .step-card h3 {
+            margin: 0 0 8px;
+            font-size: 22px;
+            color: var(--color-white);
+        }
+
+        .points-steps .step-card p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.45;
+            color: var(--color-accent);
+        }
+
+        /* ---------- Cabecera de cada punto ---------- */
+        .point-kicker {
+            margin: 0 0 8px;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--color-primary-dark);
+        }
+
+        .point-slide .slide-title {
+            margin-bottom: 20px;
+        }
+
+        .point-lead {
+            margin: 0 0 20px;
+            font-size: 20px;
+            line-height: 1.45;
+            color: var(--color-text-muted);
+        }
+
+        /* 01 · Administración avanzada */
+        .admin-grid {
+            display: grid;
+            grid-template-columns: 420px 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .admin-grid .highlight-box p {
+            margin: 0;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .admin-grid h3 {
+            margin: 0 0 14px;
+            font-size: 18px;
+            color: var(--color-text-dark);
+        }
+
+        .admin-grid .bullet-list li {
+            font-size: 17px;
+            margin-bottom: 16px;
+        }
+
+        .point-audience {
+            margin: 24px 0 0;
+            font-size: 15px;
+            line-height: 1.5;
+            color: var(--color-text-subtle);
+        }
+
+        /* 02 · Analiza */
+        .analiza-tiles .tile {
+            padding: 22px 26px;
+        }
+
+        .analiza-tiles .tile h3 {
+            font-size: 19px;
+        }
+
+        .analiza-tiles .tile p {
+            font-size: 15px;
+        }
+
+        /* ---------- 03 · Developers: esquemas de flujo estilo n8n ---------- */
+        .flow-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: -6px 0 18px;
+        }
+
+        .flow-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: var(--color-primary-soft);
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--color-text-dark);
+        }
+
+        .flow-tag i {
+            color: var(--color-primary-dark);
+        }
+
+        /* Lienzo: rejilla de puntos como el editor de n8n. Coordenadas en px del propio lienzo. */
+        .flow {
+            --node: 68px;
+            position: relative;
+            width: 1152px;
+            height: var(--flow-h);
+            flex-shrink: 0;
+            border-radius: var(--radius-md);
+            background-color: var(--color-white);
+            background-image: radial-gradient(var(--color-border) 1.2px, transparent 1.2px);
+            background-size: 20px 20px;
+        }
+
+        /* Franjas: una por sistema */
+        .flow-lane {
+            position: absolute;
+            left: 0;
+            right: 0;
+            border-radius: var(--radius-md);
+        }
+
+        .flow-lane--gestiona {
+            top: 0;
+            height: var(--lane-g);
+            background: var(--color-primary-soft);
+            border: 1.5px dashed var(--color-primary);
+        }
+
+        .flow-lane--ext {
+            top: calc(var(--lane-g) + 10px);
+            bottom: 0;
+            border: 1.5px dashed var(--color-text-subtle);
+            overflow: hidden;
+        }
+
+        .flow-lane--ext::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: var(--color-bg-dark);
+            opacity: 0.04;
+        }
+
+        .flow-lane-label {
+            position: absolute;
+            top: 8px;
+            left: 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--color-white);
+        }
+
+        .flow-lane--gestiona .flow-lane-label { background: var(--color-primary-dark); }
+        .flow-lane--ext .flow-lane-label { background: var(--color-bg-dark); }
+
+        /* Conexiones */
+        .flow-edges {
+            position: absolute;
+            inset: 0;
+            overflow: visible;
+            pointer-events: none;
+        }
+
+        .flow-edge {
+            fill: none;
+            stroke: var(--color-text-subtle);
+            stroke-width: 2;
+            stroke-dasharray: 7 6;
+            animation: flow-dash 0.9s linear infinite;
+        }
+
+        .flow-edge--cross {
+            stroke: var(--color-primary-dark);
+            stroke-width: 2.5;
+        }
+
+        .flow-packet {
+            fill: var(--color-primary);
+        }
+
+        @keyframes flow-dash {
+            to { stroke-dashoffset: -13; }
+        }
+
+        .flow-edge-label {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            translate: -50% -50%;
+            padding: 3px 10px;
+            border-radius: 12px;
+            background: var(--color-white);
+            border: 1.5px solid var(--color-primary-dark);
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+            color: var(--color-primary-dark);
+        }
+
+        .flow-out-label {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--color-text-subtle);
+        }
+
+        /* Nodo: caja cuadrada con icono + etiqueta debajo */
+        .fnode {
+            position: absolute;
+            left: calc(var(--cx) - 110px);
+            top: var(--top);
+            width: 220px;
+            text-align: center;
+        }
+
+        .fnode-box {
+            position: relative;
+            width: var(--node);
+            height: var(--node);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: var(--color-white);
+            border: 2px solid var(--color-border);
+            box-shadow: 0 2px 8px rgba(0, 48, 64, 0.08);
+            font-size: 28px;
+            color: var(--color-primary-dark);
+        }
+
+        .fnode--ext .fnode-box {
+            color: var(--color-bg-dark);
+        }
+
+        /* Conectores de entrada (izquierda) y salida (derecha) */
+        .fnode-box::before,
+        .fnode-box::after {
+            content: "";
+            position: absolute;
+            top: calc(50% - 5px);
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--color-text-subtle);
+        }
+
+        .fnode-box::before { left: -6px; }
+        .fnode-box::after  { right: -6px; }
+
+        /* Nodo de salida final: sin conector a la derecha */
+        .fnode--end .fnode-box::after { display: none; }
+
+        /* Trigger: lado izquierdo redondeado y rayo, como en n8n */
+        .fnode--trigger .fnode-box {
+            border-radius: 34px 12px 12px 34px;
+        }
+
+        .fnode--trigger .fnode-box::before { display: none; }
+
+        .fnode-bolt {
+            position: absolute;
+            left: -22px;
+            top: calc(50% - 9px);
+            font-size: 16px;
+            color: var(--color-primary);
+        }
+
+        /* IF: dos salidas (true / false) */
+        .fnode--if .fnode-box::after {
+            top: 15px;
+            box-shadow: 0 28px 0 0 var(--color-text-subtle);
+        }
+
+        .fnode-label {
+            margin: 6px 0 0;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--color-text-dark);
+        }
+
+        .fnode-type {
+            margin: 2px 0 0;
+            white-space: nowrap;
+            font-size: 12px;
+            line-height: 1.2;
+            color: var(--color-text-subtle);
+        }
+
+        /* Nodo con etiqueta a la derecha (ramas del IF) */
+        .fnode--side {
+            left: calc(var(--cx) - 34px);
+            width: auto;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-align: left;
+        }
+
+        .fnode--side .fnode-box { margin: 0; flex-shrink: 0; }
+        .fnode--side .fnode-text { width: 190px; }
+        .fnode--side .fnode-label { margin-top: 0; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .flow-edge { animation: none; }
+            .flow-packet { display: none; }
+        }
+
+        /* ---------- Gancho / camino ---------- */
+        .hook-text {
+            max-width: 860px;
+            margin: 32px auto 0;
+            font-size: 24px;
+            line-height: 1.5;
+            color: var(--color-accent);
+        }
+
+        .journey-steps {
+            width: 1100px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .journey-steps .step-card {
+            padding: 28px 24px;
+        }
+
+        /* ---------- Pregunta abierta ---------- */
+        .question-layout {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            max-width: 900px;
+            padding-left: 40px;
+        }
+
+        .question-layout .q-logo {
+            position: absolute;
+            top: 0;
+            left: 40px;
+            width: 200px;
+            height: auto;
+        }
+
+        .question-layout h2 {
+            margin: 0 0 40px;
+            font-size: 54px;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+            color: var(--color-primary-dark);
+        }
+
+        .question-contact {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0;
+            font-size: 24px;
+            color: var(--color-text-dark);
+        }
+
+        .question-contact i {
+            color: var(--color-primary);
+        }
+
+        .question-contact a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* ---------- Cierre ---------- */
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 40px;
+            padding: 14px 32px;
+            border-radius: 30px;
+            background: var(--color-primary-light);
+            color: var(--color-bg-dark);
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .cta-url {
+            margin-top: 20px;
+            font-size: 16px;
+            color: var(--color-accent);
+        }
+
+        .cta-row {
+            display: flex;
+            align-items: center;
+            gap: 56px;
+            margin-top: 36px;
+        }
+
+        .cta-row .cta-button {
+            margin-top: 0;
+        }
+
+        .cta-qr {
+            margin: 0;
+            text-align: center;
+        }
+
+        .cta-qr img {
+            display: block;
+            width: 168px;
+            height: 168px;
+            padding: 10px;
+            border-radius: var(--radius-sm);
+            background: var(--color-white);
+        }
+
+        .cta-qr figcaption {
+            margin-top: 10px;
+            font-size: 14px;
+            color: var(--color-accent);
+        }
+
+        .cta-links {
+            text-align: left;
+        }
+
+        /* ---------- Ponente ---------- */
+        .speaker-name {
+            margin: 0 0 12px;
+            font-size: 30px;
+            font-weight: 700;
+            color: var(--color-white);
+        }
+
+        .speaker-contact {
+            margin: 0;
+            font-size: 20px;
+            line-height: 1.7;
+            color: var(--color-accent);
+        }
+
+        .speaker-contact a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .speaker-contact i {
+            width: 24px;
+            margin-right: 8px;
+            color: var(--color-primary-light);
+        }
+    </style>
+</head>
+<body data-brand="gestiona-avanza">
+<main role="presentation">
+
+    <!-- 1. PORTADA -->
+    <section class="slide-container" aria-label="Portada">
+        <div class="title-layout">
+            <img class="cover-logo" src="img/Gestiona-Avanza-RGB.png" alt="Gestiona Avanza">
+            <h1>Lleva la gestión tributaria <span>más lejos</span></h1>
+            <p class="subtitle">Programas de certificación Gestiona Avanza</p>
+        </div>
+    </section>
+
+    <!-- 2. GANCHO: enlaza el webinar con la certificación -->
+    <section class="slide-container" aria-label="Del webinar a la certificación">
+        <div class="section-title-layout">
+            <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="" aria-hidden="true">
+            <h2>Lo que has visto hoy es solo el principio</h2>
+            <hr aria-hidden="true">
+            <p class="hook-text">Las certificaciones Gestiona Avanza convierten lo aprendido en este webinar en dominio real de la plataforma, con práctica guiada y acreditación oficial.</p>
+        </div>
+    </section>
+
+    <!-- 3. POR QUÉ CERTIFICARSE -->
+    <section class="slide-container" aria-label="Por qué certificarse">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <h2 class="slide-title">¿Por qué certificarte?</h2>
+        <div class="content-area">
+            <div class="feature-cards">
+                <div class="feature-card phase" data-phase="1">
+                    <div class="icon-circle icon-circle--lg mx-auto">
+                        <i class="fa-solid fa-user-gear" aria-hidden="true"></i>
+                    </div>
+                    <h3>Autonomía</h3>
+                    <p>Configura y mantén Gestiona sin depender de terceros y responde antes a las necesidades de tu entidad.</p>
+                </div>
+                <div class="feature-card phase" data-phase="2">
+                    <div class="icon-circle icon-circle--lg mx-auto">
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    </div>
+                    <h3>Menos errores</h3>
+                    <p>Usuarios cualificados reducen los fallos de tramitación y su coste oculto desde el primer día.</p>
+                </div>
+                <div class="feature-card phase" data-phase="3">
+                    <div class="icon-circle icon-circle--lg mx-auto">
+                        <i class="fa-solid fa-award" aria-hidden="true"></i>
+                    </div>
+                    <h3>Reconocimiento</h3>
+                    <p>Acreditación oficial de esPublico y acceso preferente a novedades, pilotos y a la comunidad Gestiona Avanza.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ÍNDICE: un punto por certificación -->
+    <section class="slide-container" aria-label="Tres certificaciones para el ámbito tributario">
+        <div class="section-title-layout">
+            <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="" aria-hidden="true">
+            <h2>Del webinar a tu día a día</h2>
+            <hr aria-hidden="true">
+            <p class="subtitle">Tres certificaciones para llevar las novedades tributarias a Gestiona</p>
+            <div class="step-cards points-steps mt-lg">
+                <div class="step-card phase" data-phase="1">
+                    <div class="step-number">01</div>
+                    <h3>Administración avanzada</h3>
+                    <p>Configura tus procedimientos tributarios</p>
+                </div>
+                <div class="step-card phase" data-phase="2">
+                    <div class="step-number">02</div>
+                    <h3>Analiza</h3>
+                    <p>Gestiona el área con cuadros de mando</p>
+                </div>
+                <div class="step-card phase" data-phase="3">
+                    <div class="step-number">03</div>
+                    <h3>Gestiona for Developers</h3>
+                    <p>Conecta Gestiona con tu programa tributario</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PUNTO 01 · ADMINISTRACIÓN AVANZADA
+         PROPUESTA de enfoque tributario redactada sin material de origen: pendiente de revisión. -->
+    <section class="slide-container point-slide" aria-label="01 Administración avanzada de Gestiona en el ámbito tributario">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">01 · Administración avanzada de Gestiona</p>
+        <h2 class="slide-title">Adapta tus procedimientos tributarios sin esperar a nadie</h2>
+        <div class="content-area">
+            <div class="admin-grid">
+                <div>
+                    <div class="highlight-box">
+                        <p>Cuando cambia la normativa, como con las novedades de hoy, el personal certificado actualiza procedimientos, plantillas y circuitos en Gestiona por sí mismo.</p>
+                    </div>
+                    <p class="point-audience"><strong>Para:</strong> personal de gestión tributaria, perfiles de dirección, archivo e informática.</p>
+                </div>
+                <div>
+                    <h3>Lo que podrás hacer en el área tributaria</h3>
+                    <ul class="bullet-list">
+                        <li class="phase" data-phase="1"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Configurar el catálogo de procedimientos: recursos, aplazamientos y fraccionamientos, bonificaciones y devoluciones.</li>
+                        <li class="phase" data-phase="2"><i class="fa-solid fa-file-pen" aria-hidden="true"></i> Diseñar las plantillas de documentos y los circuitos de firma del área.</li>
+                        <li class="phase" data-phase="3"><i class="fa-solid fa-globe" aria-hidden="true"></i> Publicar los formularios de solicitud en la sede electrónica.</li>
+                        <li class="phase" data-phase="4"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> Clasificar y archivar los expedientes tributarios.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PUNTO 02 · ANALIZA
+         PROPUESTA de enfoque tributario redactada sin material de origen: pendiente de revisión. -->
+    <section class="slide-container point-slide" aria-label="02 Analiza en el ámbito tributario">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">02 · Analiza</p>
+        <h2 class="slide-title">Convierte la actividad tributaria en cuadros de mando</h2>
+        <p class="point-lead">Diseña tú los indicadores que necesita el área para decidir con datos.</p>
+        <div class="content-area">
+            <div class="tiled-content analiza-tiles">
+                <article class="tile phase phase--fade" data-phase="1">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Expedientes por tipo y estado</h3>
+                    <p>Recursos, aplazamientos, bonificaciones o devoluciones: cuántos entran y en qué fase están.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="2">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-stopwatch"></i></div>
+                    <h3>Plazos de resolución</h3>
+                    <p>Tiempo medio por procedimiento y expedientes próximos a vencer.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="3">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <h3>Seguimiento de notificaciones</h3>
+                    <p>Acusadas, rechazadas y expiradas en cada remesa.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="4">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Geoanalítica</h3>
+                    <p>Expedientes y solicitudes sobre el mapa del municipio.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PUNTO 03 · DEVELOPERS — Mensaje 1: integración con el módulo de registro
+         Lienzo 1152 × 345. Franja Gestiona 0–170 (nodos top 46, conector y = 80); franja externa 180–345 (nodos top 226, conector y = 260). -->
+    <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: integración con el módulo de registro">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">03 · Gestiona for Developers</p>
+        <h2 class="slide-title">Integración con el módulo de registro</h2>
+        <p class="point-lead">Cada anotación registrada en Gestiona llega sola al sistema externo de gestión tributaria.</p>
+        <div class="flow" style="--flow-h: 345px; --lane-g: 170px;" role="img" aria-label="Flujo: una nueva anotación en el Registro de Gestiona se lee por API y se envía al programa tributario, que cruza el tercero por NIF y da de alta la entrada.">
+            <div class="flow-lane flow-lane--gestiona"><span class="flow-lane-label"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Gestiona</span></div>
+            <div class="flow-lane flow-lane--ext"><span class="flow-lane-label"><i class="fa-solid fa-server" aria-hidden="true"></i> Sistema externo · gestión tributaria</span></div>
+
+            <svg class="flow-edges" viewBox="0 0 1152 345" width="1152" height="345" aria-hidden="true">
+                <g class="phase phase--fade" data-phase="2">
+                    <path id="d1-e1" class="flow-edge" d="M184 80 L396 80"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d1-e1"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="3">
+                    <path id="d1-e2" class="flow-edge flow-edge--cross" d="M464 80 C 570 80, 580 260, 686 260"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#d1-e2"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="4">
+                    <path id="d1-e3" class="flow-edge" d="M754 260 L966 260"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d1-e3"/></animateMotion></circle>
+                </g>
+            </svg>
+
+            <div class="fnode fnode--trigger phase phase--fade" data-phase="1" style="--cx: 150px; --top: 46px;">
+                <div class="fnode-box"><i class="fa-solid fa-bolt fnode-bolt" aria-hidden="true"></i><i class="fa-solid fa-inbox" aria-hidden="true"></i></div>
+                <p class="fnode-label">Nueva anotación registrada</p>
+                <p class="fnode-type">Trigger · Registro</p>
+            </div>
+            <div class="fnode phase phase--fade" data-phase="2" style="--cx: 430px; --top: 46px;">
+                <div class="fnode-box"><i class="fa-solid fa-paperclip" aria-hidden="true"></i></div>
+                <p class="fnode-label">Leer interesados y anexos</p>
+                <p class="fnode-type">API Gestiona</p>
+            </div>
+            <span class="flow-edge-label phase phase--fade" data-phase="3" style="--x: 575px; --y: 170px;">API Gestiona</span>
+            <div class="fnode fnode--ext phase phase--fade" data-phase="3" style="--cx: 720px; --top: 226px;">
+                <div class="fnode-box"><i class="fa-solid fa-id-card" aria-hidden="true"></i></div>
+                <p class="fnode-label">Cruce de terceros por NIF</p>
+                <p class="fnode-type">Programa tributario</p>
+            </div>
+            <div class="fnode fnode--ext fnode--end phase phase--fade" data-phase="4" style="--cx: 1000px; --top: 226px;">
+                <div class="fnode-box"><i class="fa-solid fa-folder-plus" aria-hidden="true"></i></div>
+                <p class="fnode-label">Alta en el sistema tributario</p>
+                <p class="fnode-type">Entrada lista para tramitar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. PUNTO 03 · DEVELOPERS — Mensaje 2: recepción de documentación externa (firma y remesas)
+         Misma geometría que la diapositiva 7. -->
+    <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: recepción de documentación externa">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">03 · Gestiona for Developers</p>
+        <h2 class="slide-title">Recepción de documentación externa</h2>
+        <p class="point-lead">Lo que genera el sistema tributario se tramita en Gestiona y el resultado vuelve a su origen.</p>
+        <div class="flow-tags">
+            <span class="flow-tag"><i class="fa-solid fa-file-signature" aria-hidden="true"></i> Firma de decretos, certificados…</span>
+            <span class="flow-tag"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Remesas de notificaciones: emisión, recepción, caducidad</span>
+        </div>
+        <div class="flow" style="--flow-h: 345px; --lane-g: 170px;" role="img" aria-label="Flujo: el programa tributario genera un documento o remesa; Gestiona crea el expediente, lo firma y lo notifica, y devuelve al programa tributario el estado y el justificante.">
+            <div class="flow-lane flow-lane--gestiona"><span class="flow-lane-label"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Gestiona</span></div>
+            <div class="flow-lane flow-lane--ext"><span class="flow-lane-label"><i class="fa-solid fa-server" aria-hidden="true"></i> Sistema externo · gestión tributaria</span></div>
+
+            <svg class="flow-edges" viewBox="0 0 1152 345" width="1152" height="345" aria-hidden="true">
+                <g class="phase phase--fade" data-phase="2">
+                    <path id="d2-e1" class="flow-edge flow-edge--cross" d="M144 260 C 230 260, 220 80, 306 80"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#d2-e1"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="3">
+                    <path id="d2-e2" class="flow-edge" d="M374 80 L536 80"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d2-e2"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="4">
+                    <path id="d2-e3" class="flow-edge" d="M604 80 L766 80"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d2-e3"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="5">
+                    <path id="d2-e4" class="flow-edge flow-edge--cross" d="M834 80 C 920 80, 910 260, 996 260"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#d2-e4"/></animateMotion></circle>
+                </g>
+            </svg>
+
+            <div class="fnode fnode--ext fnode--trigger phase phase--fade" data-phase="1" style="--cx: 110px; --top: 226px;">
+                <div class="fnode-box"><i class="fa-solid fa-bolt fnode-bolt" aria-hidden="true"></i><i class="fa-solid fa-file-export" aria-hidden="true"></i></div>
+                <p class="fnode-label">Decreto, certificado o remesa</p>
+                <p class="fnode-type">Trigger · Documento generado</p>
+            </div>
+            <span class="flow-edge-label phase phase--fade" data-phase="2" style="--x: 225px; --y: 170px;">API Gestiona</span>
+            <div class="fnode phase phase--fade" data-phase="2" style="--cx: 340px; --top: 46px;">
+                <div class="fnode-box"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></div>
+                <p class="fnode-label">Crear o reutilizar expediente</p>
+                <p class="fnode-type">Alta de terceros</p>
+            </div>
+            <div class="fnode phase phase--fade" data-phase="3" style="--cx: 570px; --top: 46px;">
+                <div class="fnode-box"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></div>
+                <p class="fnode-label">Circuito de firma</p>
+                <p class="fnode-type">PDF firmado</p>
+            </div>
+            <div class="fnode phase phase--fade" data-phase="4" style="--cx: 800px; --top: 46px;">
+                <div class="fnode-box"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></div>
+                <p class="fnode-label">Remesa de notificaciones</p>
+                <p class="fnode-type">Emisión y recepción</p>
+            </div>
+            <span class="flow-edge-label phase phase--fade" data-phase="5" style="--x: 915px; --y: 170px;">Evento de estado</span>
+            <div class="fnode fnode--ext fnode--end phase phase--fade" data-phase="5" style="--cx: 1030px; --top: 226px;">
+                <div class="fnode-box"><i class="fa-solid fa-rotate" aria-hidden="true"></i></div>
+                <p class="fnode-label">Estado y justificante</p>
+                <p class="fnode-type">Acusado · Rechazado · Expirado</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PUNTO 03 · DEVELOPERS — Mensaje 3: consulta a sistemas externos para la tramitación reglada
+         Lienzo 1152 × 345. Franja Gestiona 0–200: fila central top 66 (conector y = 100), IF con salidas y = 81 / 109,
+         rama true top 8 (y = 42), rama false top 124 (y = 158). Franja externa 210–345: nodo top 236 (y = 270). -->
+    <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: consulta a sistemas externos">
+        <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
+        <p class="point-kicker">03 · Gestiona for Developers</p>
+        <h2 class="slide-title">Consulta a sistemas externos</h2>
+        <p class="point-lead">Gestiona pregunta al sistema tributario y usa la respuesta como dato de la tramitación reglada.</p>
+        <div class="flow-tags">
+            <span class="flow-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Estar al corriente de pagos</span>
+            <span class="flow-tag"><i class="fa-solid fa-address-book" aria-hidden="true"></i> Mantenimiento de la BBDD de interesados</span>
+        </div>
+        <div class="flow" style="--flow-h: 345px; --lane-g: 200px;" role="img" aria-label="Flujo: un paso de tramitación en Gestiona consulta por NIF al programa tributario si el interesado está al corriente de pago; según la respuesta, Gestiona incorpora el dato al expediente o genera un requerimiento.">
+            <div class="flow-lane flow-lane--gestiona"><span class="flow-lane-label"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Gestiona</span></div>
+            <div class="flow-lane flow-lane--ext"><span class="flow-lane-label"><i class="fa-solid fa-server" aria-hidden="true"></i> Sistema externo · gestión tributaria</span></div>
+
+            <svg class="flow-edges" viewBox="0 0 1152 345" width="1152" height="345" aria-hidden="true">
+                <g class="phase phase--fade" data-phase="2">
+                    <path id="d3-e1" class="flow-edge flow-edge--cross" d="M174 100 C 270 100, 290 270, 386 270"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#d3-e1"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="3">
+                    <path id="d3-e2" class="flow-edge flow-edge--cross" d="M454 270 C 550 270, 570 100, 666 100"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#d3-e2"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="4">
+                    <path id="d3-e3" class="flow-edge" d="M734 81 C 800 81, 800 42, 866 42"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d3-e3"/></animateMotion></circle>
+                </g>
+                <g class="phase phase--fade" data-phase="5">
+                    <path id="d3-e4" class="flow-edge" d="M734 109 C 800 109, 800 158, 866 158"/>
+                    <circle class="flow-packet" r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#d3-e4"/></animateMotion></circle>
+                </g>
+            </svg>
+
+            <div class="fnode fnode--trigger phase phase--fade" data-phase="1" style="--cx: 140px; --top: 66px;">
+                <div class="fnode-box"><i class="fa-solid fa-bolt fnode-bolt" aria-hidden="true"></i><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+                <p class="fnode-label">Paso de tramitación</p>
+                <p class="fnode-type">Trigger · Expediente</p>
+            </div>
+            <span class="flow-edge-label phase phase--fade" data-phase="2" style="--x: 280px; --y: 185px;">Consulta por NIF</span>
+            <div class="fnode fnode--ext phase phase--fade" data-phase="2" style="--cx: 420px; --top: 236px;">
+                <div class="fnode-box"><i class="fa-solid fa-magnifying-glass-dollar" aria-hidden="true"></i></div>
+                <p class="fnode-label">Estado de pagos e interesado</p>
+                <p class="fnode-type">Programa tributario</p>
+            </div>
+            <span class="flow-edge-label phase phase--fade" data-phase="3" style="--x: 560px; --y: 185px;">Respuesta</span>
+            <div class="fnode fnode--if phase phase--fade" data-phase="3" style="--cx: 700px; --top: 66px;">
+                <div class="fnode-box"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></div>
+                <p class="fnode-label">¿Al corriente de pago?</p>
+                <p class="fnode-type">IF</p>
+            </div>
+            <span class="flow-out-label phase phase--fade" data-phase="4" style="--x: 744px; --y: 62px;">true</span>
+            <span class="flow-out-label phase phase--fade" data-phase="5" style="--x: 744px; --y: 112px;">false</span>
+            <div class="fnode fnode--side fnode--end phase phase--fade" data-phase="4" style="--cx: 900px; --top: 8px;">
+                <div class="fnode-box"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+                <div class="fnode-text">
+                    <p class="fnode-label">Incorporar el dato al expediente</p>
+                    <p class="fnode-type">La tramitación continúa</p>
+                </div>
+            </div>
+            <div class="fnode fnode--side fnode--end phase phase--fade" data-phase="5" style="--cx: 900px; --top: 124px;">
+                <div class="fnode-box"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i></div>
+                <div class="fnode-text">
+                    <p class="fnode-label">Requerimiento al interesado</p>
+                    <p class="fnode-type">Subsanación</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CÓMO ES EL PROGRAMA -->
+    <section class="slide-container" aria-label="Cómo funciona el programa">
+        <div class="section-title-layout">
+            <h2>Así es tu camino a la certificación</h2>
+            <hr aria-hidden="true">
+            <div class="step-cards journey-steps mt-lg">
+                <div class="step-card phase" data-phase="1">
+                    <div class="step-number">1</div>
+                    <p>Formación híbrida: sesiones telemáticas y presenciales</p>
+                </div>
+                <div class="step-card phase" data-phase="2">
+                    <div class="step-number">2</div>
+                    <p>Práctica en entorno demo con tutor personal</p>
+                </div>
+                <div class="step-card phase" data-phase="3">
+                    <div class="step-number">3</div>
+                    <p>Proyecto final aplicado a tu entidad</p>
+                </div>
+                <div class="step-card phase" data-phase="4">
+                    <div class="step-number">4</div>
+                    <p>Evaluación ante tribunal y certificación oficial</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. PREGUNTA ABIERTA (info_ponente.pptx, diapositiva 2) -->
+    <section class="slide-container" aria-label="Pregunta abierta a los asistentes">
+        <div class="question-layout">
+            <img class="q-logo" src="img/Gestiona-Avanza-RGB.png" alt="Gestiona Avanza">
+            <h2>¿Qué tarea me gustaría resolver mejor con Gestiona?</h2>
+            <p class="question-contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:certificaciongestiona@espublico.com">certificaciongestiona@espublico.com</a></p>
+        </div>
+    </section>
+
+    <!-- 12. CIERRE: llamada a la acción con QR (info_ponente.pptx, diapositiva 1)
+         El QR original apunta a https://scanned.page/woEYt7 (acortador del generador de QR). -->
+    <section class="slide-container" aria-label="Cierre e inscripción">
+        <div class="section-title-layout">
+            <h2>¿Te apuntas a la próxima edición?</h2>
+            <hr aria-hidden="true">
+            <div class="cta-row">
+                <figure class="cta-qr">
+                    <img src="img/qr-certificaciones.jpg" alt="Código QR con información de las certificaciones esPublico">
+                    <figcaption>Escanea para más información</figcaption>
+                </figure>
+                <div class="cta-links">
+                    <a class="cta-button" href="https://www.espublicogestiona.com/es/certificaciones-espublico/" target="_blank" rel="noopener">
+                        Infórmate e inscríbete <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <p class="cta-url">espublicogestiona.com/es/certificaciones-espublico</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. PONENTE Y CONTACTO (info_ponente.pptx, diapositiva 3) -->
+    <section class="slide-container" aria-label="Contacto de la ponente">
+        <div class="section-title-layout">
+            <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="Gestiona Avanza">
+            <p class="speaker-name">Paula Martínez García</p>
+            <p class="speaker-contact">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:pmartinez@espublico.com">pmartinez@espublico.com</a><br>
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>976 300 100 ext. 7305
+            </p>
+        </div>
+    </section>
+
+</main>
+<script src="../assets/js/navigation.js"></script>
+</body>
+</html>
