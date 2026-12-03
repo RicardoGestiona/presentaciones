@@ -42,21 +42,59 @@
             margin-right: auto;
         }
 
+        /* Índice sobre fondo claro: composición centrada como .section-title-layout */
+        .points-layout {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            text-align: center;
+        }
+
+        .points-layout h2 {
+            margin: 0 0 20px;
+            font-size: 52px;
+            letter-spacing: -0.5px;
+            color: var(--color-text-dark);
+        }
+
+        .points-layout hr {
+            width: 80px;
+            height: 4px;
+            margin: 0 0 20px;
+            border: none;
+            border-radius: 2px;
+            background: var(--color-primary);
+        }
+
+        .points-layout .subtitle {
+            margin: 0;
+            font-size: 20px;
+            color: var(--color-text-muted);
+        }
+
         .points-steps .step-card {
             padding: 28px 28px 24px;
+            background: var(--color-bg-light);
+            border-bottom-color: var(--color-primary);
+        }
+
+        .points-steps .step-card .step-number {
+            color: var(--color-primary-dark);
         }
 
         .points-steps .step-card h3 {
             margin: 0 0 8px;
             font-size: 22px;
-            color: var(--color-white);
+            color: var(--color-text-dark);
         }
 
         .points-steps .step-card p {
             margin: 0;
             font-size: 16px;
             line-height: 1.45;
-            color: var(--color-accent);
+            color: var(--color-text-muted);
         }
 
         /* ---------- Cabecera de cada punto ---------- */
@@ -366,6 +404,70 @@
             .flow-packet { display: none; }
         }
 
+        /* ---------- IA: Gestiona Search (diapositiva estratégica común a todos los seminarios) ---------- */
+        .ia-slide {
+            padding: 0;
+            background-color: var(--color-bg-dark);
+        }
+
+        .ia-slide::before,
+        .ia-slide::after {
+            display: none;
+        }
+
+        .ia-slide .ia-photo {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 1080px;
+            height: 100%;
+            object-fit: cover;
+            object-position: 70% center;
+            z-index: 0;
+        }
+
+        .ia-slide .ia-fade {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, var(--color-bg-dark) 0%, var(--color-bg-dark) 34%, transparent 62%);
+            z-index: 1;
+        }
+
+        .ia-slide .ia-text {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 64px;
+            width: 460px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            z-index: 2;
+        }
+
+        .ia-slide .ia-kicker {
+            margin: 0 0 20px;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--color-primary-light);
+        }
+
+        .ia-slide h2 {
+            margin: 0;
+            font-size: 54px;
+            line-height: 1.12;
+            letter-spacing: -0.5px;
+            color: var(--color-white);
+        }
+
+        .ia-slide h2 span {
+            display: block;
+            margin-top: 10px;
+            color: var(--color-accent);
+        }
+
         /* ---------- Gancho / camino ---------- */
         .hook-text {
             max-width: 860px;
@@ -498,6 +600,13 @@
             color: var(--color-white);
         }
 
+        .speaker-role {
+            margin: 0 0 24px;
+            font-size: 20px;
+            color: var(--color-white);
+            opacity: 0.85;
+        }
+
         .speaker-contact {
             margin: 0;
             font-size: 20px;
@@ -572,8 +681,7 @@
 
     <!-- 4. ÍNDICE: un punto por certificación -->
     <section class="slide-container" aria-label="Tres certificaciones para el ámbito tributario">
-        <div class="section-title-layout">
-            <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="" aria-hidden="true">
+        <div class="points-layout">
             <h2>Del webinar a tu día a día</h2>
             <hr aria-hidden="true">
             <p class="subtitle">Tres certificaciones para llevar las novedades tributarias a Gestiona</p>
@@ -591,7 +699,7 @@
                 <div class="step-card phase" data-phase="3">
                     <div class="step-number">03</div>
                     <h3>Gestiona for Developers</h3>
-                    <p>Conecta Gestiona con tu programa tributario</p>
+                    <p>Conecta con tu programa tributario</p>
                 </div>
             </div>
         </div>
@@ -842,7 +950,18 @@
         </div>
     </section>
 
-    <!-- 10. CÓMO ES EL PROGRAMA -->
+    <!-- 10. IA DE LA MANO DE GESTIONA (ia_gestiona.pptx): mensaje estratégico común a todos los seminarios.
+         Imagen compartida en ../assets/img/ia-gestiona-search.jpg para reutilizarla en otras presentaciones. -->
+    <section class="slide-container ia-slide" aria-label="La IA llega a Gestiona de la mano de Gestiona Search">
+        <img class="ia-photo" src="../assets/img/ia-gestiona-search.jpg" alt="" aria-hidden="true">
+        <div class="ia-fade" aria-hidden="true"></div>
+        <div class="ia-text">
+            <p class="ia-kicker">Inteligencia artificial</p>
+            <h2>La IA llega a Gestiona de la mano de <span>«Gestiona Search»</span></h2>
+        </div>
+    </section>
+
+    <!-- 11. CÓMO ES EL PROGRAMA -->
     <section class="slide-container" aria-label="Cómo funciona el programa">
         <div class="section-title-layout">
             <h2>Así es tu camino a la certificación</h2>
@@ -868,7 +987,7 @@
         </div>
     </section>
 
-    <!-- 11. PREGUNTA ABIERTA (info_ponente.pptx, diapositiva 2) -->
+    <!-- 12. PREGUNTA ABIERTA (info_ponente.pptx, diapositiva 2) -->
     <section class="slide-container" aria-label="Pregunta abierta a los asistentes">
         <div class="question-layout">
             <img class="q-logo" src="img/Gestiona-Avanza-RGB.png" alt="Gestiona Avanza">
@@ -877,7 +996,7 @@
         </div>
     </section>
 
-    <!-- 12. CIERRE: llamada a la acción con QR (info_ponente.pptx, diapositiva 1)
+    <!-- 13. CIERRE: llamada a la acción con QR (info_ponente.pptx, diapositiva 1)
          El QR original apunta a https://scanned.page/woEYt7 (acortador del generador de QR). -->
     <section class="slide-container" aria-label="Cierre e inscripción">
         <div class="section-title-layout">
@@ -898,14 +1017,14 @@
         </div>
     </section>
 
-    <!-- 13. PONENTE Y CONTACTO (info_ponente.pptx, diapositiva 3) -->
+    <!-- 14. PONENTE Y CONTACTO (info_ponente.pptx, diapositiva 3) -->
     <section class="slide-container" aria-label="Contacto de la ponente">
         <div class="section-title-layout">
             <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="Gestiona Avanza">
             <p class="speaker-name">Paula Martínez García</p>
+            <p class="speaker-role">Responsable de admisión · Certificaciones Gestiona Avanza</p>
             <p class="speaker-contact">
-                <i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:pmartinez@espublico.com">pmartinez@espublico.com</a><br>
-                <i class="fa-solid fa-phone" aria-hidden="true"></i>976 300 100 ext. 7305
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:certificaciongestiona@espublico.com">certificaciongestiona@espublico.com</a>
             </p>
         </div>
     </section>
