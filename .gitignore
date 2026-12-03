@@ -19,3 +19,6 @@ hub-td-ecityclic/
 brainstorming-hub/
 /inbox/
 /outbox/
+
+# Build autocontenido regenerable (python3 -I promo-certificaciones-seminarios/.tools/build_standalone.py)
+promo-certificaciones-seminarios/index-standalone.html
