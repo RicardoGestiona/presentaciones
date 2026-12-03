@@ -11,12 +11,6 @@
     <link rel="stylesheet" href="../assets/css/corporate.css">
     <style>
         /* ---------- Marca ---------- */
-        .cover-logo {
-            display: block;
-            width: 380px;
-            height: auto;
-            margin: -60px auto 72px;
-        }
 
         .brand-isotipo {
             position: absolute;
@@ -928,24 +922,59 @@
         }
 
         /* ---------- Gancho / camino ---------- */
-        .hook-text {
-            max-width: 860px;
-            margin: 32px auto 0;
-            font-size: 24px;
-            line-height: 1.5;
-            color: var(--color-accent);
+        /* Portada: logo grande, titular y gancho sobre blanco */
+        .cover-hook {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            text-align: center;
         }
 
-        /* Verde menta de Gestiona (#5fffdf, --color-accent del :root). La marca gestiona-avanza
-           redefine --color-accent a cian, así que se fija como token local del deck. */
+        .cover-hook-logo {
+            display: block;
+            width: 520px;
+            height: auto;
+            margin: 0 0 48px;
+        }
+
+        .cover-hook h1 {
+            margin: 0 0 20px;
+            font-size: 50px;
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+            color: var(--color-text-dark);
+        }
+
+        .cover-hook hr {
+            width: 80px;
+            height: 4px;
+            margin: 0 0 28px;
+            border: none;
+            border-radius: 2px;
+            background: var(--color-primary);
+        }
+
         .hook-text {
+            /* Verde menta de Gestiona (#5fffdf, --color-accent del :root). La marca gestiona-avanza
+               redefine --color-accent a cian, así que se fija como token local del deck. */
             --color-highlight: #5fffdf;
+            max-width: 880px;
+            margin: 0 auto;
+            font-size: 24px;
+            line-height: 1.55;
+            color: var(--color-text-muted);
         }
 
+        /* Sobre blanco el menta no se lee como texto: se usa como subrayado de rotulador */
         .hook-highlight {
             font-weight: 700;
-            color: var(--color-highlight);
+            color: var(--color-text-dark);
+            background: linear-gradient(transparent 55%, var(--color-highlight) 55%);
+            padding: 0 2px;
         }
+
 
         /* ---------- Camino a la certificación: carretera con hitos ---------- */
         .route {
@@ -1199,26 +1228,17 @@
 <body data-brand="gestiona-avanza">
 <main role="presentation">
 
-    <!-- 1. PORTADA -->
-    <section class="slide-container" aria-label="Portada">
-        <div class="title-layout">
-            <img class="cover-logo" src="img/Gestiona-Avanza-RGB.png" alt="Gestiona Avanza">
-            <h1>Lleva la gestión tributaria <span>más lejos</span></h1>
-            <p class="subtitle">Programas de certificación Gestiona Avanza</p>
-        </div>
-    </section>
-
-    <!-- 2. GANCHO: enlaza el webinar con la certificación -->
-    <section class="slide-container" aria-label="Del webinar a la certificación">
-        <div class="section-title-layout">
-            <img class="dark-logo" src="img/Gestiona-Avanza-blanco.png" alt="" aria-hidden="true">
-            <h2>Lo que has visto hoy es solo el principio</h2>
+    <!-- 1. PORTADA: mensaje gancho sobre fondo blanco -->
+    <section class="slide-container" aria-label="Portada: lo que has visto hoy es solo el principio">
+        <div class="cover-hook">
+            <img class="cover-hook-logo" src="img/Gestiona-Avanza-RGB.png" alt="Gestiona Avanza">
+            <h1>Lo que has visto hoy es solo el principio</h1>
             <hr aria-hidden="true">
             <p class="hook-text">Las certificaciones Gestiona Avanza convierten lo aprendido en este webinar en <strong class="hook-highlight">dominio real de la plataforma</strong>, con práctica guiada y acreditación oficial.</p>
         </div>
     </section>
 
-    <!-- 3. POR QUÉ CERTIFICARSE -->
+    <!-- 2. POR QUÉ CERTIFICARSE -->
     <section class="slide-container" aria-label="Por qué certificarse">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <h2 class="slide-title">¿Por qué certificarte?</h2>
@@ -1249,7 +1269,7 @@
         </div>
     </section>
 
-    <!-- 4. ÍNDICE: un punto por certificación -->
+    <!-- 3. ÍNDICE: un punto por certificación -->
     <section class="slide-container" aria-label="Tres certificaciones para el ámbito tributario">
         <div class="points-layout">
             <h2>Del webinar a tu día a día</h2>
@@ -1275,7 +1295,7 @@
         </div>
     </section>
 
-    <!-- 5. SEPARADOR 01 · Administración avanzada de Gestiona -->
+    <!-- 4. SEPARADOR 01 · Administración avanzada de Gestiona -->
     <section class="slide-container" aria-label="Separador 01: Administración avanzada de Gestiona">
         <div class="section-title-layout">
             <p class="divider-num" aria-hidden="true">01</p>
@@ -1285,7 +1305,7 @@
         </div>
     </section>
 
-    <!-- 6. ADMIN · Publica el trámite en la Sede electrónica — lienzo animado: cada clic configura un paso (Sede, trámites externos, tesauros y OVT; valores de ejemplo ilustrativos) -->
+    <!-- 5. ADMIN · Publica el trámite en la Sede electrónica — lienzo animado: cada clic configura un paso (Sede, trámites externos, tesauros y OVT; valores de ejemplo ilustrativos) -->
     <section class="slide-container point-slide" aria-label="Novedades: Configuración en la Sede: carpeta ciudadana, documentación con condicionantes, tesauro Parcela e inmueble y Oficina Virtual Tributaria">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
@@ -1348,7 +1368,7 @@
         </div>
     </section>
 
-    <!-- 7. ADMIN · Diseña el circuito de resolución — lienzo animado: cada clic configura un paso (circuitos de resolución, ICIO, liquidación y permisos; firmantes de ejemplo) -->
+    <!-- 6. ADMIN · Diseña el circuito de resolución — lienzo animado: cada clic configura un paso (circuitos de resolución, ICIO, liquidación y permisos; firmantes de ejemplo) -->
     <section class="slide-container point-slide" aria-label="Novedades: Configuración del circuito de resolución: cálculo del ICIO, estados de la liquidación, circuito de firma y permisos de recaudación">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
@@ -1411,7 +1431,7 @@
         </div>
     </section>
 
-    <!-- 8. ADMIN · Notifica y conecta con sistemas externos — lienzo animado: cada clic configura un paso (notificaciones y operaciones externas; textos de ejemplo) -->
+    <!-- 7. ADMIN · Notifica y conecta con sistemas externos — lienzo animado: cada clic configura un paso (notificaciones y operaciones externas; textos de ejemplo) -->
     <section class="slide-container point-slide" aria-label="Novedades: Configuración de notificaciones y operaciones externas: carta de pago unificada, remesas, remisión a ejecutiva e importación C60">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada · Novedades v. 11.0.3.361</p>
@@ -1474,7 +1494,7 @@
         </div>
     </section>
 
-    <!-- 9. PUNTO 01 · ADMINISTRACIÓN AVANZADA: quién configura todo esto (12 = pasos configurados en las diapositivas 6–8) -->
+    <!-- 8. PUNTO 01 · ADMINISTRACIÓN AVANZADA: quién configura todo esto (12 = pasos configurados en las diapositivas 6–8) -->
     <section class="slide-container point-slide" aria-label="01 Administración avanzada: quién configura las novedades">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">01 · Administración avanzada de Gestiona</p>
@@ -1492,7 +1512,7 @@
         </div>
     </section>
 
-    <!-- 10. SEPARADOR 02 · Analítica de Datos -->
+    <!-- 9. SEPARADOR 02 · Analítica de Datos -->
     <section class="slide-container" aria-label="Separador 02: Analítica de Datos">
         <div class="section-title-layout">
             <p class="divider-num" aria-hidden="true">02</p>
@@ -1502,7 +1522,7 @@
         </div>
     </section>
 
-    <!-- 11. PUNTO 02 · ANALÍTICA DE DATOS — animación real del cuadro de mando (de certificaciones-gestiona-2027.html).
+    <!-- 10. PUNTO 02 · ANALÍTICA DE DATOS — animación real del cuadro de mando (de certificaciones-gestiona-2027.html).
          Datos sintéticos de demostración (confirmado por Ricardo, 2026-12-03). -->
     <section class="slide-container point-slide" aria-label="02 Analítica de Datos: cuadro de mando tributario">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
@@ -1516,7 +1536,7 @@
         </div>
     </section>
 
-    <!-- 12. SEPARADOR 03 · Gestiona for Developers -->
+    <!-- 11. SEPARADOR 03 · Gestiona for Developers -->
     <section class="slide-container" aria-label="Separador 03: Gestiona for Developers">
         <div class="section-title-layout">
             <p class="divider-num" aria-hidden="true">03</p>
@@ -1526,7 +1546,7 @@
         </div>
     </section>
 
-    <!-- 13. PUNTO 03 · DEVELOPERS — Mensaje 1: integración con el módulo de registro
+    <!-- 12. PUNTO 03 · DEVELOPERS — Mensaje 1: integración con el módulo de registro
          Lienzo 1152 × 345. Franja Gestiona 0–170 (nodos top 46, conector y = 80); franja externa 180–345 (nodos top 226, conector y = 260). -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: integración con el módulo de registro">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
@@ -1576,8 +1596,8 @@
         </div>
     </section>
 
-    <!-- 14. PUNTO 03 · DEVELOPERS — Mensaje 2: recepción de documentación externa (firma y remesas)
-         Misma geometría que la diapositiva 13. -->
+    <!-- 13. PUNTO 03 · DEVELOPERS — Mensaje 2: recepción de documentación externa (firma y remesas)
+         Misma geometría que la diapositiva 12. -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: recepción de documentación externa">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
         <p class="point-kicker">03 · Gestiona for Developers</p>
@@ -1640,7 +1660,7 @@
         </div>
     </section>
 
-    <!-- 15. PUNTO 03 · DEVELOPERS — Mensaje 3: consulta a sistemas externos para la tramitación reglada
+    <!-- 14. PUNTO 03 · DEVELOPERS — Mensaje 3: consulta a sistemas externos para la tramitación reglada
          Lienzo 1152 × 345. Franja Gestiona 0–200: fila central top 66 (conector y = 100), IF con salidas y = 81 / 109,
          rama true top 8 (y = 42), rama false top 124 (y = 158). Franja externa 210–345: nodo top 236 (y = 270). -->
     <section class="slide-container point-slide" aria-label="03 Gestiona for Developers: consulta a sistemas externos">
@@ -1711,7 +1731,7 @@
         </div>
     </section>
 
-    <!-- 16. LA IA LLEGA A GESTIONA (ia_gestiona.pptx): elemento transversal que potencia las tres certificaciones; común a todos los seminarios.
+    <!-- 15. LA IA LLEGA A GESTIONA (ia_gestiona.pptx): elemento transversal que potencia las tres certificaciones; común a todos los seminarios.
          Imagen compartida en ../assets/img/ia-gestiona-search.jpg para reutilizarla en otras presentaciones. -->
     <section class="slide-container ia-slide" aria-label="La IA llega a Gestiona: potenciador transversal de las tres certificaciones">
         <img class="ia-photo" src="../assets/img/ia-gestiona-search.jpg" alt="" aria-hidden="true">
@@ -1729,7 +1749,7 @@
         </div>
     </section>
 
-    <!-- 17. CAMINO A LA CERTIFICACIÓN: carretera con cuatro hitos y meta.
+    <!-- 16. CAMINO A LA CERTIFICACIÓN: carretera con cuatro hitos y meta.
          Lienzo 1152 × 420. Hitos: 1 (130,300) · 2 (380,160) · 3 (630,300) · 4 (880,160) · meta (1050,250). -->
     <section class="slide-container" aria-label="Así es tu camino a la certificación">
         <img class="brand-isotipo" src="img/Gestiona-Avanza-isotipo-RGB.png" alt="" aria-hidden="true">
@@ -1785,7 +1805,7 @@
         </div>
     </section>
 
-    <!-- 18. CIERRE: llamada a la acción con QR + contacto de la ponente (info_ponente.pptx, diapositivas 1 y 3)
+    <!-- 17. CIERRE: llamada a la acción con QR + contacto de la ponente (info_ponente.pptx, diapositivas 1 y 3)
          El QR original apunta a https://scanned.page/woEYt7 (acortador del generador de QR). -->
     <section class="slide-container" aria-label="Cierre: inscripción y contacto">
         <div class="section-title-layout">
