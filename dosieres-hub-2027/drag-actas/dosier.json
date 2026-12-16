@@ -11,7 +11,7 @@
   "sheet": {
     "direction": "",
     "structure": {
-      "online": "Kick-off, pla d'aprenentatge a l'Academy, 1 demostració d'1,5 hores i 1 exercici pràctic",
+      "online": "Pla d'aprenentatge a l'Academy, 2 sessions d'1,5 hores i 1 exercici pràctic",
       "onsite": "1 taller de 4 hores (10:30 – 14:30 h)"
     },
     "places": "Entre 12 i 16 persones, 1 docent per cada 4"
@@ -128,7 +128,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "",
+            "1,5 hores",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [
@@ -187,7 +187,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "",
+            "1,5 hores",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [

@@ -11,7 +11,7 @@
   "sheet": {
     "direction": "",
     "structure": {
-      "online": "Kick-off, 2 cursos a l'Academy i 1 taller de 2 hores",
+      "online": "2 cursos a l'Academy i 2 sessions de 2 hores",
       "onsite": "1 jornada de 7 hores"
     },
     "places": "Entre 12 i 15 persones, 1 docent per cada 6"
@@ -128,7 +128,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "",
+            "2 hores",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [
@@ -171,7 +171,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "",
+            "2 hores",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [
