@@ -1,0 +1,160 @@
+{
+  "order": 8,
+  "slug": "gestio-ingressos",
+  "title": "Mòdul de gestió d'ingressos de Gestiona",
+  "subtitle": "Configura i tramita taxes, preus públics, ICIO i plusvàlua, amb la passarel·la de pagament inclosa.",
+  "description": "Formació híbrida en el mòdul de gestió d'ingressos de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "facts": [
+    [
+      "Modalitat",
+      "Híbrida"
+    ],
+    [
+      "Estructura",
+      "Curs a l'Academy, 1 taller en línia de 2 hores i 1 jornada presencial de 3 hores"
+    ],
+    [
+      "Durada",
+      "11 hores"
+    ],
+    [
+      "Places",
+      "Entre 12 i 15 persones, 1 docent per cada 6"
+    ]
+  ],
+  "context": [
+    "Cobrar una taxa o un preu públic hauria de ser tan senzill per a la ciutadania com per a l'ajuntament. El mòdul de gestió d'ingressos de Gestiona ho fa possible: des de la configuració de cada ingrés fins al pagament a través de la passarel·la.",
+    "En aquest curs el coneixereu a fons. Aprendreu a configurar i tramitar taxes, preus públics, l'ICIO i la plusvàlua, i ho practicareu en un taller al Hub.",
+    "És el darrer pas de l'itinerari de l'àrea econòmica, després de la tramitació reglada i dels expedients amb despesa."
+  ],
+  "objectives": {
+    "intro": "En acabar el curs, les persones participants seran capaces de configurar i tramitar ingressos amb el mòdul. En concret, sabran:",
+    "items": [
+      "Configurar i tramitar taxes i preus públics.",
+      "Configurar i tramitar l'impost sobre construccions, instal·lacions i obres (ICIO).",
+      "Configurar i tramitar la plusvàlua.",
+      "Fer servir la passarel·la de pagament perquè els ingressos es cobrin des del mòdul."
+    ]
+  },
+  "audience": {
+    "intro": "La formació s'adreça a les persones que gestionen els ingressos de l'entitat:",
+    "tags": [
+      "Àrea econòmica",
+      "Tresoreria"
+    ],
+    "requirements_title": "Abans de començar",
+    "requirements_intro": "Aquest curs parteix dels circuits de resolució. Us recomanem haver fet abans:",
+    "requirements": [
+      "El Curs de tramitació reglada 360º, o tenir-ne coneixements equivalents.",
+      "El curs d'Expedients amb despesa i control intern."
+    ]
+  },
+  "teachers": {
+    "intro": "El curs l'imparteixen especialistes en l'àrea econòmica de Gestiona, amb un docent per cada sis participants.",
+    "names": [
+      "Elena Serrano",
+      "Raúl Mestre"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia híbrida",
+    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i un taller presencial per equips.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Sis hores de contingut teòric al vostre ritme sobre la configuració i tramitació de taxes, preus públics, ICIO i plusvàlua. Teniu tutoria si la necessiteu.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre l'abast del mòdul de gestió d'ingressos, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial</h3>\n    <p>Tres hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles, per configurar i tramitar ingressos a partir de casos pràctics.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és el pagament d'ingressos amb el mòdul. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
+  },
+  "modules": {
+    "items": [
+      {
+        "kicker": "Academy · 6 h",
+        "title": "Taxes, preus públics, ICIO i plusvàlua",
+        "paragraphs": [
+          "Configuració i tramitació de cada tipus d'ingrés al mòdul de gestió d'ingressos."
+        ]
+      },
+      {
+        "kicker": "Taller en línia · 2 h",
+        "title": "Abast del mòdul de gestió d'ingressos",
+        "paragraphs": [
+          "Què cobreix el mòdul, com s'hi integra la passarel·la de pagament i com encaixa amb la resta de Gestiona."
+        ]
+      },
+      {
+        "kicker": "Taller presencial · 3 h",
+        "title": "Pràctiques de configuració i tramitació",
+        "paragraphs": [
+          "Configuració i tramitació de taxes, preus públics, ICIO i plusvàlua a partir de casos pràctics."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "El recorregut va de la teoria a la pràctica en tres passos.",
+    "items": [
+      {
+        "title": "Curs a l'Academy",
+        "text": "Sis hores de contingut teòric al vostre ritme."
+      },
+      {
+        "title": "Taller en línia",
+        "text": "Dues hores sobre l'abast del mòdul."
+      },
+      {
+        "title": "Taller presencial al Hub",
+        "text": "Tres hores de pràctiques per equips.",
+        "onsite": true
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Es faran les edicions que calguin segons la demanda. Les dates es publicaran properament."
+    ],
+    "groups": [
+      {
+        "name": "Edició 1",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "",
+            "Al vostre ritme",
+            "<strong>Curs a l'Academy.</strong> Taxes, preus públics, ICIO i plusvàlua (6 h)"
+          ],
+          [
+            "row",
+            "",
+            "2 hores",
+            "<strong>Taller en línia.</strong> Abast del mòdul de gestió d'ingressos"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "3 hores",
+            "<strong>Taller presencial.</strong> Configuració i tramitació d'ingressos"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "El curs i el taller en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
+    ],
+    "schedule": [
+      [
+        "Taller en línia",
+        "2 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ],
+      [
+        "Taller presencial",
+        "3 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "order": 1,
+  "slug": "tramitacio-reglada-360",
+  "title": "Curs de tramitació reglada 360º",
+  "subtitle": "Normalitza processos i optimitza el teu temps. Programa semipresencial per a usuaris tramitadors de Gestiona.",
+  "description": "Programa de formació semipresencial per a usuaris tramitadors de Gestiona al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "facts": [
+    [
+      "Modalitat",
+      "Semipresencial, 2 grups"
+    ],
+    [
+      "Estructura",
+      "3 mòduls en línia, 5 sessions virtuals i 2 jornades presencials"
+    ],
+    [
+      "Horaris",
+      "En línia de 08:00 a 09:30 h<br>Presencial de 09:30 a 14:30 h"
+    ],
+    [
+      "Lloc",
+      "Hub d'ecityclic, Parc Agrobiotech (Lleida)"
+    ]
+  ],
+  "context": [
+    "La tramitació reglada és una de les eines amb més impacte en la modernització d'una entitat. Definir per endavant fluxos, tasques, responsables i terminis redueix la variabilitat, reforça la seguretat jurídica i allibera temps de tasques repetitives per dedicar-lo al que aporta valor: l'anàlisi, el criteri tècnic i l'atenció a la ciutadania.",
+    "Per això hem dissenyat el <strong>Curs de tramitació reglada 360º</strong>. Combina l'aprenentatge en línia amb dues jornades de treball al Hub, a Lleida, on configurareu procediments reals de la vostra entitat acompanyats d'especialistes de Gestiona. L'objectiu és que en sortiu amb un procediment reglat a punt per posar en marxa al vostre departament."
+  ],
+  "objectives": {
+    "items": [
+      "Capacitar els usuaris d'àrees gestores perquè dominin totes les possibilitats i eines de configuració de procediments.",
+      "Potenciar l'ús i la parametrització de procediments reglats a Gestiona.",
+      "Fomentar el treball en equip amb usuaris d'altres entitats que treballen amb Gestiona.",
+      "Facilitar un <em>training</em> efectiu de la tramitació reglada en un entorn demo.",
+      "Traslladar la utilitat de la tramitació reglada a la realitat de cada organització.",
+      "Impulsar el creixement professional dels assistents i el reconeixement de la seva tasca per a l'organització."
+    ]
+  },
+  "audience": {
+    "intro": "El programa està orientat al personal que fa tasques d'administració i configuració de tràmits i procediments de Gestiona a l'entitat. Hi poden participar aquests perfils:",
+    "tags": [
+      "Personal tècnic de qualsevol nivell",
+      "Personal administratiu de qualsevol nivell"
+    ],
+    "requirements_intro": "No cal formació específica ni acreditar lloc o categoria professional. Els requisits són:",
+    "requirements": [
+      "Pertànyer a la plantilla d'una entitat que compti amb subscripció de segona generació de Gestiona i en la qual hi hagi almenys una persona certificada en administració avançada de Gestiona.",
+      "Ser usuari de Gestiona amb els permisos necessaris de configuració de procediments (mínim <em>Editar Catàleg (Limitat)</em>).",
+      "Comprometre's a participar en totes les activitats presencials, d'acord amb el calendari proposat."
+    ]
+  },
+  "teachers": {
+    "intro": "El curs l'imparteix un equip d'especialistes en la plataforma Gestiona, amb àmplia experiència en la seva implantació, configuració i ús en l'àmbit de l'administració local.",
+    "names": [
+      "Raúl Mestre",
+      "Elena Serrano",
+      "Javier García-Aráez",
+      "Leyre Martínez",
+      "Pablo Ferrer",
+      "Raúl Argente",
+      "José Manuel Juan",
+      "Pablo Puértolas",
+      "Miguel Ángel Larraga",
+      "Mónica Gálvez"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia semipresencial",
+    "html": "    <p>El Curs de Tramitació Reglada es desenvolupa mitjançant una metodologia semipresencial que combina formació en línia, acompanyament especialitzat i sessions pràctiques presencials. Aquest enfocament permet que els participants adquireixin els coneixements teòrics al seu propi ritme i els consolidin posteriorment mitjançant activitats pràctiques orientades a la configuració i posada en marxa de procediments reglats.</p>\n\n    <h3 class=\"d-subtitle\">Formació en línia</h3>\n    <p>L'itinerari formatiu comença amb un pla d'aprenentatge a l'Academy Gestiona Avança (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>).</p>\n    <p>El programa s'estructura en tres mòduls dissenyats per proporcionar una visió progressiva de la tramitació reglada, des dels seus conceptes fonamentals fins a la configuració de procediments a la plataforma.</p>\n    <p>Com a complement al contingut de cada mòdul, els participants assistiran a tres tallers en línia, un per cada bloc d'aprenentatge, en els quals especialistes en la matèria aprofundiran en els aspectes més rellevants, resoldran dubtes i mostraran exemples pràctics de tràmits de tota mena a l'aplicació.</p>\n    <p>A més, abans de la fase presencial, es farà una sessió específica de resolució de dubtes, destinada a reforçar els coneixements adquirits i preparar els alumnes per al treball pràctic que desenvoluparan posteriorment.</p>\n\n    <h3 class=\"d-subtitle\">Formació presencial</h3>\n    <p>La fase presencial té com a finalitat consolidar els coneixements adquirits durant l'aprenentatge en línia mitjançant l'aplicació pràctica dels continguts sobre casos reals i simulats.</p>\n    <h4 class=\"d-kicker\">Dia 1. Taller grupal guiat</h4>\n    <p>Els participants treballaran de manera col·laborativa en la configuració de procediments i en la resolució de casos d'ús simulats. Aquesta jornada estarà orientada a comprendre la lògica de disseny de la tramitació reglada, les bones pràctiques de configuració i l'aplicació de metodologies comunes.</p>\n    <h4 class=\"d-kicker\">Dia 2. Taller individual guiat</h4>\n    <p>Durant aquesta sessió, cada alumne abordarà la configuració de procediments reals del seu àmbit de treball, aplicant els coneixements adquirits amb el suport dels formadors.</p>\n    <p>Per fer-ho, amb antelació al taller, els alumnes hauran de recopilar material d'un procediment de la seva entitat, sobre el qual es treballarà amb la finalitat de començar a implantar la tramitació reglada al seu departament. Així doncs, l'objectiu és que els participants acabin la formació amb una experiència pràctica directament aplicable a la realitat de la seva entitat.</p>\n    <div class=\"d-callout\">\n        <p>Per a la realització de les activitats pràctiques, els alumnes disposaran d'accés a un <strong>entorn demo de Gestiona</strong>, que els permetrà experimentar, configurar procediments i posar en pràctica els coneixements adquirits al llarg de tot el programa formatiu sense haver d'interferir en l'entorn de producció de Gestiona a la seva entitat.</p>\n    </div>\n\n    <h3 class=\"d-subtitle\">Avaluació del programa</h3>\n    <p>Per superar el programa, l'alumne haurà, d'una banda, de fer tots els continguts proposats a l'Academy, superant els exercicis proposats en cadascun dels blocs i, de l'altra, assistir a les sessions presencials al Hub de Transformació Digital d'ecityclic.</p>\n    <p>A la segona sessió presencial, l'alumne haurà de configurar a l'entorn demo un procediment real de la seva entitat utilitzant la informació recopilada a aquest efecte, tal com se li indicarà al llarg del curs.</p>\n    <p>L'alumne disposarà d'un termini al voltant dels 15 dies per concloure la configuració del procediment treballat durant la sessió presencial, que és el que serà objecte d'avaluació per part dels especialistes.</p>\n    <p>A aquells alumnes interessats a millorar o revisar els seus procediments, així com als que tinguin dubtes, se'ls oferirà un servei de suport telemàtic per assistir-los en la configuració dels seus tràmits i resoldre dubtes del curs amb anterioritat a la data límit d'avaluació.</p>\n    <p>La data límit, així com els aspectes que es revisaran dels procediments en l'avaluació, es comunicaran als alumnes a la sessió d'inici del curs.</p>"
+  },
+  "modules": {
+    "items": [
+      {
+        "kicker": "Mòdul 1",
+        "title": "Tràmits externs intel·ligents",
+        "paragraphs": [
+          "Destinat a aprendre com organitzar els tràmits externs, configurar temes i categories de registre, així com les categories específiques de la seu electrònica per facilitar l'accés als ciutadans.",
+          "També es tractarà la configuració de camps personalitzats del tesaurus, necessaris per a la configuració de formularis intel·ligents i orientats a la dada, que assegurin la captura eficient de la informació.",
+          "A més, s'aborda la configuració de plantilles de formularis utilitzant Markdown Gestiona Code: l'ús de la funció <em>Section</em> per crear paràgrafs condicionals i la funció <em>LET</em> per fer càlculs automàtics dins els formularis. L'enfocament ajudarà a configurar una seu electrònica orientada a la dada i que exploti al màxim les funcionalitats disponibles a Gestiona."
+        ]
+      },
+      {
+        "kicker": "Mòdul 2",
+        "title": "Circuits de resolució",
+        "paragraphs": [
+          "Els circuits de resolució garanteixen la màxima seguretat jurídica i procedimental a l'organització en el procés més important de l'expedient, que és la seva resolució.",
+          "Es tracta del conjunt d'actuacions administratives que es duen a terme des de la tramitació de la proposta de resolució per l'òrgan gestor i l'adopció de l'acord o resolució, fins a la notificació i execució d'aquesta resolució. S'explica la seva conceptualització, configuració i ús dels circuits de resolució singulars i plurals."
+        ]
+      },
+      {
+        "kicker": "Mòdul 3",
+        "title": "Tramitació reglada",
+        "paragraphs": [
+          "S'ofereix una guia pràctica per a la configuració i ús de les tasques reglades en els procediments. Al llarg d'aquest bloc, aprendràs com organitzar la tramitació mitjançant tasques de diferents tipus: document, formulari, lliure, termini, circuit de reglada, operació, avís informatiu, obertura d'expedient derivat i subprocessos.",
+          "També es tractaran els automatismes que permeten que determinades tasques es puguin arribar a executar sense intervenció humana, aconseguint procediments automatitzats.",
+          "Així doncs, s'aconseguirà configurar un procediment reglat mitjançant una seqüència normalitzada de tasques predefinides."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "El programa formatiu es desenvolupa a través d'un itinerari seqüencial que combina aprenentatge en línia, acompanyament especialitzat i formació pràctica presencial, i permet als participants avançar progressivament en l'adquisició i aplicació de coneixements.",
+    "items": [
+      {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
+        "title": "Tres blocs d'aprenentatge en línia",
+        "text": "Els participants completaran tres blocs, dedicant una setmana a cadascun d'ells. En finalitzar cada bloc, se celebrarà un taller en línia en el qual s'aprofundirà en els continguts treballats, es resoldran dubtes i es faran exercicis pràctics guiats.",
+        "onsite": false
+      },
+      {
+        "title": "Primera sessió presencial — taller grupal",
+        "text": "Orientada al desenvolupament d'un taller grupal de configuració de procediments simulats. Aquesta jornada permetrà posar en pràctica els coneixements adquirits en un entorn de treball col·laboratiu.",
+        "onsite": true
+      },
+      {
+        "title": "Setmana de consolidació",
+        "text": "Els participants disposaran d'una setmana addicional per reforçar i consolidar els coneixements obtinguts durant la sessió presencial, i comptaran a més amb una nova sessió en línia de dubtes i acompanyament.",
+        "onsite": false
+      },
+      {
+        "title": "Segona sessió presencial — taller individual",
+        "text": "Centrada en la configuració individual de procediments reals. Durant aquesta jornada, cada participant aplicarà de manera pràctica els coneixements adquirits sobre casos i necessitats concretes.",
+        "onsite": true
+      },
+      {
+        "title": "Repàs, consolidació i avaluació",
+        "text": "Període final de repàs i consolidació de continguts, que culminarà amb l'avaluació d'un exercici pràctic: la configuració i parametrització completa d'un procediment real del negociat i l'entitat de l'alumne.",
+        "onsite": false
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Els dos grups segueixen el mateix programa. El <strong>taller 4 de resolució de dubtes</strong> se celebra entre les dues sessions presencials, per reforçar els coneixements abans del taller individual."
+    ],
+    "groups": [
+      {
+        "name": "Grup 1",
+        "rows": [
+          [
+            "phase",
+            "Arrencada"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
+          [
+            "phase",
+            "Tallers en línia"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 2.</strong> Circuit de resolució"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 3.</strong> Tramitació reglada"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 4.</strong> Resolució de dubtes"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "09:30 – 14:30 h",
+            "<strong>Dia 1.</strong> Taller grupal guiat per configurar procediments i casos d'ús simulats"
+          ],
+          [
+            "row",
+            "",
+            "09:30 – 14:30 h",
+            "<strong>Dia 2.</strong> Taller individual guiat per configurar procediments reals dels alumnes"
+          ]
+        ]
+      },
+      {
+        "name": "Grup 2",
+        "rows": [
+          [
+            "phase",
+            "Arrencada"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
+          [
+            "phase",
+            "Tallers en línia"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 2.</strong> Circuit de resolució"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 3.</strong> Tramitació reglada"
+          ],
+          [
+            "row",
+            "",
+            "08:00 – 09:30 h",
+            "<strong>Taller 4.</strong> Resolució de dubtes"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "09:30 – 14:30 h",
+            "<strong>Dia 1.</strong> Taller grupal guiat per configurar procediments i casos d'ús simulats"
+          ],
+          [
+            "row",
+            "",
+            "09:30 – 14:30 h",
+            "<strong>Dia 2.</strong> Taller individual guiat per configurar procediments reals dels alumnes"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "Els alumnes tindran accés a un pla d'aprenentatge específic a l'entorn de teleformació d'esPublico (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>), de manera il·limitada, excepte en el cas d'aquells que per qualsevol motiu causin baixa o abandonin el programa."
+    ],
+    "schedule": [
+      [
+        "Sessions en línia",
+        "De 08:00 a 09:30 h"
+      ],
+      [
+        "Sessions presencials",
+        "De 09:30 a 14:30 h (dinar de 14:30 a 16:00 h)"
+      ]
+    ],
+    "extra": [
+      {
+        "title": "Entorn demo",
+        "paragraphs": [
+          "Els alumnes tindran accés a un entorn demo de formació per fer les pràctiques i proves dels exercicis del curs, sense tocar l'entorn de producció de la seva entitat."
+        ]
+      }
+    ]
+  }
+}

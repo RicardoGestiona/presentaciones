@@ -1,0 +1,281 @@
+{
+  "order": 2,
+  "slug": "atencio-ciutadania-registre",
+  "title": "Atenció a la ciutadania i registre a Gestiona",
+  "subtitle": "Atenció eficaç i tramitació segura. Tallers pràctics per al personal de registre i per als usuaris que configuren la seu electrònica.",
+  "description": "Formació híbrida sobre atenció a la ciutadania, registre i disseny de la seu electrònica a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "facts": [
+    [
+      "Modalitat",
+      "Híbrida, 3 edicions"
+    ],
+    [
+      "Estructura",
+      "4 tallers en línia d'1 hora i 1 jornada presencial de 6 hores"
+    ],
+    [
+      "Durada",
+      "10 hores de formació i 2 hores de treball sobre la vostra seu"
+    ],
+    [
+      "Places",
+      "Entre 8 i 20 persones per edició (recomanat: 15)"
+    ]
+  ],
+  "context": [
+    "La primera impressió que la ciutadania té de l'administració sovint és una finestreta o una pantalla de la seu electrònica. Si aquella primera atenció és clara i el registre es fa bé, tot el que ve després flueix: menys esmenes, menys derivacions errònies i terminis més curts.",
+    "Hem pensat aquest curs per a les persones que fan aquesta feina cada dia. Treballarem amb casos reals per identificar bé cada sol·licitud, registrar-la amb seguretat i orientar la persona interessada amb criteris comuns.",
+    "També és un curs per als qui configuren la seu electrònica. Durant les setmanes de formació redissenyareu la de la vostra entitat, amb l'acompanyament de l'equip docent, i a la jornada presencial al Hub en presentareu les millores."
+  ],
+  "objectives": {
+    "intro": "En acabar el curs, les persones participants seran capaces d'atendre i registrar sol·licituds a Gestiona de manera correcta. En concret, aprendran a:",
+    "items": [
+      "Identificar les sol·licituds i orientar correctament la persona interessada, amb un llenguatge clar.",
+      "Registrar l'entrada de documentació amb bones pràctiques que garanteixin la traçabilitat.",
+      "Dissenyar i ajustar la seu electrònica de l'entitat, incloent-hi la informació de transparència.",
+      "Personalitzar els tràmits externs i les instàncies que fa servir la ciutadania.",
+      "Conèixer i dominar el funcionament de les integracions amb l'AOC.",
+      "Reduir errors i guanyar autonomia en la personalització de la seu electrònica."
+    ]
+  },
+  "audience": {
+    "intro": "La formació s'adreça al personal que atén la ciutadania i utilitza Gestiona per registrar i canalitzar la documentació, i als usuaris que configuren la seu electrònica de l'entitat:",
+    "tags": [
+      "Oficines d'assistència en matèria de registre",
+      "Personal de registre",
+      "Atenció a la ciutadania",
+      "Usuaris configuradors"
+    ]
+  },
+  "teachers": {
+    "intro": "El curs l'imparteix un equip de consultors de Gestiona especialitzats en atenció a la ciutadania, registre i seu electrònica.",
+    "names": [
+      "Miguel Ángel Larraga",
+      "Leyre Martínez",
+      "Mónica Gálvez"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia híbrida",
+    "html": "    <p>El curs combina tallers pràctics en línia, treball sobre la seu electrònica de cada entitat i una jornada presencial al Hub centrada en exercicis pràctics.</p>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <p>Quatre tallers d'una hora per videoconferència, a través de l'Academy de Gestiona. Cada taller treballa un bloc concret (disseny de la seu, tràmits externs i integracions amb l'AOC) i l'últim es dedica a resoldre dubtes abans de la jornada presencial.</p>\n\n    <h3 class=\"d-subtitle\">Treball sobre la vostra seu electrònica</h3>\n    <p>Entre els tallers, cada participant dedica unes dues hores a redissenyar la seu electrònica de la seva entitat aplicant el que ha après. L'equip docent en fa el seguiment i us assessora en la configuració.</p>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Sis hores al Hub de Lleida dedicades a l'atenció a la ciutadania: anàlisi de casos, simulacres d'atenció i creació d'una pàgina informativa i de la configuració de la seu electrònica.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>A l'inici,</strong> un qüestionari us dona el percentatge de disseny de la vostra seu electrònica com a punt de partida.</li>\n        <li><strong>Durant el curs,</strong> es valoren les pàgines i els tràmits que creeu a la vostra seu.</li>\n        <li><strong>Al final,</strong> exposeu les millores que heu fet i responeu una enquesta de satisfacció. Després es fa un seguiment de l'evolució de la seu.</li>\n    </ul>"
+  },
+  "modules": {
+    "items": [
+      {
+        "kicker": "Bloc 1 · Presencial · 6 h",
+        "title": "Atenció a la ciutadania",
+        "paragraphs": [
+          "Llenguatge clar, identificació de les necessitats de la persona interessada i configuració de la seu electrònica. Es treballa amb l'anàlisi de casos i simulacres d'atenció."
+        ]
+      },
+      {
+        "kicker": "Bloc 2 · En línia · 1 h",
+        "title": "Disseny de la seu electrònica",
+        "paragraphs": [
+          "Identificació dels tràmits i disseny general de la seu electrònica, incloent-hi l'apartat de transparència. Es treballa amb una llista de comprovació interna."
+        ]
+      },
+      {
+        "kicker": "Bloc 3 · En línia · 1 h",
+        "title": "Disseny de tràmits externs",
+        "paragraphs": [
+          "Creació d'un tràmit extern bàsic i personalització de les instàncies que presenta la ciutadania."
+        ]
+      },
+      {
+        "kicker": "Bloc 4 · En línia · 1 h",
+        "title": "Integracions amb l'AOC",
+        "paragraphs": [
+          "Funcionament de les integracions amb l'AOC i com treure'n tot el profit des de Gestiona."
+        ]
+      },
+      {
+        "kicker": "Bloc 5 · En línia · 1 h",
+        "title": "Sessió de dubtes",
+        "paragraphs": [
+          "Resolució dels dubtes sorgits durant els tallers i el treball sobre la seu, abans de la jornada presencial."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "Cada edició segueix el mateix recorregut: primer els tallers en línia i el treball sobre la vostra seu, i al final la jornada presencial al Hub.",
+    "items": [
+      {
+        "title": "Qüestionari inicial",
+        "text": "Mesura el punt de partida del disseny de la vostra seu electrònica."
+      },
+      {
+        "title": "Tallers en línia de disseny de la seu, tràmits externs i integracions AOC",
+        "text": "Tres tallers d'una hora per videoconferència, amb demostracions i casos pràctics."
+      },
+      {
+        "title": "Redisseny de la vostra seu electrònica",
+        "text": "Unes dues hores de treball autònom sobre la seu de la vostra entitat, amb seguiment i assessorament de l'equip docent."
+      },
+      {
+        "title": "Sessió de dubtes",
+        "text": "Un darrer taller en línia per resoldre dubtes abans de la jornada presencial."
+      },
+      {
+        "title": "Jornada presencial al Hub",
+        "text": "Sis hores de casos pràctics, simulacres d'atenció i configuració de la seu electrònica. Acaba amb l'exposició de les millores que heu fet.",
+        "onsite": true
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Hi ha tres edicions previstes amb el mateix programa. Les dates es publicaran properament."
+    ],
+    "tabs_label": "Edicions",
+    "groups": [
+      {
+        "name": "Edició 1",
+        "rows": [
+          [
+            "phase",
+            "Tallers en línia"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 1.</strong> Disseny de la seu electrònica"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 2.</strong> Disseny de tràmits externs"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 3.</strong> Integracions AOC"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 4.</strong> Sessió de dubtes"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Jornada presencial</strong> d'atenció a la ciutadania i configuració de la seu (6 h)"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "Tallers en línia"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 1.</strong> Disseny de la seu electrònica"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 2.</strong> Disseny de tràmits externs"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 3.</strong> Integracions AOC"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 4.</strong> Sessió de dubtes"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Jornada presencial</strong> d'atenció a la ciutadania i configuració de la seu (6 h)"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 3",
+        "rows": [
+          [
+            "phase",
+            "Tallers en línia"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 1.</strong> Disseny de la seu electrònica"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 2.</strong> Disseny de tràmits externs"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 3.</strong> Integracions AOC"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Taller 4.</strong> Sessió de dubtes"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "",
+            "<strong>Jornada presencial</strong> d'atenció a la ciutadania i configuració de la seu (6 h)"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "Els tallers en línia es fan per videoconferència des de l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>). Cal tenir accés a la configuració de la seu electrònica de la vostra entitat, perquè hi treballareu durant el curs."
+    ],
+    "schedule": [
+      [
+        "Tallers en línia",
+        "1 hora cadascun · <span class=\"pendent\">[PENDENT: horari]</span>"
+      ],
+      [
+        "Jornada presencial",
+        "6 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
+      ]
+    ],
+    "extra": []
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "order": 0,
+  "slug": "gestiona-sota-control-apoderats",
+  "title": "Gestiona sota control",
+  "subtitle": "Claus per administrar Gestiona de manera eficaç i segura com a usuari apoderat: usuaris, grups, rols i permisos.",
+  "description": "Taller híbrid per a usuaris apoderats i administradors de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "facts": [
+    [
+      "Modalitat",
+      "Híbrida, 6 edicions"
+    ],
+    [
+      "Estructura",
+      "1 sessió en línia de 2 hores i 1 jornada presencial de 4 hores"
+    ],
+    [
+      "Durada",
+      "6 hores"
+    ],
+    [
+      "Places",
+      "Entre 8 i 20 persones (recomanat: 15), amb 2 docents"
+    ]
+  ],
+  "context": [
+    "Darrere de cada Gestiona que funciona bé hi ha una persona apoderada que el coneix a fons: qui hi té accés, què pot fer cada usuari, quins mòduls estan configurats i com. És una feina amb molta responsabilitat i que sovint s'aprèn sobre la marxa.",
+    "Hem pensat aquest taller tant per a qui acaba d'assumir aquest rol com per a qui ja hi té experiència i vol posar-se al dia. Començarem amb una sessió en línia sobre el paper de l'usuari apoderat i la configuració general, i al Hub practicarem amb exercicis i casos reals de les vostres entitats.",
+    "És, a més, el primer pas d'un itinerari que pot acabar amb la certificació com a usuaris experts de Gestiona."
+  ],
+  "objectives": {
+    "intro": "En acabar el taller, les persones participants seran capaces d'administrar i configurar Gestiona de manera autònoma, eficaç i segura. En concret, sabran:",
+    "items": [
+      "Gestionar usuaris, grups, rols i permisos, adaptant la configuració a l'organització de cada entitat.",
+      "Identificar i aplicar les funcions i responsabilitats principals de l'usuari apoderat.",
+      "Configurar les opcions generals, els mòduls i les funcionalitats de Gestiona.",
+      "Resoldre les situacions de configuració més habituals amb menys dependència del servei de suport."
+    ]
+  },
+  "audience": {
+    "intro": "El taller s'adreça als usuaris apoderats i administradors de Gestiona, tant si s'incorporen ara a aquesta funció com si volen actualitzar o reforçar els seus coneixements:",
+    "tags": [
+      "Nous usuaris apoderats",
+      "Usuaris apoderats amb experiència",
+      "Entitats noves o en reconversió"
+    ],
+    "requirements_title": "Formacions relacionades",
+    "requirements_intro": "Aquest taller és la base d'altres formacions del Hub i de la certificació:",
+    "requirements": [
+      "Resolucions col·legiades a Gestiona: òrgans col·legiats i AVA.",
+      "Eleccions 2027 a Gestiona.",
+      "Certificació en administració avançada de Gestiona."
+    ]
+  },
+  "teachers": {
+    "intro": "El taller l'imparteixen dos consultors de Gestiona especialitzats en configuració i implantació.",
+    "names": [
+      "Miguel Ángel Larraga",
+      "Mónica Gálvez"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia híbrida",
+    "html": "    <p>El taller té un enfocament pràctic i participatiu: explicacions guiades, demostracions i resolució de situacions habituals.</p>\n\n    <h3 class=\"d-subtitle\">Sessió en línia</h3>\n    <p>Dues hores per videoconferència, abans del taller presencial, sobre el paper de l'usuari apoderat i la configuració general de Gestiona, amb demostracions guiades en un entorn demo i temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Quatre hores al Hub de Lleida, amb un portàtil per alumne i l'entorn de formació de Gestiona, dividides en dos tallers:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1 · Administració d'usuaris</strong> (2 hores): exercicis pràctics amb usuaris, grups, rols, accessos i permisos sobre els mòduls.</li>\n        <li><strong>Taller 2 · Casos pràctics</strong> (2 hores): resolució per equips de situacions habituals de configuració i de casos reals de les vostres entitats.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Durant el taller,</strong> es valoren els exercicis pràctics del taller 1.</li>\n        <li><strong>Al final,</strong> es valora la resolució dels casos pràctics del taller 2.</li>\n        <li><strong>En acabar,</strong> responeu una enquesta de satisfacció.</li>\n    </ul>"
+  },
+  "modules": {
+    "items": [
+      {
+        "kicker": "En línia · 1 h",
+        "title": "El paper de l'usuari apoderat",
+        "paragraphs": [
+          "Funcions, responsabilitats, competències i abast del perfil apoderat."
+        ]
+      },
+      {
+        "kicker": "En línia · 1 h",
+        "title": "Configuració i administració de Gestiona",
+        "paragraphs": [
+          "Opcions generals de configuració, gestió de mòduls, funcionalitats i parametrització, amb demostracions i anàlisi de situacions habituals."
+        ]
+      },
+      {
+        "kicker": "Presencial · 2 h",
+        "title": "Administració d'usuaris",
+        "paragraphs": [
+          "Usuaris, grups i rols. Gestió d'accessos i permisos sobre els mòduls."
+        ]
+      },
+      {
+        "kicker": "Presencial · 2 h",
+        "title": "Casos pràctics",
+        "paragraphs": [
+          "Situacions habituals de configuració i casos reals de les entitats, amb temps per resoldre dubtes."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "Cada edició té dos moments: la sessió en línia i, després, la jornada presencial al Hub.",
+    "items": [
+      {
+        "title": "Sessió en línia",
+        "text": "Dues hores sobre el paper de l'usuari apoderat i la configuració general de Gestiona."
+      },
+      {
+        "title": "Jornada presencial al Hub",
+        "text": "Quatre hores amb el taller d'administració d'usuaris i el de casos pràctics.",
+        "onsite": true
+      },
+      {
+        "title": "Tancament",
+        "text": "Enquesta de satisfacció en acabar cada edició."
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Hi ha sis edicions previstes amb el mateix programa. Les dates es publicaran properament."
+    ],
+    "groups": [
+      {
+        "name": "Cada edició",
+        "rows": [
+          [
+            "phase",
+            "En línia"
+          ],
+          [
+            "row",
+            "",
+            "2 hores",
+            "<strong>Sessió en línia.</strong> El paper de l'usuari apoderat i configuració general de Gestiona"
+          ],
+          [
+            "phase",
+            "Presencial"
+          ],
+          [
+            "row",
+            "",
+            "2 hores",
+            "<strong>Taller 1.</strong> Administració d'usuaris"
+          ],
+          [
+            "row",
+            "",
+            "2 hores",
+            "<strong>Taller 2.</strong> Casos pràctics"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>."
+    ],
+    "schedule": [
+      [
+        "Sessió en línia",
+        "2 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ],
+      [
+        "Jornada presencial",
+        "4 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ]
+    ],
+    "extra": [
+      {
+        "title": "Entorn de pràctiques",
+        "paragraphs": [
+          "A la jornada presencial cada alumne disposa d'un portàtil i treballa sobre l'entorn de formació de Gestiona."
+        ]
+      }
+    ]
+  }
+}

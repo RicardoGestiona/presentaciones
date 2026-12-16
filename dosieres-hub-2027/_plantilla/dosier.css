@@ -1,0 +1,428 @@
+/* ==========================================================================
+   Dosier Hub de Transformació Digital — ecityclic 2027 (v3, només web)
+   Ús: <body class="dosier" data-brand="ecityclic"> + blocs .d-*
+
+   Idea de disseny
+   - Capçalera fosca amb el cartell del HUB (el cub): és l'únic moment fort.
+   - Lectura: índex fix a l'esquerra (escriptori) o barra de capítols (mòbil)
+     i una columna de text d'uns 68 caràcters.
+   - Motiu: el quadrat arrodonit del cub (icones de llista, números de mòdul,
+     marcadors de l'itinerari, retrats).
+   - Fons fosc #2f3031 a capçalera i peu: el logo blanc conserva el cercle verd.
+   ========================================================================== */
+
+@font-face { font-family: "Dosier Sans"; font-weight: 400; font-display: swap; src: url("fonts/roboto-400.ttf") format("truetype"); }
+@font-face { font-family: "Dosier Sans"; font-weight: 500; font-display: swap; src: url("fonts/roboto-500.ttf") format("truetype"); }
+@font-face { font-family: "Dosier Sans"; font-weight: 700; font-display: swap; src: url("fonts/roboto-700.ttf") format("truetype"); }
+@font-face { font-family: "Dosier Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/roboto-400-italic.ttf") format("truetype"); }
+@font-face { font-family: "Dosier Slab"; font-weight: 400; font-display: swap; src: url("fonts/roboto-slab-400.ttf") format("truetype"); }
+@font-face { font-family: "Dosier Slab"; font-weight: 700; font-display: swap; src: url("fonts/roboto-slab-700.ttf") format("truetype"); }
+
+:root {
+    --d-green: #7fb927;        /* ecityclic · Pantone 376 */
+    --d-green-deep: #4b7512;   /* text verd sobre blanc (AA) */
+    --d-tint: #eef5e1;
+    --d-dark: #2f3031;         /* fons fosc del manual ecityclic */
+    --d-dark-2: #3a3838;       /* fons del cartell del HUB */
+    --d-ink: #262a24;
+    --d-muted: #61675f;
+    --d-line: #e2e4dd;
+    --d-stone: #f4f3f1;
+    --d-sans: "Dosier Sans", "Roboto", Arial, sans-serif;
+    --d-slab: "Dosier Slab", "Roboto Slab", Georgia, serif;
+    --d-radius: 10px;          /* quadrat arrodonit del cub */
+    --d-measure: 44rem;
+    --d-nav: 15rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body.dosier {
+    margin: 0;
+    font: 400 1.0625rem/1.65 var(--d-sans);
+    color: var(--d-ink);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--d-green-deep); text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:hover { color: var(--d-ink); }
+:focus-visible { outline: 3px solid var(--d-green); outline-offset: 3px; border-radius: 4px; }
+p { margin: 0 0 1em; }
+img { max-width: 100%; display: block; }
+
+.d-skip {
+    position: absolute; left: 1rem; top: -4rem; z-index: 10;
+    padding: .6rem 1rem; background: #fff; color: var(--d-ink); border-radius: 6px;
+}
+.d-skip:focus { top: 1rem; }
+
+/* ---------- Capçalera: façana del HUB a tota pantalla ---------- */
+.d-hero {
+    position: relative; isolation: isolate;
+    min-height: min(100vh, 56rem);
+    display: flex; align-items: flex-end;
+    color: #fff;
+    background: var(--d-dark) url("img/hub-facana.jpg") center 35% / cover no-repeat;
+}
+.d-hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(47,48,49,0) 30%, rgba(47,48,49,.7) 58%, rgba(47,48,49,.97) 100%);
+}
+.d-hero__inner {
+    width: 100%;
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; flex-wrap: wrap;
+    padding: 0 clamp(1.5rem, 5vw, 5rem) clamp(2rem, 5vw, 4rem);
+}
+.d-hero__edition { margin: 0 0 1rem; font-weight: 500; color: #b9e26f; }
+.d-hero__title {
+    hyphens: manual;
+    margin: 0 0 1.25rem;
+    font: 700 clamp(2.3rem, 5vw, 4.2rem)/1.05 var(--d-slab);
+    letter-spacing: -.01em;
+    max-width: 18ch;
+    text-wrap: balance;
+}
+.d-hero__subtitle { margin: 0; max-width: 36rem; font-size: 1.2rem; line-height: 1.5; color: #dcdeda; }
+.d-hero__logo { width: 10.5rem; }
+
+/* Índex (només impressió) + fitxa del curs */
+.d-summary {
+    margin-top: 3.5rem;
+    padding: 1.75rem 2rem;
+    background: var(--d-stone);
+    border-radius: var(--d-radius);
+}
+.d-summary__title { margin: 0 0 1.25rem; font: 700 1.3rem/1.3 var(--d-slab); }
+.d-summary__facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.1rem 2.5rem; }
+.d-summary__facts div { min-width: 0; }
+.d-summary__facts dt { font-size: .85rem; color: var(--d-muted); margin-bottom: .2rem; }
+.d-summary__facts dd { margin: 0; font-weight: 500; line-height: 1.4; }
+
+.d-toc { list-style: none; margin: 0; padding: 0; }
+.d-toc li { display: flex; align-items: baseline; padding: 2.6mm 0; font-size: 11.5pt; }
+.d-toc a { display: flex; flex: 1; align-items: baseline; color: var(--d-ink); text-decoration: none; }
+.d-toc a::after { content: ""; flex: 1; margin: 0 3mm; border-bottom: 1px dotted #b9bdb5; }
+.d-toc__page { min-width: 8mm; text-align: right; font: 700 11pt var(--d-slab); color: var(--d-green-deep); }
+
+/* ---------- Disposició: índex + text ---------- */
+.d-layout {
+    display: grid;
+    grid-template-columns: var(--d-nav) minmax(0, var(--d-measure));
+    gap: clamp(2rem, 5vw, 5rem);
+    padding: 0 clamp(1.5rem, 5vw, 5rem);
+    max-width: calc(var(--d-nav) + var(--d-measure) + 15rem);
+}
+
+.d-nav { position: sticky; top: 0; align-self: start; padding: 3.5rem 0 2rem; max-height: 100vh; overflow-y: auto; }
+.d-nav__label { margin: 0 0 .75rem; font: 700 .95rem var(--d-slab); color: var(--d-ink); }
+.d-nav ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--d-line); }
+.d-nav ol a {
+    display: block;
+    margin-left: -2px;
+    padding: .42rem 0 .42rem 1rem;
+    border-left: 2px solid transparent;
+    color: var(--d-muted);
+    text-decoration: none;
+    font-size: .95rem;
+    line-height: 1.35;
+}
+.d-nav ol a:hover { color: var(--d-ink); }
+.d-nav ol a[aria-current="true"] { color: var(--d-ink); font-weight: 500; border-left-color: var(--d-green); }
+.d-nav__cta {
+    display: inline-block; margin-top: 1.75rem;
+    padding: .7rem 1.1rem; border-radius: 8px;
+    background: var(--d-green); color: var(--d-dark); font-weight: 700; text-decoration: none;
+}
+.d-nav__cta:hover { background: #91cc35; color: var(--d-dark); }
+
+.d-main { padding-bottom: 5rem; min-width: 0; }
+
+/* ---------- Seccions ---------- */
+.d-section { padding-top: 3.5rem; }
+.d-section + .d-section { margin-top: 2.5rem; border-top: 1px solid var(--d-line); }
+.d-title {
+    margin: 0 0 1.5rem;
+    font: 700 clamp(1.75rem, 3vw, 2.2rem)/1.15 var(--d-slab);
+    color: var(--d-ink);
+    text-wrap: balance;
+}
+.d-subtitle { margin: 2.25rem 0 .75rem; font: 700 1.3rem/1.3 var(--d-slab); }
+.d-kicker { margin: 1.5rem 0 .4rem; font: 700 1.05rem/1.4 var(--d-sans); color: var(--d-green-deep); }
+.d-lead { font-size: 1.2rem; line-height: 1.6; }
+
+.d-callout {
+    margin: 1.75rem 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--d-tint);
+    border-radius: var(--d-radius);
+}
+.d-callout p:last-child { margin-bottom: 0; }
+
+/* ---------- Presentació de la directora ---------- */
+.d-letter__head {
+    display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: center;
+    margin-bottom: 1.75rem;
+}
+.d-portrait {
+    width: 5.5rem; height: 5.5rem; border-radius: 16px; object-fit: cover;
+    background: var(--d-dark); color: var(--d-green);
+    display: flex; align-items: center; justify-content: center;
+    font: 700 1.6rem var(--d-slab);
+}
+.d-letter__who { margin: 0; line-height: 1.35; }
+.d-letter__name { display: block; font: 700 1.2rem var(--d-slab); }
+.d-letter__role { color: var(--d-muted); }
+.d-letter__body > p:first-child { font-size: 1.2rem; line-height: 1.6; }
+.d-letter .d-subtitle { margin-top: 2.5rem; }
+.d-letter .d-letter__head + .pendent + .d-letter__body .d-subtitle { margin-top: 1.5rem; }
+/* Els tres valors del Hub */
+.d-values { display: grid; grid-template-columns: 1fr; gap: .75rem; margin: 1.5rem 0 0; }
+@media (min-width: 46rem) { .d-values { grid-template-columns: repeat(3, 1fr); } }
+.d-values div { padding: 1rem 1.15rem; background: var(--d-stone); border-radius: var(--d-radius); }
+.d-values dt { font: 700 1.05rem/1.3 var(--d-slab); color: var(--d-green-deep); margin-bottom: .3rem; }
+.d-values dd { margin: 0; font-size: .95rem; line-height: 1.5; }
+.d-letter__sign { margin-top: 1.5rem; font: 400 1.1rem var(--d-slab); color: var(--d-green-deep); }
+
+/* ---------- Llistes ---------- */
+/* Objectius / requisits: icona de quadrat arrodonit amb ✓, una idea per fila */
+.d-checks { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: .9rem; }
+.d-checks li { position: relative; padding-left: 2.65rem; }
+.d-checks li::before {
+    content: "";
+    position: absolute; left: 0; top: .05rem;
+    width: 1.75rem; height: 1.75rem;
+    border-radius: 7px;
+    background: var(--d-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234b7512' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 1rem no-repeat;
+}
+@media (min-width: 46rem) {
+    .d-checks--grid { grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; }
+}
+
+/* Llista curta en línia (perfils) */
+.d-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; padding: 0; }
+.d-tags li { padding: .4rem .9rem; border-radius: 999px; background: var(--d-stone); border: 1px solid var(--d-line); font-weight: 500; }
+
+/* ---------- Figures ---------- */
+.d-figure { margin: 2rem 0; }
+.d-figure img { width: 100%; border-radius: var(--d-radius); }
+.d-figure figcaption { margin-top: .6rem; font-size: .9rem; color: var(--d-muted); }
+
+/* ---------- Professorat ---------- */
+.d-teachers { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.75rem 2rem; margin-top: 1.25rem; }
+.d-teacher { display: grid; grid-template-columns: 3.25rem 1fr; gap: 1rem; align-items: start; }
+.d-teacher__photo {
+    width: 3.25rem; height: 3.25rem; border-radius: var(--d-radius); object-fit: cover;
+    background: var(--d-tint); color: var(--d-green-deep);
+    display: flex; align-items: center; justify-content: center;
+    font: 700 1rem var(--d-slab);
+}
+.d-teacher__name { margin: 0 0 .25rem; font: 700 1.05rem/1.3 var(--d-slab); }
+.d-teacher__bio { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--d-muted); }
+
+/* ---------- Mòduls (seqüència real: 1 → 3) ---------- */
+.d-module { display: grid; grid-template-columns: 3.25rem 1fr; gap: 1.25rem; margin-bottom: 2.25rem; }
+.d-module__num {
+    width: 3.25rem; height: 3.25rem; border-radius: var(--d-radius);
+    background: var(--d-green); color: var(--d-dark);
+    display: flex; align-items: center; justify-content: center;
+    font: 700 1.5rem var(--d-slab);
+}
+.d-module__title { margin: .55rem 0 .75rem; font: 700 1.3rem/1.3 var(--d-slab); }
+.d-module__title small { display: block; font: 500 .9rem var(--d-sans); color: var(--d-muted); margin-bottom: .15rem; }
+.d-module p:last-child { margin-bottom: 0; }
+
+/* ---------- Itinerari ---------- */
+.d-legend { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 1.5rem 0; padding: 0; list-style: none; font-size: .92rem; color: var(--d-muted); }
+.d-legend li { display: inline-flex; align-items: center; gap: .5rem; }
+.d-legend li::before { content: ""; width: .9rem; height: .9rem; border-radius: 4px; border: 2px solid var(--d-green); background: #fff; }
+.d-legend .is-onsite::before { background: var(--d-green); }
+
+.d-timeline { list-style: none; margin: 0; padding: 0 0 0 2.25rem; position: relative; }
+.d-timeline::before { content: ""; position: absolute; left: .5rem; top: .6rem; bottom: .6rem; width: 2px; background: var(--d-line); }
+.d-timeline li { position: relative; padding-bottom: 1.6rem; }
+.d-timeline li::before {
+    content: ""; position: absolute; left: -2.25rem; top: .3rem;
+    width: 1.1rem; height: 1.1rem; border-radius: 5px;
+    background: #fff; border: 2px solid var(--d-green);
+}
+.d-timeline li.is-onsite::before { background: var(--d-green); }
+.d-timeline__title { margin: 0 0 .3rem; font: 700 1.1rem/1.35 var(--d-slab); }
+.d-timeline p { margin: 0; color: var(--d-muted); }
+
+/* ---------- Calendari amb pestanyes ---------- */
+.d-tabs { display: flex; gap: .5rem; margin: 1.5rem 0 1rem; }
+.d-tabs button {
+    font: 500 1rem var(--d-sans);
+    padding: .55rem 1.1rem; border-radius: 8px;
+    border: 1px solid var(--d-line); background: #fff; color: var(--d-ink); cursor: pointer;
+}
+.d-tabs button[aria-selected="true"] { background: var(--d-dark); border-color: var(--d-dark); color: #fff; }
+
+.d-table-wrap { overflow-x: auto; }
+.d-table { width: 100%; border-collapse: collapse; font-size: .97rem; min-width: 32rem; }
+.d-table th { padding: 0 1rem .6rem 0; text-align: left; font-weight: 500; font-size: .85rem; color: var(--d-muted); border-bottom: 2px solid var(--d-ink); }
+.d-table td { padding: .75rem 1rem .75rem 0; border-bottom: 1px solid var(--d-line); vertical-align: top; }
+.d-table td:first-child { width: 9rem; font-weight: 500; white-space: nowrap; }
+.d-table td:nth-child(2) { width: 8rem; white-space: nowrap; color: var(--d-muted); }
+.d-table .d-phase td { padding: 1.4rem 0 .4rem; font: 700 1rem var(--d-slab); color: var(--d-green-deep); border-bottom: 0; }
+.d-table tbody .d-phase:first-child td { padding-top: .8rem; }
+
+/* ---------- Informació d'interès ---------- */
+.d-kv { display: grid; grid-template-columns: 11rem 1fr; margin: 0 0 1.5rem; }
+.d-kv dt, .d-kv dd { margin: 0; padding: .65rem 0; border-bottom: 1px solid var(--d-line); }
+.d-kv dt { color: var(--d-muted); font-size: .95rem; }
+
+/* ---------- Catàleg de cursos (index.html arrel) ---------- */
+.d-catalog { padding: 3.5rem clamp(1.5rem, 5vw, 5rem) 5rem; max-width: 80rem; }
+.d-courses { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 1.5rem; }
+.d-course { padding: 1.5rem 1.6rem; background: var(--d-stone); border-radius: var(--d-radius); display: flex; flex-direction: column; }
+.d-course__title { margin: 0 0 .6rem; font: 700 1.35rem/1.25 var(--d-slab); }
+.d-course__title a { color: var(--d-ink); text-decoration: none; }
+.d-course__title a:hover { color: var(--d-green-deep); }
+.d-course__text { color: var(--d-muted); flex: 1; }
+.d-course__links { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
+
+/* ---------- Peu ---------- */
+.d-footer {
+    background: var(--d-dark);
+    color: #e6e7e3;
+    padding: 3.5rem clamp(1.5rem, 5vw, 5rem);
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 2rem;
+}
+.d-footer__title { margin: 0 0 1rem; font: 700 1.5rem/1.25 var(--d-slab); color: #fff; }
+.d-footer address { font-style: normal; line-height: 1.8; }
+.d-footer a { color: var(--d-green); }
+.d-footer a:hover { color: #fff; }
+.d-footer__logo { width: 11rem; }
+
+/* ---------- Dades pendents ---------- */
+.pendent { background: #fff2a8; outline: 1px dashed #d4a800; padding: 0 .25rem; color: #6b5300; }
+
+/* ---------- Responsiu ---------- */
+@media (max-width: 60rem) {
+    .d-hero { min-height: 88vh; background-position: 50% 30%; }
+
+    .d-layout { display: block; padding: 0; }
+    .d-nav {
+        position: sticky; top: 0; z-index: 5; max-height: none;
+        padding: 0; background: #fff; border-bottom: 1px solid var(--d-line);
+        overflow-x: auto; scrollbar-width: none;
+    }
+    .d-nav::-webkit-scrollbar { display: none; }
+    .d-nav__label, .d-nav__cta { display: none; }
+    .d-nav ol { display: flex; border-left: 0; padding: 0 1rem; white-space: nowrap; }
+    .d-nav ol a { margin: 0; padding: .9rem .75rem; border-left: 0; border-bottom: 3px solid transparent; }
+    .d-nav ol a[aria-current="true"] { border-bottom-color: var(--d-green); }
+    .d-main { padding: 0 1.5rem 4rem; }
+    html { scroll-padding-top: 4rem; }
+}
+@media (max-width: 34rem) {
+    body.dosier { font-size: 1rem; }
+    .d-kv { grid-template-columns: 1fr; }
+    .d-kv dt { border-bottom: 0; padding-bottom: 0; }
+}
+
+/* Capçalera de grup només per a la impressió (a pantalla hi ha pestanyes) */
+.d-print-only { display: none; }
+
+/* ==========================================================================
+   Impressió / PDF (A4). Es genera amb: python3 -I _plantilla/build.py --pdf
+   ========================================================================== */
+@page {
+    size: A4;
+    margin: 16mm 16mm 18mm;
+    @bottom-left { content: "Hub de Transformació Digital d'ecityclic"; font: 400 7.5pt "Dosier Sans", Arial, sans-serif; color: #8a8f86; }
+    @bottom-right { content: counter(page); font: 700 8.5pt "Dosier Slab", Georgia, serif; color: #4b7512; }
+}
+@page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+@media print {
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; scroll-behavior: auto; }
+    body.dosier { font-size: 9.8pt; line-height: 1.55; }
+    .d-skip, .d-nav, .d-tabs { display: none !important; }
+
+    .d-hero { page: cover; height: 297mm; min-height: 0; break-after: page; background-position: center 40%; }
+    .d-hero__inner { padding: 0 16mm 20mm; }
+    .d-hero__title { font-size: 34pt; }
+    .d-hero__subtitle { font-size: 13pt; }
+
+    /* Pàgina 2: índex a dalt i fitxa del curs al peu */
+    .d-contents { height: 262mm; display: flex; flex-direction: column; break-after: page; padding-top: 8mm; }
+    .d-summary { margin-top: auto; padding: 9mm 10mm; break-inside: avoid; }
+    .d-contents .d-title { font-size: 26pt; margin-bottom: 8mm; }
+    .d-toc li { padding: 3.6mm 0; font-size: 13pt; }
+    .d-toc__page { font-size: 12.5pt; }
+    .d-summary { display: grid; grid-template-columns: 1fr 38mm; grid-template-rows: auto 1fr; column-gap: 9mm; }
+    .d-summary__title { grid-column: 1 / -1; }
+    .d-summary__facts { grid-template-columns: 1fr 1fr; gap: 5mm 8mm; }
+    /* QR d'inscripció */
+    .d-qr { margin: 0; break-inside: avoid; }
+    .d-qr__code { display: block; width: 32mm; height: 32mm; padding: 3mm; background: #fff; border-radius: 6px; }
+    .d-qr figcaption { margin-top: 2.5mm; font-size: 8.5pt; line-height: 1.4; color: var(--d-muted); }
+    .d-qr figcaption strong { display: block; font: 700 12pt var(--d-slab); color: var(--d-green-deep); }
+    .d-summary .d-qr { align-self: start; }
+    .d-footer .d-qr { display: flex; align-items: center; gap: 6mm; }
+    .d-footer .d-qr figcaption { margin: 0; max-width: 70mm; color: #d9dad6; }
+    .d-footer .d-qr figcaption strong { color: #b9e26f; }
+    .d-layout { display: block; padding: 0; max-width: none; }
+    .d-main { padding: 0; }
+
+    /* Seccions seguides: sense salts de pàgina forçats ni espais en blanc */
+    .d-section { padding-top: 0; }
+    /* La presentació ocupa una pàgina sencera; a partir d'Objectius, flux continu */
+    .d-letter { padding-top: 6mm; break-after: page; break-inside: avoid; }
+    .d-letter .d-letter__head { margin-bottom: 4mm; }
+    .d-letter .d-subtitle { margin: 7mm 0 2.5mm; font-size: 13pt; }
+    .d-letter p { margin: 0 0 2.5mm; }
+    .d-values { grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 4mm; }
+    .d-values div { padding: 4mm 4.5mm; }
+    .d-values dt { font-size: 11pt; }
+    .d-values dd { font-size: 9pt; }
+    .d-letter__sign { margin-top: 5mm; }
+    .d-section.d-letter + .d-section { margin-top: 0; padding-top: 6mm; border-top: 0; }
+    .d-section + .d-section { margin-top: 11mm; padding-top: 9mm; border-top: 1px solid var(--d-line); }
+    .d-title { font-size: 21pt; margin-bottom: 6mm; break-after: avoid; }
+    .d-subtitle, .d-kicker, .d-timeline__title, .d-module__title { break-after: avoid; }
+    .d-lead, .d-letter__body > p:first-child { font-size: 11.5pt; }
+
+    .d-checks li, .d-teacher, .d-module, .d-timeline li, .d-callout, .d-figure, .d-table tr, .d-kv { break-inside: avoid; }
+
+    /* Paginació equilibrada: un títol no queda mai sol al peu de pàgina.
+       Títol + paràgraf d'entrada + primer element del bloc viatgen junts. */
+    h2, h3, h4, .d-title, .d-subtitle, .d-phase { break-after: avoid; }
+    /* Títol + entrada (agrupats per dosier.js) reserven (--keep, fixat per dosier.js) l'alçada del primer
+       element del bloc següent: si no hi caben, passen tots junts a la pàgina següent. */
+    .d-keep { display: flow-root; break-inside: avoid; padding-bottom: var(--keep, 20mm); margin-bottom: calc(-1 * var(--keep, 20mm)); }
+    .d-keep > :last-child { margin-bottom: 0; }
+    .d-keep + * { margin-top: 4mm; }
+    p:has(+ :is(ul, ol, dl, .d-teachers, .d-tags, .d-table-wrap, .d-timeline, .d-legend, .d-callout, [role="tabpanel"])) { break-after: avoid; }
+    .d-legend { break-after: avoid; }
+    p { orphans: 3; widows: 3; }
+    /* Peces petites: millor moure-les senceres que partir-les */
+    .d-tags, .d-kv, .d-callout, .d-timeline li, .d-teacher { break-inside: avoid; }
+    .d-figure img { max-height: 95mm; object-fit: cover; }
+    .d-teachers { grid-template-columns: 1fr 1fr; gap: 5mm 8mm; }
+
+    [role="tabpanel"][hidden] { display: block !important; }
+    [role="tabpanel"] + [role="tabpanel"] { margin-top: 8mm; }
+    .d-table-wrap { break-inside: avoid; }
+    .d-figure img[src*="mapa-hub"] { max-height: 60mm; }
+    .d-kv dt { font-size: inherit; }
+    .d-print-only { display: block; }
+    .d-table { min-width: 0; font-size: 9pt; }
+
+    /* Contraportada fosca a pàgina completa */
+    .d-footer {
+        page: cover; break-before: page;
+        height: 297mm; margin: 0; padding: 0 18mm 24mm;
+        display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 14mm;
+    }
+    .d-footer__title { font-size: 22pt; }
+    .d-footer address { font-size: 11pt; }
+    .d-footer__logo { width: 52mm; }
+    a { color: inherit; text-decoration: none; }
+    .d-footer a { color: var(--d-green); }
+}

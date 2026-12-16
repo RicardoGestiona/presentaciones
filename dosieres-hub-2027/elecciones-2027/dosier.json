@@ -1,0 +1,217 @@
+{
+  "order": 5,
+  "slug": "eleccions-2027",
+  "title": "Eleccions 2027 a Gestiona",
+  "subtitle": "Dos tallers per al canvi de corporació: un abans de les eleccions, per als apoderats, i un altre després, per als nous càrrecs públics.",
+  "description": "Tallers del Hub de Transformació Digital d'ecityclic (Lleida) per preparar Gestiona davant les eleccions municipals de 2027 i acompanyar els nous càrrecs públics.",
+  "facts": [
+    [
+      "Modalitat",
+      "Híbrida: webinar, curs a l'Academy i sessió presencial"
+    ],
+    [
+      "Tallers",
+      "Taller 1 a l'abril i maig · Taller 2 al juny i juliol"
+    ],
+    [
+      "Durada",
+      "Taller 1: 2–3 hores presencials · Taller 2: 1 hora presencial"
+    ],
+    [
+      "Places",
+      "Convocatòries de 15 a 20 persones"
+    ]
+  ],
+  "context": [
+    "Les eleccions municipals de 2027 canviaran la composició dels plens, de les juntes de govern i dels equips de govern de molts ajuntaments. A Gestiona, això vol dir revisar òrgans, usuaris, grups, circuits i signatures. Si es prepara amb temps, el canvi és molt més tranquil.",
+    "Per això hem preparat dos tallers. El primer, abans de les eleccions, perquè els apoderats tinguin clares totes les configuracions i trucs necessaris. El segon, després de les preses de possessió, perquè els nous regidors i regidores sàpiguen què és Gestiona i com fer-lo servir des del mòbil.",
+    "Tots dos combinen un webinar, en castellà i en català, contingut a l'Academy i una sessió presencial al Hub. Després del segon taller, un gestor territorial us ajudarà a configurar els mòbils dels nous càrrecs."
+  ],
+  "objectives": {
+    "intro": "Cada taller té un objectiu clar:",
+    "items": [
+      "<strong>Taller 1.</strong> Que els apoderats estiguin preparats per fer a Gestiona totes les configuracions que demana el canvi de corporació.",
+      "<strong>Taller 2.</strong> Que els nous càrrecs públics sàpiguen fer servir Gestiona i la seva aplicació mòbil des del primer dia."
+    ]
+  },
+  "audience": {
+    "intro": "Cada taller té el seu públic:",
+    "tags": [
+      "Taller 1: apoderats de Gestiona",
+      "Taller 2: nous càrrecs públics"
+    ]
+  },
+  "teachers": {
+    "intro": "Els tallers els imparteix un especialista en implantació de Gestiona. Després del taller 2, un gestor territorial dona suport per configurar els mòbils dels nous càrrecs.",
+    "names": [
+      "Raúl Argente"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia híbrida",
+    "html": "    <p>Els dos tallers segueixen el mateix format, pensat perquè cada entitat pugui triar com i quan es forma.</p>\n\n    <h3 class=\"d-subtitle\">Webinar</h3>\n    <p>Una hora en línia amb els continguts del taller. Se'n fa un de general en castellà i, a Catalunya, un altre en català.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Una hora de contingut a l'Academy de Gestiona per repassar-ho al vostre ritme: un curs nou per al taller 1 i un curs de presa de possessió de nous càrrecs per al taller 2.</p>\n\n    <h3 class=\"d-subtitle\">Sessió presencial</h3>\n    <p>Al Hub de Lleida, en convocatòries de 15 a 20 persones. En una mateixa sessió se'n poden fer diverses. El taller 1 dura entre dues i tres hores; el taller 2, una hora.</p>\n\n    <h3 class=\"d-subtitle\">Suport posterior</h3>\n    <p>Després del taller 2, un gestor territorial ajuda els nous càrrecs públics a configurar Gestiona als seus mòbils.</p>"
+  },
+  "modules": {
+    "items": [
+      {
+        "num": "1",
+        "kicker": "Taller 1 · Abril i maig 2027 · Apoderats",
+        "title": "Anticipa't als canvis electorals 2027",
+        "paragraphs": [
+          "Revisió i adaptació de Gestiona abans de les eleccions:"
+        ],
+        "list": [
+          "<strong>Òrgans col·legiats:</strong> modificar la composició del Ple, de la Junta de Govern i de les comissions informatives (crear-ne de noves, reanomenar-les o eliminar-les).",
+          "<strong>Grups polítics:</strong> una funcionalitat nova que probablement encara no heu fet servir.",
+          "<strong>Usuaris:</strong> donar d'alta els nous regidors electes, assignar rols, actualitzar càrrecs de signatura i inhabilitar o inactivar els membres de l'equip de govern sortint.",
+          "<strong>Grups:</strong> revisar-ne la configuració, administrar-ne els membres i incloure-hi els nous regidors delegats.",
+          "<strong>Òrgans unipersonals:</strong> crear, editar o inactivar titulars i adaptar el text de competència per resoldre.",
+          "<strong>Circuits de tramitació:</strong> adaptar signants, validadors i càrrecs en convocatòries, decrets, actes i acords.",
+          "<strong>Circuits de resolució:</strong> adaptar els òrgans resolutoris que hi intervenen o l'enviament previ a la comissió informativa.",
+          "<strong>Tesaurus de tipus usuari:</strong> substituir els regidors sortints pels nous càrrecs.",
+          "<strong>Signatura i esFirma:</strong> procés de ratificació, alta de signatura electrònica al núvol, segells d'òrgan i tramitació de la targeta virtual esFirma.",
+          "<strong>Cerques avançades:</strong> localitzar a cada mòdul els canvis que cal fer, sobretot en circuits i grups."
+        ]
+      },
+      {
+        "num": "2",
+        "kicker": "Taller 2 · Juny i juliol 2027 · Nous càrrecs públics",
+        "title": "Suport als nous càrrecs públics",
+        "paragraphs": [
+          "Primeres passes a Gestiona després de la presa de possessió:"
+        ],
+        "list": [
+          "Com signar a Gestiona i a l'aplicació mòbil.",
+          "Com trobar la informació dins de Gestiona.",
+          "Com actuar com a membre d'un òrgan a la seu electrònica.",
+          "Després, un gestor territorial ajuda a configurar els mòbils."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "Els dos tallers acompanyen el calendari del canvi de corporació.",
+    "items": [
+      {
+        "title": "Abril i maig · Webinar i curs del taller 1",
+        "text": "Una hora de webinar (en castellà o en català) i una hora de curs a l'Academy."
+      },
+      {
+        "title": "Abril i maig · Sessió presencial del taller 1",
+        "text": "Entre dues i tres hores al Hub, abans de les eleccions.",
+        "onsite": true
+      },
+      {
+        "title": "Juny i juliol · Webinar i curs del taller 2",
+        "text": "Una hora de webinar i una hora de curs a l'Academy, després de les preses de possessió."
+      },
+      {
+        "title": "Juny i juliol · Sessió presencial del taller 2",
+        "text": "Una hora al Hub amb els nous càrrecs públics.",
+        "onsite": true
+      },
+      {
+        "title": "Suport del gestor territorial",
+        "text": "Ajuda per configurar Gestiona als mòbils dels nous càrrecs."
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Les dates exactes de cada convocatòria es publicaran properament."
+    ],
+    "tabs_label": "Tallers",
+    "groups": [
+      {
+        "name": "Taller 1",
+        "rows": [
+          [
+            "phase",
+            "En línia"
+          ],
+          [
+            "row",
+            "Abril / maig 2027",
+            "1 hora",
+            "<strong>Webinar en castellà</strong>"
+          ],
+          [
+            "row",
+            "Abril / maig 2027",
+            "1 hora",
+            "<strong>Webinar en català</strong>"
+          ],
+          [
+            "row",
+            "Abril / maig 2027",
+            "1 hora",
+            "<strong>Curs a l'Academy.</strong> Anticipa't als canvis electorals 2027"
+          ],
+          [
+            "phase",
+            "Presencial"
+          ],
+          [
+            "row",
+            "Abril / maig 2027",
+            "2–3 hores",
+            "<strong>Sessió presencial</strong> al Hub de Lleida, abans de les eleccions"
+          ]
+        ]
+      },
+      {
+        "name": "Taller 2",
+        "rows": [
+          [
+            "phase",
+            "En línia"
+          ],
+          [
+            "row",
+            "Juny / juliol 2027",
+            "1 hora",
+            "<strong>Webinar en castellà</strong>"
+          ],
+          [
+            "row",
+            "Juny / juliol 2027",
+            "1 hora",
+            "<strong>Webinar en català</strong>"
+          ],
+          [
+            "row",
+            "Juny / juliol 2027",
+            "1 hora",
+            "<strong>Curs a l'Academy.</strong> Presa de possessió de nous càrrecs"
+          ],
+          [
+            "phase",
+            "Presencial"
+          ],
+          [
+            "row",
+            "Juny / juliol 2027",
+            "1 hora",
+            "<strong>Sessió presencial</strong> al Hub de Lleida, després de les preses de possessió"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "Els cursos són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
+    ],
+    "schedule": [
+      [
+        "Webinars",
+        "1 hora · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ],
+      [
+        "Sessions presencials",
+        "Taller 1: 2–3 hores · Taller 2: 1 hora · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ]
+    ]
+  }
+}

@@ -22,3 +22,6 @@ brainstorming-hub/
 
 # Build autocontenido regenerable (python3 -I promo-certificaciones-seminarios/.tools/build_standalone.py)
 promo-certificaciones-seminarios/index-standalone.html
+
+# Entorno local del generador de dosieres (segno para QR)
+dosieres-hub-2027/_plantilla/.venv/

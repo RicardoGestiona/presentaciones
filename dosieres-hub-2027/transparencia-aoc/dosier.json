@@ -1,0 +1,181 @@
+{
+  "order": 3,
+  "slug": "transparencia-aoc",
+  "title": "Connecta Gestiona amb el Portal de Transparència de l'AOC",
+  "subtitle": "Activa la integració i configura els circuits de tramitació perquè els documents de Gestiona es publiquin sols al portal de transparència.",
+  "description": "Formació híbrida per activar la integració de Gestiona amb el Portal de Transparència de l'AOC, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "facts": [
+    [
+      "Modalitat",
+      "Híbrida, 2 edicions"
+    ],
+    [
+      "Estructura",
+      "2 cursos en línia i 1 sessió presencial de 4 hores"
+    ],
+    [
+      "Durada",
+      "5 hores i mitja"
+    ],
+    [
+      "Places",
+      "16 persones per edició, 1 docent per cada 8"
+    ]
+  ],
+  "context": [
+    "La connexió de Gestiona amb el Portal de Transparència de l'AOC és una de les integracions més útils per a qualsevol ajuntament: el que tramiteu a Gestiona es publica al portal sense tornar-ho a pujar a mà, i les obligacions de publicitat activa es compleixen amb molt menys esforç.",
+    "Aquest curs és molt concret i molt pràctic. Abans de venir fareu dos cursos curts en línia, i a la sessió presencial cadascú activarà la integració a la seva entitat i hi configurarà els circuits de tramitació.",
+    "L'objectiu és que torneu a casa amb la integració funcionant i amb els primers documents ja publicats."
+  ],
+  "objectives": {
+    "intro": "En acabar el curs, cada participant haurà:",
+    "items": [
+      "Activat la integració de Gestiona amb el Portal de Transparència de l'AOC a la seva entitat, si encara no la tenia.",
+      "Configurat diversos circuits de tramitació que publiquen documents al portal.",
+      "Comprovat que els documents tramitats a Gestiona es publiquen al Portal de Transparència de l'AOC."
+    ]
+  },
+  "audience": {
+    "intro": "La formació s'adreça a les persones que configuren Gestiona i a les que mantenen el portal de transparència de l'entitat:",
+    "tags": [
+      "Usuaris configuradors de Gestiona",
+      "Personal responsable del portal de transparència"
+    ],
+    "requirements_intro": "Com que a la sessió presencial treballareu sobre la vostra entitat, cal:",
+    "requirements": [
+      "Tenir permisos a Gestiona per configurar circuits de tramitació i integracions a la vostra entitat.",
+      "Haver completat els dos cursos en línia abans de la sessió presencial."
+    ]
+  },
+  "teachers": {
+    "intro": "La sessió presencial l'imparteixen especialistes en integracions de Gestiona, amb un docent per cada vuit participants.",
+    "names": [
+      "Álvaro Quintano"
+    ]
+  },
+  "methodology": {
+    "title": "Metodologia híbrida",
+    "html": "    <p>El curs combina dos cursos curts en línia, que feu al vostre ritme, amb una sessió presencial de treball individual sobre la vostra entitat.</p>\n\n    <h3 class=\"d-subtitle\">Cursos en línia</h3>\n    <p>Abans de la sessió presencial fareu dos cursos a l'Academy de Gestiona: un sobre els circuits de tramitació (1 hora) i un altre sobre la configuració i l'abast de la integració amb el Portal de Transparència de l'AOC (30 minuts).</p>\n\n    <h3 class=\"d-subtitle\">Sessió presencial</h3>\n    <p>Quatre hores al Hub de Lleida. Cada participant activa la integració a la seva entitat, si encara no la té, i configura diversos circuits de tramitació amb el suport de l'equip docent.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Durant el curs,</strong> es comprova que heu completat els dos cursos en línia.</li>\n        <li><strong>Al final de la sessió presencial,</strong> heu de tenir els circuits de tramitació configurats i la integració activa i en funcionament.</li>\n        <li><strong>En acabar,</strong> responeu una enquesta de satisfacció.</li>\n    </ul>"
+  },
+  "modules": {
+    "items": [
+      {
+        "kicker": "Curs en línia · 1 h",
+        "title": "Els circuits de tramitació de Gestiona",
+        "paragraphs": [
+          "Com es configuren els circuits de tramitació, la peça que fa possible que un document arribi al portal de transparència un cop tramitat."
+        ]
+      },
+      {
+        "kicker": "Curs en línia · 30 min",
+        "title": "Integració amb el Portal de Transparència de l'AOC",
+        "paragraphs": [
+          "Configuració i abast de la integració: què es publica, quan i com es controla des de Gestiona."
+        ]
+      },
+      {
+        "kicker": "Sessió presencial · 4 h",
+        "title": "Configuració i activació a la vostra entitat",
+        "paragraphs": [
+          "Treball individual: activació de la integració i configuració de diversos circuits de tramitació, amb acompanyament de l'equip docent."
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "intro": "El recorregut és curt i té un resultat clar: sortir de la sessió presencial amb la integració en marxa.",
+    "items": [
+      {
+        "title": "Alta als cursos en línia",
+        "text": "Al gener rebreu l'accés als dos cursos de l'Academy."
+      },
+      {
+        "title": "Cursos en línia",
+        "text": "Una hora i mitja de formació al vostre ritme sobre circuits de tramitació i la integració amb l'AOC."
+      },
+      {
+        "title": "Sessió presencial al Hub",
+        "text": "Al febrer, quatre hores per activar la integració i configurar els circuits de la vostra entitat.",
+        "onsite": true
+      },
+      {
+        "title": "Avaluació i tancament",
+        "text": "Comprovació que la integració funciona i enquesta de satisfacció."
+      }
+    ]
+  },
+  "calendar": {
+    "intro": [
+      "Hi ha dues edicions previstes amb el mateix programa."
+    ],
+    "tabs_label": "Edicions",
+    "groups": [
+      {
+        "name": "Edició 1",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Gener 2027",
+            "Al vostre ritme",
+            "<strong>Alta i cursos en línia.</strong> Circuits de tramitació i integració amb el Portal de Transparència de l'AOC"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Febrer 2027",
+            "4 hores",
+            "<strong>Sessió presencial.</strong> Activació de la integració i configuració de circuits"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "",
+            "Al vostre ritme",
+            "<strong>Alta i cursos en línia.</strong> Circuits de tramitació i integració amb el Portal de Transparència de l'AOC"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "",
+            "4 hores",
+            "<strong>Sessió presencial.</strong> Activació de la integració i configuració de circuits"
+          ]
+        ]
+      }
+    ]
+  },
+  "info": {
+    "enrolment": [
+      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "Els cursos en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
+    ],
+    "schedule": [
+      [
+        "Cursos en línia",
+        "Al vostre ritme, abans de la sessió presencial"
+      ],
+      [
+        "Sessió presencial",
+        "4 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
+      ]
+    ]
+  }
+}
