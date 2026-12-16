@@ -148,7 +148,8 @@
         "rows": [
           [
             "phase",
-            "Arrencada"
+            "Arrencada",
+            "kickoff"
           ],
           [
             "row",
@@ -186,7 +187,8 @@
           ],
           [
             "phase",
-            "Formació presencial"
+            "Formació presencial",
+            "presencial"
           ],
           [
             "row",
@@ -207,7 +209,8 @@
         "rows": [
           [
             "phase",
-            "Arrencada"
+            "Arrencada",
+            "kickoff"
           ],
           [
             "row",
@@ -245,7 +248,8 @@
           ],
           [
             "phase",
-            "Formació presencial"
+            "Formació presencial",
+            "presencial"
           ],
           [
             "row",

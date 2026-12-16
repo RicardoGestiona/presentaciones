@@ -19,7 +19,7 @@ Las fotos `hub-facana.jpg`, `hub-ponent.jpg` y `hub-espai.jpg` proceden de ecity
 
 ## Fitxes del catàleg
 
-Cada `dosier.json` indica `pictogram` (nom d'un SVG de `_plantilla/img/pictogrames/`) i `products` (`gestiona`, `ava`, `drag`: alimenten el filtre del catàleg, que mostra els logotips oficials de `_plantilla/img/productes/`, convertits a sRGB i retallats dels JPG CMYK de marca). El gràfic del semestre es genera sol a partir de les dates (dd/mm/aaaa) de les files del calendari.
+Cada `dosier.json` indica `pictogram` (nom d'un SVG de `_plantilla/img/pictogrames/`) i `products` (`gestiona`, `ava`, `drag`: alimenten el filtre del catàleg, que mostra els logotips oficials de `_plantilla/img/productes/`, convertits a sRGB i retallats dels JPG CMYK de marca). El calendari de cada fitxa del catàleg es genera sol a partir de les files del calendari de cada edició o promoció. Les fases porten un tipus com a tercer element: `["phase", "Arrencada", "kickoff"]` per al kick-off i `["phase", "Formació presencial", "presencial"]` per a les jornades presencials. Les dates (dd/mm/aaaa) de les files d'aquestes fases són les que surten a la fitxa. Un kick-off sense data surt com «per fixar». Les edicions iguals d'un sol dia es mostren en una sola fila, amb «o» entre les dates.
 
 ## Filtre del catàleg
 

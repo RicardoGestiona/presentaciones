@@ -307,19 +307,29 @@ img { max-width: 100%; display: block; }
 /* Pictograma del programa */
 .d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; margin-bottom: 1rem; background: var(--d-tint); border-radius: var(--d-radius); }
 .d-course__icon { display: block; width: 100%; height: 100%; color: var(--d-green-deep); --accent: var(--d-green); }
-/* Semestre d'un cop d'ull: jornades presencials de febrer a maig */
-.d-sem { margin: 1.25rem 0 1.1rem; }
-.d-sem__track { position: relative; height: 2.2rem; border-bottom: 2px solid var(--d-line); }
-.d-sem__track--lanes { height: 3.7rem; }
-.d-sem__month { position: absolute; top: 100%; margin-top: .3rem; font-size: .78rem; color: var(--d-muted); }
-.d-sem__month::before { content: ""; position: absolute; left: 0; top: -.8rem; width: 1px; height: .5rem; background: #c9ccc4; }
-.d-sem__dot { position: absolute; bottom: .35rem; width: 1.35rem; height: 1.35rem; margin-left: -.675rem; border-radius: 50%;
-    background: var(--d-green); color: #fff; font-size: .62rem; font-weight: 700; line-height: 1.35rem; text-align: center; }
-.d-sem__dot--pair { background: var(--d-green-deep); }
-.d-sem__link { position: absolute; bottom: .95rem; height: 2px; background: var(--d-green-deep); }
-.d-sem__dot.d-sem__lane2 { bottom: 1.9rem; }
-.d-sem__link.d-sem__lane2 { bottom: 2.5rem; }
-.d-sem__legend { margin: 1.7rem 0 0; font-size: .85rem; color: var(--d-muted); }
+/* Calendari de la fitxa: una fila per edició o promoció, amb el kick-off (si n'hi ha) i les jornades presencials.
+   Cada data és una fulla de calendari: el mes a la franja i el dia a sota. */
+.d-dates { margin: 1.35rem 0 1.4rem; }
+.d-dates__head { margin: 0 0 .65rem; font-size: .85rem; font-weight: 500; color: var(--d-muted); }
+.d-dates__groups { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.d-dates__group { display: grid; grid-template-columns: 5.6rem 1fr; align-items: center; gap: .75rem; }
+.d-dates__name { font: 700 .85rem/1.2 var(--d-slab); color: var(--d-ink); }
+.d-dates__seq { position: relative; display: flex; width: max-content; max-width: 100%; align-items: stretch; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.d-dates__seq::before { content: ""; position: absolute; left: .5rem; right: .5rem; top: 50%; height: 2px; background: #c9ccc4; }
+.d-dates__seq:has(> :only-child)::before, .d-dates__seq--alt::before { display: none; }
+.d-dates__or { align-self: center; font-size: .85rem; font-style: italic; color: var(--d-muted); }
+.d-dates__tile {
+    position: relative; display: flex; flex-direction: column; min-width: 3rem; overflow: hidden;
+    border: 1px solid #c9ccc4; border-radius: 6px; background: #fff; text-align: center;
+}
+.d-dates__band { padding: .22rem .45rem; background: var(--d-green-deep); color: #fff;
+    font-size: .62rem; font-weight: 700; letter-spacing: .06em; line-height: 1.2; text-transform: uppercase; }
+.d-dates__day { padding: .2rem .45rem .28rem; font: 700 1.3rem/1.1 var(--d-slab); color: var(--d-ink); }
+.d-dates__day small { font: 500 .68rem/1 var(--d-sans); color: var(--d-muted); }
+.d-dates__tile--kickoff .d-dates__band { background: var(--d-dark); color: var(--d-green); }
+.d-dates__tile--kickoff.is-pending { border-style: dashed; border-color: #9aa095; }
+.d-dates__tbd { display: flex; flex: 1; align-items: center; justify-content: center; padding: .2rem .5rem;
+    font-size: .75rem; font-style: italic; color: var(--d-muted); }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
 /* ---------- Peu ---------- */

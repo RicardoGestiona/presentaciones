@@ -401,28 +401,35 @@ def render_filters() -> str:
 """
 
 
-SEMESTER = (dt.date(2027, 2, 1), dt.date(2027, 5, 31))
-MONTHS = ((dt.date(2027, 2, 1), "febr."), (dt.date(2027, 3, 1), "març"),
-          (dt.date(2027, 4, 1), "abr."), (dt.date(2027, 5, 1), "maig"))
+MONTH_ABBR = ("gen.", "febr.", "març", "abr.", "maig", "juny", "jul.", "ag.", "set.", "oct.", "nov.", "des.")
 MONTH_NAMES = ("gener", "febrer", "març", "abril", "maig", "juny",
                "juliol", "agost", "setembre", "octubre", "novembre", "desembre")
 DATE_RE = re.compile(r"\b(\d{2})/(\d{2})/(\d{4})\b")
 
 
-def presencial_dates(c: dict) -> list[list[dt.date]]:
-    """On-site days per edition/promotion, read from the calendar rows (no duplicated data)."""
-    groups = []
+def schedule(c: dict) -> list[dict]:
+    """Per edition/promotion: kickoff and on-site days, read from the calendar rows (no duplicated data).
+
+    A phase row may carry a kind as third item: ["phase", "Arrencada", "kickoff"] or
+    ["phase", "Formació presencial", "presencial"]. Rows under a kickoff phase give the kickoff
+    (None while its date is pending); rows under a presencial phase give the on-site days.
+    """
+    out = []
     for g in c["calendar"]["groups"]:
-        days = []
+        kind, kickoff, days, has_kickoff = None, None, [], False
         for row in g["rows"]:
-            m = DATE_RE.search(row[1]) if row[0] == "row" else None
-            if m:
-                d = dt.date(int(m[3]), int(m[2]), int(m[1]))
-                if d not in days:
-                    days.append(d)
-        if days:
-            groups.append(days)
-    return groups
+            if row[0] == "phase":
+                kind = row[2] if len(row) > 2 else None
+                continue
+            m = DATE_RE.search(row[1])
+            d = dt.date(int(m[3]), int(m[2]), int(m[1])) if m else None
+            if kind == "kickoff" and not has_kickoff:
+                has_kickoff, kickoff = True, d
+            elif kind == "presencial" and d and d not in days:
+                days.append(d)
+        if days or has_kickoff:
+            out.append({"name": g["name"], "has_kickoff": has_kickoff, "kickoff": kickoff, "days": sorted(days)})
+    return out
 
 
 def long_date(d: dt.date) -> str:
@@ -430,38 +437,41 @@ def long_date(d: dt.date) -> str:
     return f"{d.day} d'{month}" if month[0] in "aeiou" else f"{d.day} de {month}"
 
 
-def semester_chart(c: dict) -> str:
-    """Feb–May strip with the on-site days: lone dots are alternative dates, joined dots one promotion."""
-    groups = presencial_dates(c)
+def date_tile(d: dt.date | None, kind: str) -> str:
+    """Tear-off calendar tile: month band on top, day below; a kickoff without date reads "per fixar"."""
+    if kind == "kickoff":
+        if d is None:
+            return ('<li class="d-dates__tile d-dates__tile--kickoff is-pending">'
+                    '<span class="d-dates__band">Kick-off</span><span class="d-dates__tbd">per fixar</span></li>')
+        return (f'<li class="d-dates__tile d-dates__tile--kickoff"><span class="d-dates__band">Kick-off</span>'
+                f'<time class="d-dates__day" datetime="{d.isoformat()}" aria-label="Kick-off, {long_date(d)}">'
+                f'{d.day} <small>{MONTH_ABBR[d.month - 1]}</small></time></li>')
+    return (f'<li class="d-dates__tile"><span class="d-dates__band">{MONTH_ABBR[d.month - 1]}</span>'
+            f'<time class="d-dates__day" datetime="{d.isoformat()}" aria-label="Jornada presencial, {long_date(d)}">{d.day}</time></li>')
+
+
+def dates_block(c: dict) -> str:
+    """One row per edition/promotion: its kickoff (if the programme has one) and its on-site days, in order."""
+    groups = schedule(c)
     if not groups:
         return ""
-    start, end = SEMESTER
-    span = (end - start).days
-
-    def x(d: dt.date) -> str:
-        return f"{4 + 92 * (d - start).days / span:.2f}%"
-
-    paired = any(len(g) > 1 for g in groups)
-    marks = []
-    for lane, days in enumerate(groups):
-        lane_class = " d-sem__lane2" if paired and lane % 2 else ""
-        if len(days) > 1:
-            width = f"{92 * (days[-1] - days[0]).days / span:.2f}%"
-            marks.append(f'<span class="d-sem__link{lane_class}" style="left:{x(days[0])};width:{width}"></span>')
-        for d in days:
-            pair = " d-sem__dot--pair" if len(days) > 1 else ""
-            marks.append(f'<span class="d-sem__dot{pair}{lane_class}" style="left:{x(d)}">{d.day}</span>')
-    ticks = "".join(f'<span class="d-sem__month" style="left:{x(d)}">{name}</span>' for d, name in MONTHS)
-    if paired:
-        legend = f"{len(groups)} promocions de {len(groups[0])} jornades presencials"
-        spoken = "; ".join(" i ".join(long_date(d) for d in g) for g in groups)
+    single = all(len(g["days"]) == 1 and not g["has_kickoff"] for g in groups)
+    if single and len(groups) > 1:
+        # Same programme on alternative days: one row of tiles, "o" between them.
+        tiles = '<li class="d-dates__or" aria-hidden="true">o</li>'.join(date_tile(g["days"][0], "presencial") for g in groups)
+        head = "Jornada presencial: trieu una data"
+        body = f'<ol class="d-dates__seq d-dates__seq--alt">{tiles}</ol>'
     else:
-        legend = f"{len(groups)} dates de jornada presencial a triar" if len(groups) > 1 else "1 jornada presencial"
-        spoken = " o ".join(long_date(g[0]) for g in groups)
-    track = "d-sem__track d-sem__track--lanes" if paired else "d-sem__track"
-    return (f'<div class="d-sem">\n'
-            f'                <div class="{track}" role="img" aria-label="Jornades presencials: {spoken}">{ticks}{"".join(marks)}</div>\n'
-            f'                <p class="d-sem__legend">{legend}</p>\n'
+        head = f"{len(groups)} promocions" if len(groups) > 1 else "Calendari"
+        rows = []
+        for g in groups:
+            tiles = ([date_tile(g["kickoff"], "kickoff")] if g["has_kickoff"] else []) + [date_tile(d, "presencial") for d in g["days"]]
+            rows.append(f'<li class="d-dates__group"><span class="d-dates__name">{g["name"]}</span>'
+                        f'<ol class="d-dates__seq">{"".join(tiles)}</ol></li>')
+        body = f'<ul class="d-dates__groups">{"".join(rows)}</ul>'
+    return (f'<div class="d-dates">\n'
+            f'                <p class="d-dates__head">{head}</p>\n'
+            f'                {body}\n'
             f'            </div>')
 
 
@@ -481,7 +491,7 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
             {card_head(c)}
             <h3 class="d-course__title"><a href="{folder.name}/index.html">{c["title"]}</a></h3>
             <p class="d-course__text">{c["subtitle"]}</p>
-            {semester_chart(c)}
+            {dates_block(c)}
             <p class="d-course__links"><a href="{folder.name}/index.html">Consulta el dossier</a><a href="{pdf}" download>Descarrega el PDF</a></p>
         </li>""")
     return f"""<!DOCTYPE html>
