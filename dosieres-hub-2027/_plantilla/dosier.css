@@ -88,14 +88,12 @@ img { max-width: 100%; display: block; }
 .d-hero__subtitle { margin: 0; max-width: 36rem; font-size: 1.2rem; line-height: 1.5; color: #dcdeda; }
 .d-hero__logo { width: 10.5rem; }
 
-/* Índex (només impressió) + fitxa del curs */
+/* Fitxa del curs: secció pròpia després de la presentació */
 .d-summary {
-    margin-top: 3.5rem;
     padding: 1.75rem 2rem;
     background: var(--d-stone);
     border-radius: var(--d-radius);
 }
-.d-summary__title { margin: 0 0 1.25rem; font: 700 1.3rem/1.3 var(--d-slab); }
 .d-summary__facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.1rem 2.5rem; }
 .d-summary__facts div { min-width: 0; }
 .d-summary__facts dt { font-size: .85rem; color: var(--d-muted); margin-bottom: .2rem; }
@@ -400,14 +398,13 @@ img { max-width: 100%; display: block; }
     .d-hero__title { font-size: 34pt; }
     .d-hero__subtitle { font-size: 13pt; }
 
-    /* Pàgina 2: índex a dalt i fitxa del curs al peu */
-    .d-contents { height: 262mm; display: flex; flex-direction: column; break-after: page; padding-top: 8mm; }
-    .d-summary { margin-top: auto; padding: 9mm 10mm; break-inside: avoid; }
+    /* Pàgina 2: índex */
+    .d-contents { break-after: page; padding-top: 8mm; }
+    .d-summary { padding: 9mm 10mm; break-inside: avoid; }
     .d-contents .d-title { font-size: 26pt; margin-bottom: 8mm; }
     .d-toc li { padding: 3.6mm 0; font-size: 13pt; }
     .d-toc__page { font-size: 12.5pt; }
-    .d-summary { display: grid; grid-template-columns: 1fr 38mm; grid-template-rows: auto 1fr; column-gap: 9mm; }
-    .d-summary__title { grid-column: 1 / -1; }
+    .d-summary { display: grid; grid-template-columns: 1fr 38mm; column-gap: 9mm; }
     .d-summary__facts { grid-template-columns: 1fr 1fr; gap: 5mm 8mm; }
     /* QR d'inscripció */
     .d-qr { margin: 0; break-inside: avoid; }

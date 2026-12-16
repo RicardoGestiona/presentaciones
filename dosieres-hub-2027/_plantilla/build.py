@@ -306,35 +306,35 @@ def render_sheet(c: dict) -> str:
     return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
 
 
-def render_contents(c: dict, titles: list[tuple[str, str]], pages: dict[str, int]) -> str:
-    """Index (print only) + course summary sheet (print and screen)."""
+def render_contents(titles: list[tuple[str, str]], pages: dict[str, int]) -> str:
+    """Index (print only)."""
     toc = "\n".join(
         f'            <li><a href="#{sid}">{title}</a><span class="d-toc__page">{pages.get(sid, "")}</span></li>'
         for sid, title in titles)
-    facts = render_sheet(c)
-    return f"""<div class="d-contents">
-    <div class="d-print-only">
-        <h2 class="d-title">Índex</h2>
-        <ol class="d-toc">
+    return f"""<div class="d-contents d-print-only">
+    <h2 class="d-title">Índex</h2>
+    <ol class="d-toc">
 {toc}
-        </ol>
-    </div>
-    <aside class="d-summary" aria-labelledby="fitxa-titol">
-        <h2 class="d-summary__title" id="fitxa-titol">Fitxa del curs</h2>
+    </ol>
+</div>"""
+
+
+def render_summary(c: dict) -> str:
+    """Course sheet, its own section right after the presentation (print adds the enrolment QR)."""
+    return section("fitxa", "Fitxa del curs", f"""    <div class="d-summary">
         <dl class="d-summary__facts">
-{facts}
+{render_sheet(c)}
         </dl>
         {render_qr(c)}
-    </aside>
-</div>"""
+    </div>""")
 
 
 def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None = None) -> str:
     sections = "\n\n".join([
-        render_letter(c, hub), render_objectives(c), render_audience(c), render_teachers(c, bios),
+        render_letter(c, hub), render_summary(c), render_objectives(c), render_audience(c), render_teachers(c, bios),
         render_methodology(c), render_modules(c), render_itinerary(c), render_calendar(c), render_info(c),
     ])
-    contents = render_contents(c, section_titles(sections), pages or {})
+    contents = render_contents(section_titles(sections), pages or {})
     return f"""<!DOCTYPE html>
 <html lang="ca">
 <head>
