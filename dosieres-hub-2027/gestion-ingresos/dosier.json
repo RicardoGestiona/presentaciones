@@ -11,8 +11,8 @@
   "sheet": {
     "direction": "",
     "structure": {
-      "online": "1 curs a l'Academy i 2 sessions en línia de 2 hores",
-      "onsite": "1 jornada presencial de 3 hores"
+      "online": "1 curs a l'Academy i 2 sessions en línia (2h)",
+      "onsite": "1 jornada presencial (3h)"
     },
     "places": "Entre 12 i 15 persones, 1 docent per cada 6"
   },
