@@ -379,25 +379,28 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
 
 # ---------- Catalog card visuals ----------
 PRODUCTS = {"gestiona": "Gestiona", "ava": "AVA", "drag": "DRAG"}
-PROFILES = {"administratiu": "Administratiu", "tecnic": "Tècnic", "politic": "Polític", "policia": "Agent de policia"}
 
 
-def filter_group(key: str, label: str, options: dict[str, str]) -> str:
-    """One single-choice filter group (radio-like toggle buttons); "Tots" clears it."""
-    buttons = [f'<button type="button" class="d-filter__chip" data-filter="{key}" data-value="" aria-pressed="true">Tots</button>']
-    buttons += [f'<button type="button" class="d-filter__chip" data-filter="{key}" data-value="{v}" aria-pressed="false">{name}</button>'
-                for v, name in options.items()]
-    return (f'<div class="d-filter__group" role="group" aria-labelledby="filtre-{key}">'
-            f'<span class="d-filter__label" id="filtre-{key}">{label}</span>{"".join(buttons)}</div>')
+def filter_chip(value: str, content: str, label: str = "") -> str:
+    aria = f' aria-label="{label}"' if label else ""
+    pressed = "true" if not value else "false"
+    return (f'<button type="button" class="d-filter__chip" data-value="{value}"{aria} '
+            f'aria-pressed="{pressed}">{content}</button>')
 
 
 def render_filters() -> str:
-    """Filter bar: hidden until cataleg.js runs, so without JS every programme simply shows."""
+    """Product filter with the official logos: hidden until cataleg.js runs, so without JS every programme shows."""
+    chips = [filter_chip("", "Tots")]
+    chips += [filter_chip(v, f'<img src="_plantilla/img/productes/{v}.jpg" alt="">', name) for v, name in PRODUCTS.items()]
     return f"""    <div class="d-filter" hidden>
-        {filter_group("perfil", "Perfil", PROFILES)}
-        {filter_group("producte", "Producte", PRODUCTS)}
+        <div class="d-filter__group" role="group" aria-labelledby="filtre-producte">
+            <span class="d-filter__label" id="filtre-producte">Filtra per producte</span>{"".join(chips)}
+        </div>
         <p class="d-filter__count" aria-live="polite"></p>
-    </div>"""
+    </div>
+"""
+
+
 SEMESTER = (dt.date(2027, 2, 1), dt.date(2027, 5, 31))
 MONTHS = ((dt.date(2027, 2, 1), "febr."), (dt.date(2027, 3, 1), "març"),
           (dt.date(2027, 4, 1), "abr."), (dt.date(2027, 5, 1), "maig"))
@@ -480,7 +483,7 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     cards = []
     for folder, c in courses:
         pdf = f"{folder.name}/{c['slug']}.pdf"
-        tags = f'data-perfil="{" ".join(c.get("profiles", []))}" data-producte="{" ".join(c.get("products", []))}"'
+        tags = f'data-producte="{" ".join(c.get("products", []))}"'
         cards.append(f"""        <li class="d-course" {tags}>
             {card_head(c)}
             <h3 class="d-course__title"><a href="{folder.name}/index.html">{c["title"]}</a></h3>

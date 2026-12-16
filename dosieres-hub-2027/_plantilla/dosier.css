@@ -286,17 +286,19 @@ img { max-width: 100%; display: block; }
 .d-course__title a { color: var(--d-ink); text-decoration: none; }
 .d-course__title a:hover { color: var(--d-green-deep); }
 .d-course__text { color: var(--d-muted); flex: 1; }
-/* Filtres del catàleg: perfil i producte */
+/* Filtre del catàleg per producte, amb els logotips oficials */
 .d-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2.5rem; margin: 0 0 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--d-line); }
 .d-filter[hidden], .d-filter__empty[hidden], .d-course[hidden] { display: none; }
-.d-filter__group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
-.d-filter__label { margin-right: .35rem; font: 700 1rem/1 var(--d-slab); color: var(--d-ink); }
+.d-filter__group { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.d-filter__label { margin-right: .4rem; font: 700 1rem/1 var(--d-slab); color: var(--d-ink); }
 .d-filter__chip {
-    padding: .5rem .95rem; border: 1px solid #c9ccc4; border-radius: 999px; background: #fff;
+    display: inline-flex; align-items: center; justify-content: center; height: 3rem; padding: 0 1.1rem;
+    border: 1px solid #c9ccc4; border-radius: 999px; background: #fff;
     font: 500 .92rem/1 var(--d-sans); color: var(--d-ink); cursor: pointer;
 }
-.d-filter__chip:hover { border-color: var(--d-green-deep); color: var(--d-green-deep); }
-.d-filter__chip[aria-pressed="true"] { background: var(--d-green-deep); border-color: var(--d-green-deep); color: #fff; }
+.d-filter__chip img { display: block; height: 1.5rem; width: auto; mix-blend-mode: multiply; }
+.d-filter__chip:hover { border-color: var(--d-green-deep); }
+.d-filter__chip[aria-pressed="true"] { background: #eef5e3; border-color: var(--d-green-deep); box-shadow: inset 0 0 0 1px var(--d-green-deep); color: var(--d-green-deep); font-weight: 700; }
 .d-filter__chip:focus-visible, .d-filter__reset:focus-visible { outline: 3px solid var(--d-green); outline-offset: 2px; }
 .d-filter__count { margin: 0 0 0 auto; color: var(--d-muted); font-size: .95rem; }
 .d-filter__empty { padding: 2rem 0; color: var(--d-muted); }

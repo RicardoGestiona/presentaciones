@@ -8,10 +8,6 @@
   "products": [
     "gestiona"
   ],
-  "profiles": [
-    "administratiu",
-    "tecnic"
-  ],
   "facts": [
     [
       "Modalitat",

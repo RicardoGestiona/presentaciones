@@ -9,11 +9,6 @@
     "gestiona",
     "ava"
   ],
-  "profiles": [
-    "administratiu",
-    "tecnic",
-    "politic"
-  ],
   "facts": [
     [
       "Modalitat",
