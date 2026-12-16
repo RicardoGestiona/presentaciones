@@ -8,24 +8,15 @@
   "products": [
     "gestiona"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Semipresencial, 2 promocions"
-    ],
-    [
-      "Estructura",
-      "3 mòduls en línia, 5 sessions virtuals i 2 jornades presencials"
-    ],
-    [
-      "Horaris",
-      "En línia de 08:00 a 09:30 h<br>Presencial de 09:30 a 14:30 h"
-    ],
-    [
-      "Lloc",
-      "Hub d'ecityclic, Parc Agrobiotech (Lleida)"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, 3 mòduls i 4 tallers d'1,5 hores (08:00 – 09:30 h)",
+      "onsite": "2 jornades de 5 hores (09:30 – 14:30 h)"
+    },
+    "places": ""
+  },
   "context": [
     "La tramitació reglada és una de les eines amb més impacte en la modernització d'una entitat. Definir per endavant fluxos, tasques, responsables i terminis redueix la variabilitat, reforça la seguretat jurídica i allibera temps de tasques repetitives per dedicar-lo al que aporta valor: l'anàlisi, el criteri tècnic i l'atenció a la ciutadania.",
     "Per això hem dissenyat el programa de <strong>Tramitació reglada</strong>. Combina l'aprenentatge en línia amb dues jornades de treball al Hub, a Lleida, on configurareu procediments reals de la vostra entitat acompanyats d'especialistes de Gestiona. L'objectiu és que en sortiu amb un procediment reglat a punt per posar en marxa al vostre departament."

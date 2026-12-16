@@ -8,24 +8,15 @@
   "products": [
     "gestiona"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 3 edicions"
-    ],
-    [
-      "Estructura",
-      "2 cursos a l'Academy, 4 tallers en línia d'1 hora i 1 jornada presencial de 6 hores"
-    ],
-    [
-      "Durada",
-      "11 hores i mitja de formació i 2 hores de treball sobre la vostra seu"
-    ],
-    [
-      "Places",
-      "Entre 8 i 20 persones per edició (recomanat: 15)"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, 2 cursos a l'Academy i 4 tallers d'1 hora",
+      "onsite": "1 jornada de 6 hores"
+    },
+    "places": "Entre 8 i 20 persones per edició (recomanat: 15)"
+  },
   "context": [
     "La primera impressió que la ciutadania té de l'administració sovint és una finestreta o una pantalla de la seu electrònica. Si aquella primera atenció és clara i el registre es fa bé, tot el que ve després flueix: menys esmenes, menys derivacions errònies i terminis més curts.",
     "Hem pensat aquest curs per a les persones que fan aquesta feina cada dia. Treballarem amb casos reals per identificar bé cada sol·licitud, registrar-la amb seguretat i orientar la persona interessada amb criteris comuns.",

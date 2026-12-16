@@ -8,24 +8,15 @@
   "products": [
     "gestiona"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 2 edicions"
-    ],
-    [
-      "Estructura",
-      "Curs a l'Academy, 1 taller en línia de 2 hores i 1 jornada presencial de 3 hores"
-    ],
-    [
-      "Durada",
-      "11 hores"
-    ],
-    [
-      "Places",
-      "Entre 12 i 15 persones, 1 docent per cada 6"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, 1 curs a l'Academy i 1 taller de 2 hores",
+      "onsite": "1 jornada de 3 hores"
+    },
+    "places": "Entre 12 i 15 persones, 1 docent per cada 6"
+  },
   "context": [
     "Cobrar una taxa o un preu públic hauria de ser tan senzill per a la ciutadania com per a l'ajuntament. El mòdul de gestió d'ingressos de Gestiona ho fa possible: des de la configuració de cada ingrés fins al pagament a través de la passarel·la.",
     "En aquest curs el coneixereu a fons. Aprendreu a configurar i tramitar taxes, preus públics, l'ICIO i la plusvàlua, i ho practicareu en un taller al Hub.",

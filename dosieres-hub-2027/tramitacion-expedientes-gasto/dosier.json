@@ -8,24 +8,15 @@
   "products": [
     "gestiona"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 2 edicions"
-    ],
-    [
-      "Estructura",
-      "2 cursos a l'Academy, 1 taller en línia de 2 hores i 1 jornada presencial de 7 hores"
-    ],
-    [
-      "Durada",
-      "18 hores"
-    ],
-    [
-      "Places",
-      "Entre 12 i 15 persones, 1 docent per cada 6"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, 2 cursos a l'Academy i 1 taller de 2 hores",
+      "onsite": "1 jornada de 7 hores"
+    },
+    "places": "Entre 12 i 15 persones, 1 docent per cada 6"
+  },
   "context": [
     "Subvencions, ajudes, contractes, processos de selecció… Els expedients amb despesa són una part molt important del catàleg de procediments de qualsevol entitat, i la seva tramitació forma part del dia a dia de l'àrea econòmica i de la intervenció.",
     "En aquest curs veurem com es configuren i es tramiten a Gestiona, amb la fiscalització inclosa: els circuits de resolució amb despesa i la relació amb el mòdul d'Hacienda Local. Ho farem a partir de la casuística real, per assegurar un bon ús de l'eina i evitar males pràctiques.",

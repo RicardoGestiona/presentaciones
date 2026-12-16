@@ -9,24 +9,15 @@
     "gestiona",
     "ava"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 2 promocions"
-    ],
-    [
-      "Estructura",
-      "2 cursos a l'Academy, 3 tallers en línia de 2 hores i 2 jornades presencials"
-    ],
-    [
-      "Durada",
-      "21 hores"
-    ],
-    [
-      "Places",
-      "Entre 12 i 16 persones, amb 4 docents"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, 2 cursos a l'Academy i 3 tallers de 2 hores",
+      "onsite": "2 jornades, de 3 i 5 hores"
+    },
+    "places": "Entre 12 i 16 persones, amb 4 docents"
+  },
   "context": [
     "El maig de 2027 canvien les corporacions, i amb elles els plens, les juntes de govern i les comissions informatives. A Gestiona, això vol dir revisar òrgans, usuaris, grups, circuits i signatures, i tramitar les primeres sessions dels nous equips de govern. Si es prepara amb temps, el canvi és molt més tranquil.",
     "En aquest programa preparareu el canvi de corporació i recorrereu el circuit complet d'una sessió a Gestiona i a AVA: configuració de l'òrgan, convocatòria, celebració, acords, acta i publicació. Acabarem assajant el primer ple, el de constitució de la nova corporació, per equips i amb casos pràctics.",

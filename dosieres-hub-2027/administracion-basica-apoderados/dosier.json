@@ -8,24 +8,15 @@
   "products": [
     "gestiona"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 2 edicions"
-    ],
-    [
-      "Estructura",
-      "1 sessió en línia de 2 hores i 1 jornada presencial de 4 hores"
-    ],
-    [
-      "Durada",
-      "6 hores"
-    ],
-    [
-      "Places",
-      "Entre 8 i 20 persones (recomanat: 15), amb 2 docents"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off i 1 sessió de 2 hores",
+      "onsite": "1 jornada de 4 hores"
+    },
+    "places": "Entre 8 i 20 persones (recomanat: 15), amb 2 docents"
+  },
   "context": [
     "Darrere de cada Gestiona que funciona bé hi ha una persona apoderada que el coneix a fons: qui hi té accés, què pot fer cada usuari, quins mòduls estan configurats i com. És una feina amb molta responsabilitat i que sovint s'aprèn sobre la marxa.",
     "Hem pensat aquest taller tant per a qui acaba d'assumir aquest rol com per a qui ja hi té experiència i vol posar-se al dia. Començarem amb una sessió en línia sobre el paper de l'usuari apoderat i la configuració general, i al Hub practicarem amb exercicis i casos reals de les vostres entitats.",

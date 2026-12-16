@@ -24,3 +24,7 @@ Cada `dosier.json` indica `pictogram` (nom d'un SVG de `_plantilla/img/pictogram
 ## Filtre del catàleg
 
 La pàgina principal es pot filtrar per producte amb els logotips oficials (`_plantilla/cataleg.js`), segons el camp `products` de cada `dosier.json`. El filtre es pot enllaçar: `index.html?producte=drag`.
+
+## Fitxa del curs
+
+Cada `dosier.json` porta un bloc `sheet` amb els camps que s'escriuen a mà: `direction` (direcció del curs), `modality`, `structure.online` i `structure.onsite` (jornades en línia i presencials) i `places`. Un camp buit surt com a «[PENDENT]». La fitxa mostra sempre aquests 6 camps, en aquest ordre: Direcció del curs, Docents especialistes (de `teachers.names`), Modalitat, Estructura, Places i Promocions 2027 (dates presencials de cada edició o promoció, del calendari).

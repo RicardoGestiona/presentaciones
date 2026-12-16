@@ -38,7 +38,7 @@ CHROME_CANDIDATES = [
     "google-chrome",
     "chromium",
 ]
-REQUIRED_KEYS = ("slug", "title", "subtitle", "description", "facts", "context",
+REQUIRED_KEYS = ("slug", "title", "subtitle", "description", "sheet", "context",
                  "objectives", "audience", "teachers", "methodology", "modules",
                  "itinerary", "calendar", "info", "order")
 PENDING = '<span class="pendent">[PENDENT]</span>'
@@ -286,14 +286,33 @@ def section_titles(sections_html: str) -> list[tuple[str, str]]:
     return SECTION_RE.findall(sections_html)
 
 
+def join_ca(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " i " + items[-1]
+
+
+def render_sheet(c: dict) -> str:
+    """Course sheet: the six fixed fields, in order. Teachers and 2027 dates come from the rest of the dossier."""
+    sh = c["sheet"]
+    names = c["teachers"].get("names", [])
+    dates = "<br>".join(f'<strong>{g["name"]}:</strong> {join_ca([long_date(d) for d in g["days"]])}'
+                        for g in schedule(c) if g["days"])
+    structure = "".join(f'<span class="d-summary__line"><span class="d-summary__tag{cls}">{tag}</span><span>{sh["structure"][key]}</span></span>'
+                        for key, tag, cls in (("online", "En línia", ""), ("onsite", "Presencial", " is-onsite")))
+    fields = [("Direcció del curs", sh.get("direction")),
+              ("Docents especialistes", ", ".join(names)),
+              ("Modalitat", sh.get("modality")),
+              ("Estructura", structure),
+              ("Places", sh.get("places")),
+              ("Promocions 2027", dates)]
+    return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
+
+
 def render_contents(c: dict, titles: list[tuple[str, str]], pages: dict[str, int]) -> str:
     """Index (print only) + course summary sheet (print and screen)."""
     toc = "\n".join(
         f'            <li><a href="#{sid}">{title}</a><span class="d-toc__page">{pages.get(sid, "")}</span></li>'
         for sid, title in titles)
-    facts = "\n".join(f"            <div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in c["facts"])
-    place = "" if any(k == "Lloc" for k, _ in c["facts"]) else (
-        "            <div><dt>Lloc</dt><dd>Hub de Transformació Digital d'ecityclic, Parc Agrobiotech (Lleida)</dd></div>")
+    facts = render_sheet(c)
     return f"""<div class="d-contents">
     <div class="d-print-only">
         <h2 class="d-title">Índex</h2>
@@ -305,7 +324,6 @@ def render_contents(c: dict, titles: list[tuple[str, str]], pages: dict[str, int
         <h2 class="d-summary__title" id="fitxa-titol">Fitxa del curs</h2>
         <dl class="d-summary__facts">
 {facts}
-{place}
         </dl>
         {render_qr(c)}
     </aside>

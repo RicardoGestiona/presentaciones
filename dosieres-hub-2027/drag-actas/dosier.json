@@ -8,24 +8,15 @@
   "products": [
     "drag"
   ],
-  "facts": [
-    [
-      "Modalitat",
-      "Híbrida, 2 edicions"
-    ],
-    [
-      "Estructura",
-      "Pla d'aprenentatge a l'Academy, 1 demostració en línia, 1 exercici i 1 taller presencial"
-    ],
-    [
-      "Taller presencial",
-      "4 hores, de 10:30 a 14:30 h"
-    ],
-    [
-      "Places",
-      "Entre 12 i 16 persones, 1 docent per cada 4"
-    ]
-  ],
+  "sheet": {
+    "direction": "",
+    "modality": "Semipresencial: formació en línia i jornades presencials al Hub d'ecityclic (Lleida)",
+    "structure": {
+      "online": "Kick-off, pla d'aprenentatge a l'Academy, 1 demostració d'1,5 hores i 1 exercici pràctic",
+      "onsite": "1 taller de 4 hores (10:30 – 14:30 h)"
+    },
+    "places": "Entre 12 i 16 persones, 1 docent per cada 4"
+  },
   "context": [
     "Moltes policies locals encara redacten les actes en Word, o fan servir DRAGOnline només per guardar-hi fitxers. Es pot fer molt més: el mòdul <em>Actas y Diligencias</em> permet reproduir els vostres models propis i omplir-los durant l'actuació, des del mòbil o la tauleta.",
     "En aquest curs aprendreu a personalitzar les actes amb camps, seccions i camps personalitzats, i veureu com integrar-hi la signatura biomètrica amb VIDSigner.",
