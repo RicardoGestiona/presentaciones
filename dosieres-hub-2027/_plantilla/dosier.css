@@ -276,14 +276,18 @@ img { max-width: 100%; display: block; }
 .d-kv dt { color: var(--d-muted); font-size: .95rem; }
 
 /* ---------- Catàleg de cursos (index.html arrel) ---------- */
-.d-catalog { padding: 3.5rem clamp(1.5rem, 5vw, 5rem) 5rem; max-width: 80rem; }
-.d-courses { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 1.5rem; }
-.d-course { padding: 1.5rem 1.6rem; background: var(--d-stone); border-radius: var(--d-radius); display: flex; flex-direction: column; }
+.d-catalog { padding: 3.5rem clamp(1.5rem, 5vw, 5rem) 5rem; }
+/* Column count per breakpoint (1 / 2 / 5 balances the 10 courses); flex so an
+   incomplete last row still stretches to the full width if the count changes. */
+.d-courses { --cols: 1; --gap: clamp(1rem, 1.6vw, 1.75rem); list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap); }
+@media (min-width: 44rem) { .d-courses { --cols: 2; } }
+@media (min-width: 110rem) { .d-courses { --cols: 5; } }
+.d-course { flex: 1 1 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); padding: 1.5rem 1.6rem; background: var(--d-stone); border-radius: var(--d-radius); display: flex; flex-direction: column; }
 .d-course__title { margin: 0 0 .6rem; font: 700 1.35rem/1.25 var(--d-slab); }
 .d-course__title a { color: var(--d-ink); text-decoration: none; }
 .d-course__title a:hover { color: var(--d-green-deep); }
 .d-course__text { color: var(--d-muted); flex: 1; }
-.d-course__links { display: flex; gap: 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
+.d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
 /* ---------- Peu ---------- */
 .d-footer {
