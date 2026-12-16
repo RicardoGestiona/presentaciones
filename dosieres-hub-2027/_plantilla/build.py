@@ -291,7 +291,7 @@ def join_ca(items: list[str]) -> str:
 
 
 def render_sheet(c: dict) -> str:
-    """Course sheet: the six fixed fields, in order. Teachers and 2027 dates come from the rest of the dossier."""
+    """Course sheet: the five fixed fields, in order. Teachers and 2027 dates come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     dates = "<br>".join(f'<strong>{g["name"]}:</strong> {join_ca([long_date(d) for d in g["days"]])}'
@@ -300,7 +300,6 @@ def render_sheet(c: dict) -> str:
                         for key, tag, cls in (("online", "En línia", ""), ("onsite", "Presencial", " is-onsite")))
     fields = [("Direcció del curs", sh.get("direction")),
               ("Docents especialistes", ", ".join(names)),
-              ("Modalitat", sh.get("modality")),
               ("Estructura", structure),
               ("Places", sh.get("places")),
               ("Promocions 2027", dates)]
