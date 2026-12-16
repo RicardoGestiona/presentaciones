@@ -98,11 +98,6 @@ img { max-width: 100%; display: block; }
 .d-summary__facts div { min-width: 0; }
 .d-summary__facts dt { font-size: .85rem; color: var(--d-muted); margin-bottom: .2rem; }
 .d-summary__facts dd { margin: 0; font-weight: 500; line-height: 1.4; }
-.d-summary__line { display: grid; grid-template-columns: auto 1fr; gap: .55rem; align-items: baseline; }
-.d-summary__line + .d-summary__line { margin-top: .35rem; }
-.d-summary__tag { min-width: 5.4rem; padding: .1rem .45rem; border: 1px solid var(--d-green-deep); border-radius: 3px; background: #fff;
-    color: var(--d-green-deep); font-size: .7rem; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .04em; }
-.d-summary__tag.is-onsite { background: var(--d-green-deep); color: #fff; }
 
 .d-toc { list-style: none; margin: 0; padding: 0; }
 .d-toc li { display: flex; align-items: baseline; padding: 2.6mm 0; font-size: 11.5pt; }

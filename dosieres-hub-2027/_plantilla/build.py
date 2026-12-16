@@ -286,27 +286,20 @@ def section_titles(sections_html: str) -> list[tuple[str, str]]:
     return SECTION_RE.findall(sections_html)
 
 
-def join_ca(items: list[str]) -> str:
-    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " i " + items[-1]
-
-
 def render_sheet(c: dict) -> str:
-    """Course sheet: the six fixed fields, in order. Teachers, kickoff and 2027 dates come from the rest of the dossier."""
+    """Course sheet: the six fixed fields, in order. Teachers, kickoff days and the number of 2027 promotions come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
     kickoffs = "<br>".join(f'<strong>{g["name"]}:</strong> {long_date(g["kickoff"]) if g["kickoff"] else PENDING}'
                            for g in groups if g["has_kickoff"])
-    dates = "<br>".join(f'<strong>{g["name"]}:</strong> {join_ca([long_date(d) for d in g["days"]])}'
-                        for g in groups if g["days"])
-    structure = "".join(f'<span class="d-summary__line"><span class="d-summary__tag{cls}">{tag}</span><span>{sh["structure"][key]}</span></span>'
-                        for key, tag, cls in (("online", "En línia", ""), ("onsite", "Presencial", " is-onsite")))
+    structure = f'{sh["structure"]["online"]}<br>{sh["structure"]["onsite"]}'
     fields = [("Direcció del curs", sh.get("direction")),
               ("Docents especialistes", ", ".join(names)),
               ("Estructura", structure),
               ("Places", sh.get("places")),
               ("Kick-off", kickoffs),
-              ("Promocions 2027", dates)]
+              ("Promocions 2027", str(len(groups)))]
     return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
 
 
