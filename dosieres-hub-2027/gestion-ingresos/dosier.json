@@ -93,6 +93,11 @@
     "intro": "El recorregut va de la teoria a la pràctica en tres passos.",
     "items": [
       {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
         "title": "Curs a l'Academy",
         "text": "Sis hores de contingut teòric al vostre ritme."
       },
@@ -116,6 +121,17 @@
       {
         "name": "Edició 1",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"
@@ -148,6 +164,17 @@
       {
         "name": "Edició 2",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"

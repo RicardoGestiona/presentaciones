@@ -316,8 +316,7 @@ img { max-width: 100%; display: block; }
 .d-dates__name { font: 700 .85rem/1.2 var(--d-slab); color: var(--d-ink); }
 .d-dates__seq { position: relative; display: flex; width: max-content; max-width: 100%; align-items: stretch; gap: .6rem; margin: 0; padding: 0; list-style: none; }
 .d-dates__seq::before { content: ""; position: absolute; left: .5rem; right: .5rem; top: 50%; height: 2px; background: #c9ccc4; }
-.d-dates__seq:has(> :only-child)::before, .d-dates__seq--alt::before { display: none; }
-.d-dates__or { align-self: center; font-size: .85rem; font-style: italic; color: var(--d-muted); }
+.d-dates__seq:has(> :only-child)::before { display: none; }
 .d-dates__tile {
     position: relative; display: flex; flex-direction: column; min-width: 3rem; overflow: hidden;
     border: 1px solid #c9ccc4; border-radius: 6px; background: #fff; text-align: center;

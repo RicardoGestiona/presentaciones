@@ -451,24 +451,23 @@ def date_tile(d: dt.date | None, kind: str) -> str:
 
 
 def dates_block(c: dict) -> str:
-    """One row per edition/promotion: its kickoff (if the programme has one) and its on-site days, in order."""
+    """One row per edition/promotion: its kickoff and its on-site days, in order."""
     groups = schedule(c)
     if not groups:
         return ""
-    single = all(len(g["days"]) == 1 and not g["has_kickoff"] for g in groups)
-    if single and len(groups) > 1:
-        # Same programme on alternative days: one row of tiles, "o" between them.
-        tiles = '<li class="d-dates__or" aria-hidden="true">o</li>'.join(date_tile(g["days"][0], "presencial") for g in groups)
-        head = "Jornada presencial: trieu una data"
-        body = f'<ol class="d-dates__seq d-dates__seq--alt">{tiles}</ol>'
+    n = len(groups)
+    if n == 1:
+        head = "Calendari"
+    elif c["calendar"].get("tabs_label", "").lower().startswith("edic"):
+        head = f"{n} edicions amb el mateix programa: trieu-ne una"
     else:
-        head = f"{len(groups)} promocions" if len(groups) > 1 else "Calendari"
-        rows = []
-        for g in groups:
-            tiles = ([date_tile(g["kickoff"], "kickoff")] if g["has_kickoff"] else []) + [date_tile(d, "presencial") for d in g["days"]]
-            rows.append(f'<li class="d-dates__group"><span class="d-dates__name">{g["name"]}</span>'
-                        f'<ol class="d-dates__seq">{"".join(tiles)}</ol></li>')
-        body = f'<ul class="d-dates__groups">{"".join(rows)}</ul>'
+        head = f"{n} promocions"
+    rows = []
+    for g in groups:
+        tiles = ([date_tile(g["kickoff"], "kickoff")] if g["has_kickoff"] else []) + [date_tile(d, "presencial") for d in g["days"]]
+        rows.append(f'<li class="d-dates__group"><span class="d-dates__name">{g["name"]}</span>'
+                    f'<ol class="d-dates__seq">{"".join(tiles)}</ol></li>')
+    body = f'<ul class="d-dates__groups">{"".join(rows)}</ul>'
     return (f'<div class="d-dates">\n'
             f'                <p class="d-dates__head">{head}</p>\n'
             f'                {body}\n'

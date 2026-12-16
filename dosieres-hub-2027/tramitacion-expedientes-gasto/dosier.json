@@ -102,6 +102,11 @@
     "intro": "El recorregut segueix el fil de l'expedient, de la teoria a la pràctica.",
     "items": [
       {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
         "title": "Cursos a l'Academy",
         "text": "Expedients amb despesa (6 h) i aplicació de factures (3 h), al vostre ritme."
       },
@@ -125,6 +130,17 @@
       {
         "name": "Edició 1",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"
@@ -157,6 +173,17 @@
       {
         "name": "Edició 2",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"

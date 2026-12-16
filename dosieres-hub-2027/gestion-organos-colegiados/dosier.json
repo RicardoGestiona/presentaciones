@@ -136,6 +136,11 @@
     "intro": "Cada promoció combina els tallers en línia amb dues jornades presencials al Hub, abans del canvi de corporació.",
     "items": [
       {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
         "title": "Cursos a l'Academy",
         "text": "Òrgans col·legiats i canvis electorals, abans i durant els tallers."
       },
@@ -164,6 +169,17 @@
       {
         "name": "Promoció 1",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació presencial",
@@ -213,6 +229,17 @@
       {
         "name": "Promoció 2",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació presencial",

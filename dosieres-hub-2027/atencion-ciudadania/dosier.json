@@ -120,6 +120,11 @@
     "intro": "Cada edició segueix el mateix recorregut: primer els tallers en línia i el treball sobre la vostra seu, i al final la jornada presencial al Hub.",
     "items": [
       {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
         "title": "Qüestionari inicial",
         "text": "Mesura el punt de partida del disseny de la vostra seu electrònica."
       },
@@ -155,6 +160,17 @@
       {
         "name": "Edició 1",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"
@@ -207,6 +223,17 @@
         "rows": [
           [
             "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
+          [
+            "phase",
             "Formació en línia"
           ],
           [
@@ -255,6 +282,17 @@
       {
         "name": "Edició 3",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "Formació en línia"

@@ -101,6 +101,11 @@
     "intro": "Cada edició té dos moments: la sessió en línia i, després, la jornada presencial al Hub.",
     "items": [
       {
+        "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
+        "text": "Es presenten els objectius del programa, la metodologia de treball i el calendari d'activitats i fites principals del curs.",
+        "onsite": false
+      },
+      {
         "title": "Sessió en línia",
         "text": "Dues hores sobre el paper de l'usuari apoderat i la configuració general de Gestiona."
       },
@@ -124,6 +129,17 @@
       {
         "name": "Edició 1",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "En línia"
@@ -150,6 +166,17 @@
       {
         "name": "Edició 2",
         "rows": [
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
           [
             "phase",
             "En línia"
