@@ -4,6 +4,10 @@
   "title": "Gestió d'ingressos amb Gestiona",
   "subtitle": "Què hi ha darrere del botó «Pagar»? Configura taxes, preus públics, ICIO i plusvàlua municipal i descobreix com funciona la passarel·la de pagament als teus tràmits.",
   "description": "Formació híbrida en el mòdul de gestió d'ingressos de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "ingressos",
+  "products": [
+    "gestiona"
+  ],
   "facts": [
     [
       "Modalitat",

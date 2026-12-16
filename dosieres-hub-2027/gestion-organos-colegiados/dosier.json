@@ -4,6 +4,11 @@
   "title": "Gestió d'òrgans col·legiats en any electoral",
   "subtitle": "Prepara el canvi de corporació, assaja el primer ple, el de constitució de la nova corporació, i experimenta amb totes les funcionalitats d'AVA.",
   "description": "Formació híbrida en òrgans col·legiats, AVA i canvi de corporació a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "organs",
+  "products": [
+    "gestiona",
+    "ava"
+  ],
   "facts": [
     [
       "Modalitat",

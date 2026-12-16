@@ -4,6 +4,10 @@
   "title": "Administració bàsica de Gestiona per a apoderats",
   "subtitle": "Una companya canvia d'àrea: quins permisos li dones? Apareix un mòdul nou: com el configures? Practica diferents situacions a partir de casos reals.",
   "description": "Taller híbrid per a usuaris apoderats i administradors de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "apoderats",
+  "products": [
+    "gestiona"
+  ],
   "facts": [
     [
       "Modalitat",

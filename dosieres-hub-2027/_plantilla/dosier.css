@@ -286,6 +286,28 @@ img { max-width: 100%; display: block; }
 .d-course__title a { color: var(--d-ink); text-decoration: none; }
 .d-course__title a:hover { color: var(--d-green-deep); }
 .d-course__text { color: var(--d-muted); flex: 1; }
+/* Capçalera de la fitxa: pictograma del programa i anagrames dels productes */
+.d-course__head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; background: var(--d-tint); border-radius: var(--d-radius); }
+.d-course__icon { display: block; width: 100%; height: 100%; color: var(--d-green-deep); --accent: var(--d-green); }
+.d-course__products { display: flex; flex-direction: column; align-items: flex-end; gap: .45rem; }
+.d-product { display: inline-flex; align-items: center; gap: .45rem; font: 700 .9rem/1 var(--d-sans); }
+.d-product img { height: 1.6rem; width: auto; }
+.d-product--gestiona { color: #00728a; }  /* colors dels logotips oficials */
+.d-product--ava, .d-product--drag { color: #0f3f6e; }
+/* Semestre d'un cop d'ull: jornades presencials de febrer a maig */
+.d-sem { margin: 1.25rem 0 1.1rem; }
+.d-sem__track { position: relative; height: 2.2rem; border-bottom: 2px solid var(--d-line); }
+.d-sem__track--lanes { height: 3.7rem; }
+.d-sem__month { position: absolute; top: 100%; margin-top: .3rem; font-size: .78rem; color: var(--d-muted); }
+.d-sem__month::before { content: ""; position: absolute; left: 0; top: -.8rem; width: 1px; height: .5rem; background: #c9ccc4; }
+.d-sem__dot { position: absolute; bottom: .35rem; width: 1.35rem; height: 1.35rem; margin-left: -.675rem; border-radius: 50%;
+    background: var(--d-green); color: #fff; font-size: .62rem; font-weight: 700; line-height: 1.35rem; text-align: center; }
+.d-sem__dot--pair { background: var(--d-green-deep); }
+.d-sem__link { position: absolute; bottom: .95rem; height: 2px; background: var(--d-green-deep); }
+.d-sem__dot.d-sem__lane2 { bottom: 1.9rem; }
+.d-sem__link.d-sem__lane2 { bottom: 2.5rem; }
+.d-sem__legend { margin: 1.7rem 0 0; font-size: .85rem; color: var(--d-muted); }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
 /* ---------- Peu ---------- */

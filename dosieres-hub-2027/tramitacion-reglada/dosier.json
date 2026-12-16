@@ -4,6 +4,10 @@
   "title": "Tramitació reglada",
   "subtitle": "Automatitza tasques d'un procediment real a Gestiona i configura els teus propis procediments per portar la tramitació a Gestiona al següent nivell.",
   "description": "Programa de formació semipresencial per a usuaris tramitadors de Gestiona al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "tramitacio",
+  "products": [
+    "gestiona"
+  ],
   "facts": [
     [
       "Modalitat",

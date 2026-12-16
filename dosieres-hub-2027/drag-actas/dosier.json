@@ -4,6 +4,10 @@
   "title": "DRAG Actes",
   "subtitle": "Personalitza tots els documents i models i fes que la tramitació de documentació amb DRAG s'adapti al 100 % a la teva entitat.",
   "description": "Formació híbrida per personalitzar les actes administratives de la Policia Local a DRAGOnline, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "drag",
+  "products": [
+    "drag"
+  ],
   "facts": [
     [
       "Modalitat",

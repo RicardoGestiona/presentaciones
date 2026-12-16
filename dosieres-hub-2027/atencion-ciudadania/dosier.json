@@ -4,6 +4,10 @@
   "title": "Atenció a la ciutadania",
   "subtitle": "Aprèn a orientar qui es relaciona amb la teva entitat, presencialment o telemàticament. Millora l'atenció a l'OAC, a la seu electrònica i al portal de transparència.",
   "description": "Formació híbrida sobre atenció a la ciutadania, registre, seu electrònica i Portal de Transparència de l'AOC a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "atencio",
+  "products": [
+    "gestiona"
+  ],
   "facts": [
     [
       "Modalitat",

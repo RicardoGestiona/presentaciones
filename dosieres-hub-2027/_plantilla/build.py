@@ -16,6 +16,7 @@ Content strings are trusted HTML authored in this repo (inline tags only).
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import re
 import unicodedata
@@ -376,13 +377,91 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
 """
 
 
+# ---------- Catalog card visuals ----------
+PRODUCTS = {"gestiona": "Gestiona", "ava": "AVA", "drag": "DRAG"}
+SEMESTER = (dt.date(2027, 2, 1), dt.date(2027, 5, 31))
+MONTHS = ((dt.date(2027, 2, 1), "febr."), (dt.date(2027, 3, 1), "març"),
+          (dt.date(2027, 4, 1), "abr."), (dt.date(2027, 5, 1), "maig"))
+MONTH_NAMES = ("gener", "febrer", "març", "abril", "maig", "juny",
+               "juliol", "agost", "setembre", "octubre", "novembre", "desembre")
+DATE_RE = re.compile(r"\b(\d{2})/(\d{2})/(\d{4})\b")
+
+
+def presencial_dates(c: dict) -> list[list[dt.date]]:
+    """On-site days per edition/promotion, read from the calendar rows (no duplicated data)."""
+    groups = []
+    for g in c["calendar"]["groups"]:
+        days = []
+        for row in g["rows"]:
+            m = DATE_RE.search(row[1]) if row[0] == "row" else None
+            if m:
+                d = dt.date(int(m[3]), int(m[2]), int(m[1]))
+                if d not in days:
+                    days.append(d)
+        if days:
+            groups.append(days)
+    return groups
+
+
+def long_date(d: dt.date) -> str:
+    month = MONTH_NAMES[d.month - 1]
+    return f"{d.day} d'{month}" if month[0] in "aeiou" else f"{d.day} de {month}"
+
+
+def semester_chart(c: dict) -> str:
+    """Feb–May strip with the on-site days: lone dots are alternative dates, joined dots one promotion."""
+    groups = presencial_dates(c)
+    if not groups:
+        return ""
+    start, end = SEMESTER
+    span = (end - start).days
+
+    def x(d: dt.date) -> str:
+        return f"{4 + 92 * (d - start).days / span:.2f}%"
+
+    paired = any(len(g) > 1 for g in groups)
+    marks = []
+    for lane, days in enumerate(groups):
+        lane_class = " d-sem__lane2" if paired and lane % 2 else ""
+        if len(days) > 1:
+            width = f"{92 * (days[-1] - days[0]).days / span:.2f}%"
+            marks.append(f'<span class="d-sem__link{lane_class}" style="left:{x(days[0])};width:{width}"></span>')
+        for d in days:
+            pair = " d-sem__dot--pair" if len(days) > 1 else ""
+            marks.append(f'<span class="d-sem__dot{pair}{lane_class}" style="left:{x(d)}">{d.day}</span>')
+    ticks = "".join(f'<span class="d-sem__month" style="left:{x(d)}">{name}</span>' for d, name in MONTHS)
+    if paired:
+        legend = f"{len(groups)} promocions de {len(groups[0])} jornades presencials"
+        spoken = "; ".join(" i ".join(long_date(d) for d in g) for g in groups)
+    else:
+        legend = f"{len(groups)} dates de jornada presencial a triar" if len(groups) > 1 else "1 jornada presencial"
+        spoken = " o ".join(long_date(g[0]) for g in groups)
+    track = "d-sem__track d-sem__track--lanes" if paired else "d-sem__track"
+    return (f'<div class="d-sem">\n'
+            f'                <div class="{track}" role="img" aria-label="Jornades presencials: {spoken}">{ticks}{"".join(marks)}</div>\n'
+            f'                <p class="d-sem__legend">{legend}</p>\n'
+            f'            </div>')
+
+
+def card_head(c: dict) -> str:
+    """Programme pictogram (inline SVG, inherits colour) and the anagrams of the products it covers."""
+    svg = (TEMPLATE / "img" / "pictogrames" / f"{c['pictogram']}.svg").read_text(encoding="utf-8").strip()
+    svg = svg.replace("<svg ", '<svg class="d-course__icon" aria-hidden="true" focusable="false" ', 1)
+    logos = "".join(f'<span class="d-product d-product--{p}"><img src="_plantilla/img/productes/{p}.png" alt="">{PRODUCTS[p]}</span>'
+                    for p in c.get("products", []))
+    return (f'<div class="d-course__head"><span class="d-course__pict">{svg}</span>'
+            f'<span class="d-course__products">{logos}</span></div>')
+
+
 def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     cards = []
     for folder, c in courses:
         pdf = f"{folder.name}/{c['slug']}.pdf"
         cards.append(f"""        <li class="d-course">
+            {card_head(c)}
             <h3 class="d-course__title"><a href="{folder.name}/index.html">{c["title"]}</a></h3>
             <p class="d-course__text">{c["subtitle"]}</p>
+            {semester_chart(c)}
             <p class="d-course__links"><a href="{folder.name}/index.html">Consulta el dossier</a><a href="{pdf}" download>Descarrega el PDF</a></p>
         </li>""")
     return f"""<!DOCTYPE html>

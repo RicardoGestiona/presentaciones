@@ -4,6 +4,10 @@
   "title": "Tramitació d'expedients amb despesa i gestió de factures a Gestiona",
   "subtitle": "Què falta per aprovar una factura? Segueix el fil de l'expedient, configura els circuits amb despesa i descobreix quan intervé la fiscalització.",
   "description": "Formació híbrida en expedients amb despesa, control intern i tramitació de factures a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
+  "pictogram": "despesa",
+  "products": [
+    "gestiona"
+  ],
   "facts": [
     [
       "Modalitat",

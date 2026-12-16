@@ -16,3 +16,7 @@ Los datos que faltan se marcan con `<span class="pendent">[PENDENT…]</span>` y
 Las fotos `hub-facana.jpg`, `hub-ponent.jpg` y `hub-espai.jpg` proceden de ecityclic.com.
 
 **Fotos del profesorado:** `_plantilla/img/docents/<nombre-sin-acentos-con-guiones>.jpg` (p. ej. `monica-galvez.jpg`). Si existe, el generador la usa; si no, muestra las iniciales. Fuente actual: dosieres de certificación (Analiza y Developers) en `Dosieres certificaciones/`.
+
+## Fitxes del catàleg
+
+Cada `dosier.json` indica `pictogram` (nom d'un SVG de `_plantilla/img/pictogrames/`) i `products` (`gestiona`, `ava`, `drag`: anagrames de `_plantilla/img/productes/`, retallats dels logotips oficials de design.g3stiona.com). El gràfic del semestre es genera sol a partir de les dates (dd/mm/aaaa) de les files del calendari.
