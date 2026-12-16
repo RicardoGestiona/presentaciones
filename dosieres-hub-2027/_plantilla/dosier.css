@@ -286,15 +286,15 @@ img { max-width: 100%; display: block; }
 .d-course__title a { color: var(--d-ink); text-decoration: none; }
 .d-course__title a:hover { color: var(--d-green-deep); }
 .d-course__text { color: var(--d-muted); flex: 1; }
-/* Capçalera de la fitxa: pictograma del programa i anagrames dels productes */
-.d-course__head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
-.d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; background: var(--d-tint); border-radius: var(--d-radius); }
+/* Pictograma del programa */
+.d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; margin-bottom: 1rem; background: var(--d-tint); border-radius: var(--d-radius); }
 .d-course__icon { display: block; width: 100%; height: 100%; color: var(--d-green-deep); --accent: var(--d-green); }
-.d-course__products { display: flex; flex-direction: column; align-items: flex-end; gap: .45rem; }
-.d-product { display: inline-flex; align-items: center; gap: .45rem; font: 700 .9rem/1 var(--d-sans); }
-.d-product img { height: 1.6rem; width: auto; }
-.d-product--gestiona { color: #00728a; }  /* colors dels logotips oficials */
-.d-product--ava, .d-product--drag { color: #0f3f6e; }
+/* Productes: logotips oficials al peu, separats per un filet. Els originals tenen fons blanc:
+   multiply el fon amb el fons de la fitxa. */
+.d-course__products { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.75rem;
+    margin: 1.35rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--d-line); }
+.d-product { display: block; height: 2.1rem; width: auto; mix-blend-mode: multiply; }
+.d-product--ava { height: 2.25rem; }  /* més compacte: el mateix pes òptic que els altres */
 /* Semestre d'un cop d'ull: jornades presencials de febrer a maig */
 .d-sem { margin: 1.25rem 0 1.1rem; }
 .d-sem__track { position: relative; height: 2.2rem; border-bottom: 2px solid var(--d-line); }
