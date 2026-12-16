@@ -472,13 +472,6 @@ def card_head(c: dict) -> str:
     return f'<div class="d-course__pict">{svg}</div>'
 
 
-def card_products(c: dict) -> str:
-    """Product plate at the foot of the card: official logos of the products the programme covers."""
-    logos = "".join(f'<img src="_plantilla/img/productes/{p}.jpg" alt="{PRODUCTS[p]}" class="d-product d-product--{p}">'
-                    for p in c.get("products", []))
-    return f'<p class="d-course__products">{logos}</p>' if logos else ""
-
-
 def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     cards = []
     for folder, c in courses:
@@ -490,7 +483,6 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
             <p class="d-course__text">{c["subtitle"]}</p>
             {semester_chart(c)}
             <p class="d-course__links"><a href="{folder.name}/index.html">Consulta el dossier</a><a href="{pdf}" download>Descarrega el PDF</a></p>
-            {card_products(c)}
         </li>""")
     return f"""<!DOCTYPE html>
 <html lang="ca">

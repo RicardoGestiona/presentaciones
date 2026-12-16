@@ -307,12 +307,6 @@ img { max-width: 100%; display: block; }
 /* Pictograma del programa */
 .d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; margin-bottom: 1rem; background: var(--d-tint); border-radius: var(--d-radius); }
 .d-course__icon { display: block; width: 100%; height: 100%; color: var(--d-green-deep); --accent: var(--d-green); }
-/* Productes: logotips oficials al peu, separats per un filet. Els originals tenen fons blanc:
-   multiply el fon amb el fons de la fitxa. */
-.d-course__products { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.75rem;
-    margin: 1.35rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--d-line); }
-.d-product { display: block; height: 2.1rem; width: auto; mix-blend-mode: multiply; }
-.d-product--ava { height: 2.25rem; }  /* més compacte: el mateix pes òptic que els altres */
 /* Semestre d'un cop d'ull: jornades presencials de febrer a maig */
 .d-sem { margin: 1.25rem 0 1.1rem; }
 .d-sem__track { position: relative; height: 2.2rem; border-bottom: 2px solid var(--d-line); }
