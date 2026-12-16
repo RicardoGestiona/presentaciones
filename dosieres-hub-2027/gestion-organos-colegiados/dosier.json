@@ -1,39 +1,40 @@
 {
   "order": 4,
-  "slug": "resolucions-collegiades-oocc-ava",
-  "title": "Resolucions col·legiades a Gestiona: òrgans col·legiats i AVA",
-  "subtitle": "Domina el circuit complet d'una sessió, de la configuració i la convocatòria a la publicació de l'acta, just a temps per al canvi de corporació de 2027.",
-  "description": "Formació híbrida avançada en el mòdul d'òrgans col·legiats de Gestiona i en AVA, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "slug": "organs-collegiats-any-electoral",
+  "title": "Gestió d'òrgans col·legiats en any electoral",
+  "subtitle": "Prepara el canvi de corporació, assaja el primer ple, el de constitució de la nova corporació, i experimenta amb totes les funcionalitats d'AVA.",
+  "description": "Formació híbrida en òrgans col·legiats, AVA i canvi de corporació a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Híbrida, 2 edicions"
+      "Híbrida, 2 promocions"
     ],
     [
       "Estructura",
-      "Curs a l'Academy, 3 tallers en línia de 2 hores i 1 jornada presencial de 5 hores"
+      "2 cursos a l'Academy, 3 tallers en línia de 2 hores i 2 jornades presencials"
     ],
     [
       "Durada",
-      "17 hores"
+      "21 hores"
     ],
     [
       "Places",
-      "Entre 12 i 16 persones, amb 3 docents"
+      "Entre 12 i 16 persones, amb 4 docents"
     ]
   ],
   "context": [
-    "El maig de 2027 canvien les corporacions, i amb elles els plens, les juntes de govern i les comissions informatives. És el moment de reconfigurar els òrgans col·legiats i de tramitar les primeres sessions dels nous equips de govern, i volem que ho feu amb tota la seguretat.",
-    "En aquest curs recorrerem el circuit complet d'una sessió a Gestiona i a AVA: configuració de l'òrgan, convocatòria, celebració, acords, acta i publicació. Ho farem amb tallers en línia, exercicis corregits i una jornada presencial al Hub on treballareu per equips amb casos pràctics.",
-    "Aquesta vegada també hi seré com a docent, al costat de la Leyre i la Mónica. Serà un plaer compartir amb vosaltres una formació que coneixem molt de prop."
+    "El maig de 2027 canvien les corporacions, i amb elles els plens, les juntes de govern i les comissions informatives. A Gestiona, això vol dir revisar òrgans, usuaris, grups, circuits i signatures, i tramitar les primeres sessions dels nous equips de govern. Si es prepara amb temps, el canvi és molt més tranquil.",
+    "En aquest programa preparareu el canvi de corporació i recorrereu el circuit complet d'una sessió a Gestiona i a AVA: configuració de l'òrgan, convocatòria, celebració, acords, acta i publicació. Acabarem assajant el primer ple, el de constitució de la nova corporació, per equips i amb casos pràctics.",
+    "Aquesta vegada també hi seré com a docent, al costat de la Leyre, la Mónica i el Raúl. Serà un plaer compartir amb vosaltres una formació que coneixem molt de prop."
   ],
   "objectives": {
     "intro": "En acabar el curs, les persones participants seran capaces de gestionar a Gestiona el circuit complet d'un òrgan col·legiat, incloent-hi l'ús d'AVA. En concret, sabran:",
     "items": [
+      "Fer a Gestiona totes les configuracions que demana el canvi de corporació: òrgans, grups polítics, usuaris, circuits i signatura.",
       "Configurar els òrgans col·legiats aprofitant totes les seves funcionalitats (perfil apoderat).",
       "Gestionar les sessions dels òrgans col·legiats amb totes les seves funcionalitats, de la convocatòria a l'acta (perfil secretaria).",
       "Configurar AVA i tramitar i publicar-hi les sessions amb totes les seves funcionalitats.",
-      "Resoldre per equips el circuit complet d'una sessió en un cas pràctic."
+      "Resoldre per equips el circuit complet del ple de constitució en un cas pràctic."
     ]
   },
   "audience": {
@@ -45,31 +46,31 @@
     "requirements_title": "Formacions relacionades",
     "requirements_intro": "Aquest curs encaixa amb altres formacions del Hub que us recomanem:",
     "requirements": [
-      "Gestiona sota control (usuaris apoderats).",
-      "Eleccions 2027 a Gestiona.",
+      "Administració bàsica de Gestiona per a apoderats.",
       "Circuits de resolució."
     ]
   },
   "teachers": {
-    "intro": "El curs l'imparteixen tres docents, cosa que permet un seguiment proper de cada participant (aproximadament un docent per cada cinc persones).",
+    "intro": "El curs l'imparteixen quatre docents, cosa que permet un seguiment proper de cada participant.",
     "names": [
       "Mireia Puig",
       "Leyre Martínez",
-      "Mónica Gálvez"
+      "Mónica Gálvez",
+      "Raúl Argente"
     ]
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El curs combina formació autònoma a l'Academy, tres tallers en línia amb exercicis d'entrega i una jornada presencial de pràctiques per equips.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Sis hores de contingut teòric sobre el mòdul d'òrgans col·legiats, amb un test final. És la base comuna per arribar als tallers amb els conceptes clars.</p>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <p>Tres tallers de dues hores per videoconferència, amb demostracions en un entorn demo de Gestiona i d'AVA i temps per a preguntes. Després de cada taller fareu un exercici d'entrega que corregirà el tutor:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1:</strong> configuració d'un òrgan col·legiat.</li>\n        <li><strong>Taller 2:</strong> acta d'una sessió.</li>\n        <li><strong>Taller 3:</strong> publicació d'una sessió a AVA.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Cinc hores al Hub de Lleida amb un <em>role play</em> per equips: configuració i gestió d'una sessió d'un òrgan col·legiat amb AVA, des de la convocatòria fins a la publicació de l'acta, a partir de casos pràctics.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'avaluació és contínua: es valoren el test del curs de l'Academy, els tres exercicis d'entrega i el treball a la jornada presencial. En acabar, responeu una enquesta de satisfacció.</p>"
+    "html": "    <p>El programa combina formació autònoma a l'Academy, tres tallers en línia amb exercicis d'entrega i dues jornades presencials al Hub.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Sis hores de contingut teòric sobre el mòdul d'òrgans col·legiats, amb un test final, i una hora del curs <em>Anticipa't als canvis electorals 2027</em>. És la base comuna per arribar als tallers amb els conceptes clars.</p>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <p>Tres tallers de dues hores per videoconferència, amb demostracions en un entorn demo de Gestiona i d'AVA i temps per a preguntes. Després de cada taller fareu un exercici d'entrega que corregirà el tutor:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1:</strong> configuració d'un òrgan col·legiat.</li>\n        <li><strong>Taller 2:</strong> acta d'una sessió.</li>\n        <li><strong>Taller 3:</strong> publicació d'una sessió a AVA.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Jornades presencials</h3>\n    <p>La primera jornada, abans de les eleccions, prepara Gestiona per al canvi de corporació. La segona és un <em>role play</em> per equips: el circuit complet del ple de constitució amb AVA, des de la convocatòria fins a la publicació de l'acta.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'avaluació és contínua: es valoren el test del curs de l'Academy, els tres exercicis d'entrega i el treball a les jornades presencials. En acabar, responeu una enquesta de satisfacció.</p>"
   },
   "modules": {
     "items": [
       {
         "num": "A",
-        "kicker": "Academy · 6 h",
-        "title": "Curs d'òrgans col·legiats",
+        "kicker": "Academy · 7 h",
+        "title": "Òrgans col·legiats i canvis electorals",
         "paragraphs": [
-          "Contingut teòric del mòdul d'òrgans col·legiats de Gestiona, en format autònom i amb test final."
+          "Contingut teòric del mòdul d'òrgans col·legiats de Gestiona, amb test final, i curs <em>Anticipa't als canvis electorals 2027</em>."
         ]
       },
       {
@@ -97,69 +98,96 @@
         ]
       },
       {
-        "num": "P",
-        "kicker": "Jornada presencial · 5 h",
-        "title": "Pràctiques d'òrgans col·legiats i AVA",
+        "num": "P1",
+        "kicker": "Jornada presencial 1 · 3 h",
+        "title": "Anticipa't al canvi de corporació",
         "paragraphs": [
-          "Circuit complet d'una sessió treballat per equips amb casos pràctics."
+          "Revisió i adaptació de Gestiona abans de les eleccions:"
+        ],
+        "list": [
+          "<strong>Òrgans col·legiats:</strong> modificar la composició del Ple, de la Junta de Govern i de les comissions informatives (crear-ne de noves, reanomenar-les o eliminar-les).",
+          "<strong>Grups polítics:</strong> una funcionalitat nova que probablement encara no heu fet servir.",
+          "<strong>Usuaris:</strong> donar d'alta els nous regidors electes, assignar rols, actualitzar càrrecs de signatura i inhabilitar o inactivar els membres de l'equip de govern sortint.",
+          "<strong>Grups:</strong> revisar-ne la configuració, administrar-ne els membres i incloure-hi els nous regidors delegats.",
+          "<strong>Òrgans unipersonals:</strong> crear, editar o inactivar titulars i adaptar el text de competència per resoldre.",
+          "<strong>Circuits de tramitació:</strong> adaptar signants, validadors i càrrecs en convocatòries, decrets, actes i acords.",
+          "<strong>Circuits de resolució:</strong> adaptar els òrgans resolutoris que hi intervenen o l'enviament previ a la comissió informativa.",
+          "<strong>Tesaurus de tipus usuari:</strong> substituir els regidors sortints pels nous càrrecs.",
+          "<strong>Signatura i esFirma:</strong> procés de ratificació, alta de signatura electrònica al núvol, segells d'òrgan i tramitació de la targeta virtual esFirma.",
+          "<strong>Cerques avançades:</strong> localitzar a cada mòdul els canvis que cal fer, sobretot en circuits i grups."
+        ]
+      },
+      {
+        "num": "P2",
+        "kicker": "Jornada presencial 2 · 5 h",
+        "title": "Assaig del ple de constitució amb AVA",
+        "paragraphs": [
+          "Circuit complet del primer ple de la nova corporació, treballat per equips amb casos pràctics."
         ]
       }
     ]
   },
   "itinerary": {
-    "intro": "Cada edició dura quatre setmanes: un taller en línia per setmana i, la quarta, la jornada presencial.",
+    "intro": "Cada promoció combina els tallers en línia amb dues jornades presencials al Hub, abans del canvi de corporació.",
     "items": [
       {
-        "title": "Curs d'òrgans col·legiats a l'Academy",
-        "text": "Contingut teòric i test, abans i durant els tallers."
+        "title": "Cursos a l'Academy",
+        "text": "Òrgans col·legiats i canvis electorals, abans i durant els tallers."
       },
       {
-        "title": "Setmana 1 · Taller de configuració",
-        "text": "Taller en línia i exercici: configuració d'un òrgan col·legiat."
+        "title": "Jornada presencial 1 · Canvi de corporació",
+        "text": "Configuracions de Gestiona que demana el canvi de corporació.",
+        "onsite": true
       },
       {
-        "title": "Setmana 2 · Taller de gestió de sessions",
-        "text": "Taller en línia i exercici: acta d'una sessió."
+        "title": "Tallers en línia de configuració, sessions i AVA",
+        "text": "Tres tallers amb el seu exercici d'entrega."
       },
       {
-        "title": "Setmana 3 · Taller d'AVA",
-        "text": "Taller en línia i exercici: publicació d'una sessió a AVA."
-      },
-      {
-        "title": "Setmana 4 · Jornada presencial al Hub",
-        "text": "Role play per equips amb el circuit complet d'una sessió.",
+        "title": "Jornada presencial 2 · Ple de constitució",
+        "text": "Role play per equips amb el circuit complet d'una sessió a AVA.",
         "onsite": true
       }
     ]
   },
   "calendar": {
     "intro": [
-      "La primera edició acaba just abans del canvi de corporació. La segona, a la tardor, està pendent de confirmació."
+      "Hi ha dues promocions amb el mateix programa: la 1, amb les jornades presencials el 18 de març i el 15 d'abril, i la 2, el 24 de març i el 29 d'abril. Totes dues acaben abans del canvi de corporació."
     ],
-    "tabs_label": "Edicions",
+    "tabs_label": "Promocions",
     "groups": [
       {
-        "name": "Primavera",
+        "name": "Promoció 1",
         "rows": [
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Dijous 18/03/2027",
+            "3 hores",
+            "<strong>Jornada 1.</strong> Anticipa't al canvi de corporació"
+          ],
           [
             "phase",
             "Tallers en línia"
           ],
           [
             "row",
-            "Setmana del 12/04/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 1.</strong> Configuració dels òrgans col·legiats"
           ],
           [
             "row",
-            "Setmana del 19/04/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 2.</strong> Gestió de sessions"
           ],
           [
             "row",
-            "Setmana del 26/04/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 3.</strong> AVA"
           ],
@@ -169,34 +197,44 @@
           ],
           [
             "row",
-            "Setmana del 03/05/2027",
+            "Dijous 15/04/2027",
             "5 hores",
-            "<strong>Jornada presencial</strong> al Hub de Lleida"
+            "<strong>Jornada 2.</strong> Assaig del ple de constitució amb AVA"
           ]
         ]
       },
       {
-        "name": "Tardor",
+        "name": "Promoció 2",
         "rows": [
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Dimecres 24/03/2027",
+            "3 hores",
+            "<strong>Jornada 1.</strong> Anticipa't al canvi de corporació"
+          ],
           [
             "phase",
             "Tallers en línia"
           ],
           [
             "row",
-            "Setmana del 18/10/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 1.</strong> Configuració dels òrgans col·legiats"
           ],
           [
             "row",
-            "Setmana del 25/10/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 2.</strong> Gestió de sessions"
           ],
           [
             "row",
-            "Setmana del 01/11/2027",
+            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 3.</strong> AVA"
           ],
@@ -206,9 +244,9 @@
           ],
           [
             "row",
-            "Setmana del 08/11/2027",
+            "Dijous 29/04/2027",
             "5 hores",
-            "<strong>Jornada presencial</strong> al Hub de Lleida"
+            "<strong>Jornada 2.</strong> Assaig del ple de constitució amb AVA"
           ]
         ]
       }
@@ -217,7 +255,7 @@
   "info": {
     "enrolment": [
       "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
-      "El curs d'òrgans col·legiats i els tallers en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
+      "Els cursos i els tallers en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
     ],
     "schedule": [
       [
@@ -225,8 +263,8 @@
         "2 hores cadascun · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
       ],
       [
-        "Jornada presencial",
-        "5 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+        "Jornades presencials",
+        "3 i 5 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
       ]
     ],
     "extra": [

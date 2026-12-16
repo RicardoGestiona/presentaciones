@@ -1,13 +1,13 @@
 {
-  "order": 8,
+  "order": 5,
   "slug": "gestio-ingressos",
-  "title": "Mòdul de gestió d'ingressos de Gestiona",
-  "subtitle": "Configura i tramita taxes, preus públics, ICIO i plusvàlua, amb la passarel·la de pagament inclosa.",
-  "description": "Formació híbrida en el mòdul de gestió d'ingressos de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "title": "Gestió d'ingressos amb Gestiona",
+  "subtitle": "Què hi ha darrere del botó «Pagar»? Configura taxes, preus públics, ICIO i plusvàlua municipal i descobreix com funciona la passarel·la de pagament als teus tràmits.",
+  "description": "Formació híbrida en el mòdul de gestió d'ingressos de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Híbrida"
+      "Híbrida, 2 edicions"
     ],
     [
       "Estructura",
@@ -45,7 +45,7 @@
     "requirements_title": "Abans de començar",
     "requirements_intro": "Aquest curs parteix dels circuits de resolució. Us recomanem haver fet abans:",
     "requirements": [
-      "El Curs de tramitació reglada 360º, o tenir-ne coneixements equivalents.",
+      "Tramitació reglada, o tenir-ne coneixements equivalents.",
       "El curs d'Expedients amb despesa i control intern."
     ]
   },
@@ -105,8 +105,9 @@
   },
   "calendar": {
     "intro": [
-      "Es faran les edicions que calguin segons la demanda. Les dates es publicaran properament."
+      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 25 de febrer o el 22 d'abril: trieu la que us vagi millor."
     ],
+    "tabs_label": "Edicions",
     "groups": [
       {
         "name": "Edició 1",
@@ -117,13 +118,13 @@
           ],
           [
             "row",
-            "",
+            "Des de la inscripció",
             "Al vostre ritme",
             "<strong>Curs a l'Academy.</strong> Taxes, preus públics, ICIO i plusvàlua (6 h)"
           ],
           [
             "row",
-            "",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller en línia.</strong> Abast del mòdul de gestió d'ingressos"
           ],
@@ -133,7 +134,38 @@
           ],
           [
             "row",
-            "",
+            "Dijous 25/02/2027",
+            "3 hores",
+            "<strong>Taller presencial.</strong> Configuració i tramitació d'ingressos"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Des de la inscripció",
+            "Al vostre ritme",
+            "<strong>Curs a l'Academy.</strong> Taxes, preus públics, ICIO i plusvàlua (6 h)"
+          ],
+          [
+            "row",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia.</strong> Abast del mòdul de gestió d'ingressos"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Dijous 22/04/2027",
             "3 hores",
             "<strong>Taller presencial.</strong> Configuració i tramitació d'ingressos"
           ]

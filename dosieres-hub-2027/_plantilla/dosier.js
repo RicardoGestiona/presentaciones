@@ -100,6 +100,16 @@
 
     // Blocks that never split in print: they join the heading box whole.
     const ATOMIC = ".d-table-wrap, [role='tabpanel'], .d-figure, .d-kv, .d-callout";
+    // Short teacher grids and itineraries also travel whole: splitting them
+    // leaves a lone card or step on the next page. Long ones may still break.
+    const SHORT_GROUPS = { ".d-teachers": 4, ".d-timeline": 5, ".d-checks": 5 };
+
+    function isAtomic(next) {
+        if (next.matches(ATOMIC)) return true;
+        return Object.keys(SHORT_GROUPS).some(function (selector) {
+            return next.matches(selector) && next.children.length <= SHORT_GROUPS[selector];
+        });
+    }
 
     function keepHeadingsWithContent() {
         const headings = document.querySelectorAll(
@@ -130,7 +140,7 @@
             }
             if (!next) return; // nothing follows: no need to keep with next
             let room = keepRoom(next);
-            if (next.matches(ATOMIC)) {
+            if (isAtomic(next)) {
                 group.push(next);
                 room = "0mm";
             }

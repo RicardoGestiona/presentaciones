@@ -1,13 +1,13 @@
 {
-  "order": 0,
-  "slug": "gestiona-sota-control-apoderats",
-  "title": "Gestiona sota control",
-  "subtitle": "Claus per administrar Gestiona de manera eficaç i segura com a usuari apoderat: usuaris, grups, rols i permisos.",
-  "description": "Taller híbrid per a usuaris apoderats i administradors de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "order": 1,
+  "slug": "administracio-basica-gestiona-apoderats",
+  "title": "Administració bàsica de Gestiona per a apoderats",
+  "subtitle": "Una companya canvia d'àrea: quins permisos li dones? Apareix un mòdul nou: com el configures? Practica diferents situacions a partir de casos reals.",
+  "description": "Taller híbrid per a usuaris apoderats i administradors de Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Híbrida, 6 edicions"
+      "Híbrida, 2 edicions"
     ],
     [
       "Estructura",
@@ -46,8 +46,7 @@
     "requirements_title": "Formacions relacionades",
     "requirements_intro": "Aquest taller és la base d'altres formacions del Hub i de la certificació:",
     "requirements": [
-      "Resolucions col·legiades a Gestiona: òrgans col·legiats i AVA.",
-      "Eleccions 2027 a Gestiona.",
+      "Gestió d'òrgans col·legiats en any electoral.",
       "Certificació en administració avançada de Gestiona."
     ]
   },
@@ -114,11 +113,12 @@
   },
   "calendar": {
     "intro": [
-      "Hi ha sis edicions previstes amb el mateix programa. Les dates es publicaran properament."
+      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 4 de febrer o l'1 d'abril: trieu la que us vagi millor."
     ],
+    "tabs_label": "Edicions",
     "groups": [
       {
-        "name": "Cada edició",
+        "name": "Edició 1",
         "rows": [
           [
             "phase",
@@ -126,7 +126,7 @@
           ],
           [
             "row",
-            "",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Sessió en línia.</strong> El paper de l'usuari apoderat i configuració general de Gestiona"
           ],
@@ -136,15 +136,34 @@
           ],
           [
             "row",
-            "",
-            "2 hores",
-            "<strong>Taller 1.</strong> Administració d'usuaris"
+            "Dijous 04/02/2027",
+            "4 hores",
+            "<strong>Jornada presencial.</strong> Taller 1, administració d'usuaris, i taller 2, casos pràctics"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "En línia"
           ],
           [
             "row",
-            "",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
-            "<strong>Taller 2.</strong> Casos pràctics"
+            "<strong>Sessió en línia.</strong> El paper de l'usuari apoderat i configuració general de Gestiona"
+          ],
+          [
+            "phase",
+            "Presencial"
+          ],
+          [
+            "row",
+            "Dijous 01/04/2027",
+            "4 hores",
+            "<strong>Jornada presencial.</strong> Taller 1, administració d'usuaris, i taller 2, casos pràctics"
           ]
         ]
       }

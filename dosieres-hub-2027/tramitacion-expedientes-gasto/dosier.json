@@ -1,21 +1,21 @@
 {
   "order": 6,
-  "slug": "expedients-despesa-control-intern",
-  "title": "Expedients amb despesa i control intern",
-  "subtitle": "Configura i tramita a Gestiona els expedients amb despesa i fiscalització, del circuit de resolució al mòdul d'Hacienda Local.",
-  "description": "Formació híbrida en configuració i tramitació d'expedients amb despesa i control intern a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "slug": "expedients-despesa-factures",
+  "title": "Tramitació d'expedients amb despesa i gestió de factures a Gestiona",
+  "subtitle": "Què falta per aprovar una factura? Segueix el fil de l'expedient, configura els circuits amb despesa i descobreix quan intervé la fiscalització.",
+  "description": "Formació híbrida en expedients amb despesa, control intern i tramitació de factures a Gestiona, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Híbrida"
+      "Híbrida, 2 edicions"
     ],
     [
       "Estructura",
-      "Curs a l'Academy, 1 taller en línia de 2 hores i 1 jornada presencial de 5 hores"
+      "2 cursos a l'Academy, 1 taller en línia de 2 hores i 1 jornada presencial de 7 hores"
     ],
     [
       "Durada",
-      "13 hores"
+      "18 hores"
     ],
     [
       "Places",
@@ -25,7 +25,7 @@
   "context": [
     "Subvencions, ajudes, contractes, processos de selecció… Els expedients amb despesa són una part molt important del catàleg de procediments de qualsevol entitat, i la seva tramitació forma part del dia a dia de l'àrea econòmica i de la intervenció.",
     "En aquest curs veurem com es configuren i es tramiten a Gestiona, amb la fiscalització inclosa: els circuits de resolució amb despesa i la relació amb el mòdul d'Hacienda Local. Ho farem a partir de la casuística real, per assegurar un bon ús de l'eina i evitar males pràctiques.",
-    "És un curs pensat per fer després del de tramitació reglada, i que obre la porta als de factures i de gestió d'ingressos."
+    "I com que tot expedient amb despesa acaba en una factura, seguirem el fil fins al final: l'aplicació de factures i la seva aprovació amb els circuits de resolució amb fiscalització. És un programa pensat per fer després del de tramitació reglada."
   ],
   "objectives": {
     "intro": "En acabar el curs, les persones participants seran capaces de tramitar expedients amb despesa a Gestiona. En concret, sabran:",
@@ -33,7 +33,8 @@
       "Configurar circuits de resolució amb despesa.",
       "Tramitar expedients amb fiscalització segons la casuística més habitual de l'entitat.",
       "Treballar amb el mòdul d'Hacienda Local i entendre l'abast del mòdul de control intern.",
-      "Aplicar bones pràctiques que evitin errors en la tramitació d'expedients amb despesa."
+      "Aplicar bones pràctiques que evitin errors en la tramitació d'expedients amb despesa.",
+      "Fer servir l'aplicació de factures i aprovar factures amb els circuits de resolució amb fiscalització."
     ]
   },
   "audience": {
@@ -41,12 +42,13 @@
     "tags": [
       "Àrea econòmica",
       "Intervenció",
+      "Comptabilitat",
       "Tramitadors d'expedients amb despesa"
     ],
     "requirements_title": "Abans de començar",
     "requirements_intro": "Aquest curs parteix dels circuits de resolució sense despesa. Us recomanem haver fet abans:",
     "requirements": [
-      "El Curs de tramitació reglada 360º, o tenir-ne coneixements equivalents."
+      "Tramitació reglada, o tenir-ne coneixements equivalents."
     ]
   },
   "teachers": {
@@ -58,7 +60,7 @@
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i una jornada presencial de pràctiques per equips.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Sis hores de contingut teòric al vostre ritme sobre el mòdul d'Hacienda Local i la configuració i tramitació dels circuits de resolució amb despesa. Teniu tutoria si la necessiteu.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre Hacienda Local i l'abast del mòdul de control intern, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Cinc hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Mòdul d'Hacienda Local</strong> (2 hores).</li>\n        <li><strong>Configuració i tramitació d'expedients amb despesa</strong> (3 hores).</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és l'ús dels circuits de resolució amb despesa. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
+    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i una jornada presencial de pràctiques per equips.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Dos cursos al vostre ritme, amb tutoria si la necessiteu: sis hores sobre el mòdul d'Hacienda Local i els circuits de resolució amb despesa, i tres hores sobre l'aplicació de factures.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre Hacienda Local i l'abast del mòdul de control intern, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Set hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Mòdul d'Hacienda Local</strong> (2 hores).</li>\n        <li><strong>Configuració i tramitació d'expedients amb despesa</strong> (3 hores).</li>\n        <li><strong>Casos d'ús de tramitació de factures</strong> (2 hores).</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és l'ús dels circuits de resolució amb despesa i de l'aplicació de factures. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
   },
   "modules": {
     "items": [
@@ -70,6 +72,13 @@
         ]
       },
       {
+        "kicker": "Academy · 3 h",
+        "title": "L'aplicació de factures",
+        "paragraphs": [
+          "Funcionament de l'aplicació de factures de Gestiona i la seva relació amb els circuits de resolució amb fiscalització."
+        ]
+      },
+      {
         "kicker": "Taller en línia · 2 h",
         "title": "Hacienda Local i abast del control intern",
         "paragraphs": [
@@ -77,20 +86,20 @@
         ]
       },
       {
-        "kicker": "Jornada presencial · 5 h",
-        "title": "Pràctiques de tramitació amb despesa",
+        "kicker": "Jornada presencial · 7 h",
+        "title": "Pràctiques d'expedients amb despesa i factures",
         "paragraphs": [
-          "Dues hores dedicades al mòdul d'Hacienda Local i tres a configurar i tramitar expedients amb despesa a partir de casos pràctics."
+          "Dues hores dedicades al mòdul d'Hacienda Local, tres a configurar i tramitar expedients amb despesa i dues als casos d'ús de tramitació de factures."
         ]
       }
     ]
   },
   "itinerary": {
-    "intro": "El recorregut va de la teoria a la pràctica en tres passos.",
+    "intro": "El recorregut segueix el fil de l'expedient, de la teoria a la pràctica.",
     "items": [
       {
-        "title": "Curs a l'Academy",
-        "text": "Sis hores de contingut teòric al vostre ritme."
+        "title": "Cursos a l'Academy",
+        "text": "Expedients amb despesa (6 h) i aplicació de factures (3 h), al vostre ritme."
       },
       {
         "title": "Taller en línia",
@@ -98,15 +107,16 @@
       },
       {
         "title": "Jornada presencial al Hub",
-        "text": "Cinc hores de pràctiques per equips.",
+        "text": "Set hores de pràctiques per equips: Hacienda Local, expedients amb despesa i factures.",
         "onsite": true
       }
     ]
   },
   "calendar": {
     "intro": [
-      "Es faran les edicions que calguin segons la demanda. Les dates es publicaran properament."
+      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 4 de març o el 6 de maig: trieu la que us vagi millor."
     ],
+    "tabs_label": "Edicions",
     "groups": [
       {
         "name": "Edició 1",
@@ -117,13 +127,13 @@
           ],
           [
             "row",
-            "",
+            "Des de la inscripció",
             "Al vostre ritme",
-            "<strong>Curs a l'Academy.</strong> Configuració i tramitació d'expedients amb despesa (6 h)"
+            "<strong>Cursos a l'Academy.</strong> Expedients amb despesa (6 h) i aplicació de factures (3 h)"
           ],
           [
             "row",
-            "",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller en línia.</strong> Hacienda Local i abast del control intern"
           ],
@@ -133,9 +143,40 @@
           ],
           [
             "row",
-            "",
-            "5 hores",
-            "<strong>Jornada presencial.</strong> Hacienda Local i expedients amb despesa"
+            "Dijous 04/03/2027",
+            "7 hores",
+            "<strong>Jornada presencial.</strong> Hacienda Local, expedients amb despesa i factures"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Des de la inscripció",
+            "Al vostre ritme",
+            "<strong>Cursos a l'Academy.</strong> Expedients amb despesa (6 h) i aplicació de factures (3 h)"
+          ],
+          [
+            "row",
+            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia.</strong> Hacienda Local i abast del control intern"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Dijous 06/05/2027",
+            "7 hores",
+            "<strong>Jornada presencial.</strong> Hacienda Local, expedients amb despesa i factures"
           ]
         ]
       }
@@ -144,7 +185,7 @@
   "info": {
     "enrolment": [
       "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
-      "El curs i el taller en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
+      "Els cursos i el taller en línia són a l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
     ],
     "schedule": [
       [
@@ -153,7 +194,7 @@
       ],
       [
         "Jornada presencial",
-        "5 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+        "7 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
       ]
     ]
   }

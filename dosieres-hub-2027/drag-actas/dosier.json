@@ -1,13 +1,13 @@
 {
-  "order": 9,
-  "slug": "drag-actes-administratives",
-  "title": "DRAG: actes administratives per a la Policia Local",
-  "subtitle": "Personalitza a DRAGOnline les actes que avui feu en Word, amb camps personalitzats i signatura biomètrica.",
-  "description": "Formació híbrida per personalitzar les actes administratives de la Policia Local a DRAGOnline, al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "order": 7,
+  "slug": "drag-actes",
+  "title": "DRAG Actes",
+  "subtitle": "Personalitza tots els documents i models i fes que la tramitació de documentació amb DRAG s'adapti al 100 % a la teva entitat.",
+  "description": "Formació híbrida per personalitzar les actes administratives de la Policia Local a DRAGOnline, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Híbrida, 1 o 2 edicions"
+      "Híbrida, 2 edicions"
     ],
     [
       "Estructura",
@@ -87,7 +87,7 @@
     ]
   },
   "itinerary": {
-    "intro": "Tot el recorregut es fa durant el primer quadrimestre de 2027.",
+    "intro": "Tot el recorregut es fa durant el primer semestre de 2027.",
     "items": [
       {
         "title": "Pla d'aprenentatge a l'Academy",
@@ -114,8 +114,9 @@
   },
   "calendar": {
     "intro": [
-      "Hi ha una edició prevista, amb possibilitat de fer-ne una segona si hi ha demanda."
+      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 16 de febrer o el 13 d'abril: trieu la que us vagi millor."
     ],
+    "tabs_label": "Edicions",
     "groups": [
       {
         "name": "Edició 1",
@@ -126,13 +127,13 @@
           ],
           [
             "row",
-            "Primer trimestre 2027",
+            "Des de la inscripció",
             "Al vostre ritme",
             "<strong>Pla d'aprenentatge.</strong> Curs d'actes (10 h) i curs de signatura biomètrica (4 h)"
           ],
           [
             "row",
-            "",
+            "Abans del taller · <span class=\"pendent\">[PENDENT: data]</span>",
             "1,5 hores",
             "<strong>Demostració en línia.</strong> Personalització d'una acta i integració amb VIDSigner"
           ],
@@ -148,7 +149,7 @@
           ],
           [
             "row",
-            "Primer quadrimestre 2027",
+            "Dimarts 16/02/2027",
             "10:30 – 14:30 h",
             "<strong>Taller presencial.</strong> Personalització d'actes a DRAGOnline"
           ],
@@ -158,7 +159,54 @@
           ],
           [
             "row",
-            "",
+            "Després del taller",
+            "0,5 hores per participant",
+            "<strong>Resolució de dubtes</strong> amb Atenció al Client de DRAG"
+          ]
+        ]
+      },
+      {
+        "name": "Edició 2",
+        "rows": [
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Des de la inscripció",
+            "Al vostre ritme",
+            "<strong>Pla d'aprenentatge.</strong> Curs d'actes (10 h) i curs de signatura biomètrica (4 h)"
+          ],
+          [
+            "row",
+            "Abans del taller · <span class=\"pendent\">[PENDENT: data]</span>",
+            "1,5 hores",
+            "<strong>Demostració en línia.</strong> Personalització d'una acta i integració amb VIDSigner"
+          ],
+          [
+            "row",
+            "Una setmana després",
+            "1 hora",
+            "<strong>Exercici pràctic</strong> d'entrega obligatòria"
+          ],
+          [
+            "phase",
+            "Formació presencial"
+          ],
+          [
+            "row",
+            "Dimarts 13/04/2027",
+            "10:30 – 14:30 h",
+            "<strong>Taller presencial.</strong> Personalització d'actes a DRAGOnline"
+          ],
+          [
+            "phase",
+            "Després del taller"
+          ],
+          [
+            "row",
+            "Després del taller",
             "0,5 hores per participant",
             "<strong>Resolució de dubtes</strong> amb Atenció al Client de DRAG"
           ]

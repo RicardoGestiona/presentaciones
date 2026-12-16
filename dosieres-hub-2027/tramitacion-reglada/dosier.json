@@ -1,13 +1,13 @@
 {
-  "order": 1,
-  "slug": "tramitacio-reglada-360",
-  "title": "Curs de tramitació reglada 360º",
-  "subtitle": "Normalitza processos i optimitza el teu temps. Programa semipresencial per a usuaris tramitadors de Gestiona.",
-  "description": "Programa de formació semipresencial per a usuaris tramitadors de Gestiona al Hub de Transformació Digital d'ecityclic (Lleida), edició 2027.",
+  "order": 3,
+  "slug": "tramitacio-reglada",
+  "title": "Tramitació reglada",
+  "subtitle": "Automatitza tasques d'un procediment real a Gestiona i configura els teus propis procediments per portar la tramitació a Gestiona al següent nivell.",
+  "description": "Programa de formació semipresencial per a usuaris tramitadors de Gestiona al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "facts": [
     [
       "Modalitat",
-      "Semipresencial, 2 grups"
+      "Semipresencial, 2 promocions"
     ],
     [
       "Estructura",
@@ -24,7 +24,7 @@
   ],
   "context": [
     "La tramitació reglada és una de les eines amb més impacte en la modernització d'una entitat. Definir per endavant fluxos, tasques, responsables i terminis redueix la variabilitat, reforça la seguretat jurídica i allibera temps de tasques repetitives per dedicar-lo al que aporta valor: l'anàlisi, el criteri tècnic i l'atenció a la ciutadania.",
-    "Per això hem dissenyat el <strong>Curs de tramitació reglada 360º</strong>. Combina l'aprenentatge en línia amb dues jornades de treball al Hub, a Lleida, on configurareu procediments reals de la vostra entitat acompanyats d'especialistes de Gestiona. L'objectiu és que en sortiu amb un procediment reglat a punt per posar en marxa al vostre departament."
+    "Per això hem dissenyat el programa de <strong>Tramitació reglada</strong>. Combina l'aprenentatge en línia amb dues jornades de treball al Hub, a Lleida, on configurareu procediments reals de la vostra entitat acompanyats d'especialistes de Gestiona. L'objectiu és que en sortiu amb un procediment reglat a punt per posar en marxa al vostre departament."
   ],
   "objectives": {
     "items": [
@@ -135,11 +135,12 @@
   },
   "calendar": {
     "intro": [
-      "Els dos grups segueixen el mateix programa. El <strong>taller 4 de resolució de dubtes</strong> se celebra entre les dues sessions presencials, per reforçar els coneixements abans del taller individual."
+      "Aquest semestre hi ha dues promocions amb el mateix programa: la 3, amb les jornades presencials el 9 i el 23 de febrer, i la 4, el 6 i el 20 d'abril.",
+      "El <strong>taller 4 de resolució de dubtes</strong> se celebra entre les dues jornades presencials, per reforçar els coneixements abans del taller individual."
     ],
     "groups": [
       {
-        "name": "Grup 1",
+        "name": "Promoció 3",
         "rows": [
           [
             "phase",
@@ -147,7 +148,7 @@
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
@@ -157,25 +158,25 @@
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 2.</strong> Circuit de resolució"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 3.</strong> Tramitació reglada"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 4.</strong> Resolució de dubtes"
           ],
@@ -185,20 +186,20 @@
           ],
           [
             "row",
-            "",
+            "Dimarts 09/02/2027",
             "09:30 – 14:30 h",
             "<strong>Dia 1.</strong> Taller grupal guiat per configurar procediments i casos d'ús simulats"
           ],
           [
             "row",
-            "",
+            "Dimarts 23/02/2027",
             "09:30 – 14:30 h",
             "<strong>Dia 2.</strong> Taller individual guiat per configurar procediments reals dels alumnes"
           ]
         ]
       },
       {
-        "name": "Grup 2",
+        "name": "Promoció 4",
         "rows": [
           [
             "phase",
@@ -206,7 +207,7 @@
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
@@ -216,25 +217,25 @@
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 2.</strong> Circuit de resolució"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 3.</strong> Tramitació reglada"
           ],
           [
             "row",
-            "",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
             "08:00 – 09:30 h",
             "<strong>Taller 4.</strong> Resolució de dubtes"
           ],
@@ -244,19 +245,20 @@
           ],
           [
             "row",
-            "",
+            "Dimarts 06/04/2027",
             "09:30 – 14:30 h",
             "<strong>Dia 1.</strong> Taller grupal guiat per configurar procediments i casos d'ús simulats"
           ],
           [
             "row",
-            "",
+            "Dimarts 20/04/2027",
             "09:30 – 14:30 h",
             "<strong>Dia 2.</strong> Taller individual guiat per configurar procediments reals dels alumnes"
           ]
         ]
       }
-    ]
+    ],
+    "tabs_label": "Promocions"
   },
   "info": {
     "enrolment": [

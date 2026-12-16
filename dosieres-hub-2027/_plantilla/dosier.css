@@ -406,6 +406,8 @@ img { max-width: 100%; display: block; }
     p { orphans: 3; widows: 3; }
     /* Peces petites: millor moure-les senceres que partir-les */
     .d-tags, .d-kv, .d-callout, .d-timeline li, .d-teacher { break-inside: avoid; }
+    /* Short check lists (up to 5 items) never leave a lone item on the next page */
+    .d-checks:not(:has(> li:nth-child(6))) { break-inside: avoid; }
     .d-figure img { max-height: 95mm; object-fit: cover; }
     .d-teachers { grid-template-columns: 1fr 1fr; gap: 5mm 8mm; }
 
