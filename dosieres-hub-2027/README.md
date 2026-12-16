@@ -20,3 +20,7 @@ Las fotos `hub-facana.jpg`, `hub-ponent.jpg` y `hub-espai.jpg` proceden de ecity
 ## Fitxes del catàleg
 
 Cada `dosier.json` indica `pictogram` (nom d'un SVG de `_plantilla/img/pictogrames/`) i `products` (`gestiona`, `ava`, `drag`: logotips oficials de `_plantilla/img/productes/`, convertits a sRGB i retallats dels JPG CMYK de marca). El gràfic del semestre es genera sol a partir de les dates (dd/mm/aaaa) de les files del calendari.
+
+## Filtres del catàleg
+
+La pàgina principal es pot filtrar per perfil i per producte (`_plantilla/cataleg.js`). Cada `dosier.json` indica `profiles` (`administratiu`, `tecnic`, `politic`, `policia`) i `products`. Els filtres es poden enllaçar: `index.html?perfil=policia&producte=drag`.

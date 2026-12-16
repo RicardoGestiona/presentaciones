@@ -286,6 +286,22 @@ img { max-width: 100%; display: block; }
 .d-course__title a { color: var(--d-ink); text-decoration: none; }
 .d-course__title a:hover { color: var(--d-green-deep); }
 .d-course__text { color: var(--d-muted); flex: 1; }
+/* Filtres del catàleg: perfil i producte */
+.d-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2.5rem; margin: 0 0 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--d-line); }
+.d-filter[hidden], .d-filter__empty[hidden], .d-course[hidden] { display: none; }
+.d-filter__group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.d-filter__label { margin-right: .35rem; font: 700 1rem/1 var(--d-slab); color: var(--d-ink); }
+.d-filter__chip {
+    padding: .5rem .95rem; border: 1px solid #c9ccc4; border-radius: 999px; background: #fff;
+    font: 500 .92rem/1 var(--d-sans); color: var(--d-ink); cursor: pointer;
+}
+.d-filter__chip:hover { border-color: var(--d-green-deep); color: var(--d-green-deep); }
+.d-filter__chip[aria-pressed="true"] { background: var(--d-green-deep); border-color: var(--d-green-deep); color: #fff; }
+.d-filter__chip:focus-visible, .d-filter__reset:focus-visible { outline: 3px solid var(--d-green); outline-offset: 2px; }
+.d-filter__count { margin: 0 0 0 auto; color: var(--d-muted); font-size: .95rem; }
+.d-filter__empty { padding: 2rem 0; color: var(--d-muted); }
+.d-filter__reset { padding: 0; border: 0; background: none; font: inherit; font-weight: 500; color: var(--d-green-deep); text-decoration: underline; cursor: pointer; }
+@media (max-width: 44rem) { .d-filter__count { margin-left: 0; } }
 /* Pictograma del programa */
 .d-course__pict { width: 4.5rem; height: 4.5rem; padding: .45rem; margin-bottom: 1rem; background: var(--d-tint); border-radius: var(--d-radius); }
 .d-course__icon { display: block; width: 100%; height: 100%; color: var(--d-green-deep); --accent: var(--d-green); }

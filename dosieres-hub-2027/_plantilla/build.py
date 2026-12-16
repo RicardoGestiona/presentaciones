@@ -379,6 +379,25 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
 
 # ---------- Catalog card visuals ----------
 PRODUCTS = {"gestiona": "Gestiona", "ava": "AVA", "drag": "DRAG"}
+PROFILES = {"administratiu": "Administratiu", "tecnic": "Tècnic", "politic": "Polític", "policia": "Agent de policia"}
+
+
+def filter_group(key: str, label: str, options: dict[str, str]) -> str:
+    """One single-choice filter group (radio-like toggle buttons); "Tots" clears it."""
+    buttons = [f'<button type="button" class="d-filter__chip" data-filter="{key}" data-value="" aria-pressed="true">Tots</button>']
+    buttons += [f'<button type="button" class="d-filter__chip" data-filter="{key}" data-value="{v}" aria-pressed="false">{name}</button>'
+                for v, name in options.items()]
+    return (f'<div class="d-filter__group" role="group" aria-labelledby="filtre-{key}">'
+            f'<span class="d-filter__label" id="filtre-{key}">{label}</span>{"".join(buttons)}</div>')
+
+
+def render_filters() -> str:
+    """Filter bar: hidden until cataleg.js runs, so without JS every programme simply shows."""
+    return f"""    <div class="d-filter" hidden>
+        {filter_group("perfil", "Perfil", PROFILES)}
+        {filter_group("producte", "Producte", PRODUCTS)}
+        <p class="d-filter__count" aria-live="polite"></p>
+    </div>"""
 SEMESTER = (dt.date(2027, 2, 1), dt.date(2027, 5, 31))
 MONTHS = ((dt.date(2027, 2, 1), "febr."), (dt.date(2027, 3, 1), "març"),
           (dt.date(2027, 4, 1), "abr."), (dt.date(2027, 5, 1), "maig"))
@@ -461,7 +480,8 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     cards = []
     for folder, c in courses:
         pdf = f"{folder.name}/{c['slug']}.pdf"
-        cards.append(f"""        <li class="d-course">
+        tags = f'data-perfil="{" ".join(c.get("profiles", []))}" data-producte="{" ".join(c.get("products", []))}"'
+        cards.append(f"""        <li class="d-course" {tags}>
             {card_head(c)}
             <h3 class="d-course__title"><a href="{folder.name}/index.html">{c["title"]}</a></h3>
             <p class="d-course__text">{c["subtitle"]}</p>
@@ -491,9 +511,11 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     </div>
 </header>
 <main class="d-catalog">
+{render_filters()}
     <ul class="d-courses">
 {chr(10).join(cards)}
     </ul>
+    <p class="d-filter__empty" hidden>Cap programa coincideix amb aquests filtres. <button type="button" class="d-filter__reset">Mostra tots els programes</button></p>
 </main>
 <footer class="d-footer">
     <div>
@@ -506,6 +528,7 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     </div>
     <img class="d-footer__logo" src="_plantilla/img/ecityclic-logo-white.svg" alt="ecityclic esPublico">
 </footer>
+<script src="_plantilla/cataleg.js"></script>
 </body>
 </html>
 """

@@ -8,6 +8,9 @@
   "products": [
     "drag"
   ],
+  "profiles": [
+    "policia"
+  ],
   "facts": [
     [
       "Modalitat",
