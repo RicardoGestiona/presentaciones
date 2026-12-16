@@ -143,7 +143,7 @@
   },
   "calendar": {
     "intro": [
-      "Hi ha 3 edicions amb el mateix programa. La jornada presencial al Hub és el 18 de febrer, l'11 de març o el 8 d'abril: trieu la que us vagi millor."
+      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 18 de febrer o l'11 de març: trieu la que us vagi millor."
     ],
     "tabs_label": "Edicions",
     "groups": [
@@ -264,67 +264,6 @@
           [
             "row",
             "Dijous 11/03/2027",
-            "6 hores",
-            "<strong>Jornada presencial</strong> d'atenció a la ciutadania i configuració de la seu"
-          ]
-        ]
-      },
-      {
-        "name": "Edició 3",
-        "rows": [
-          [
-            "phase",
-            "Arrencada",
-            "kickoff"
-          ],
-          [
-            "row",
-            "<span class=\"pendent\">[PENDENT: data]</span>",
-            "1 hora",
-            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
-          ],
-          [
-            "phase",
-            "Formació en línia"
-          ],
-          [
-            "row",
-            "Des de la inscripció",
-            "Al vostre ritme",
-            "<strong>Cursos a l'Academy.</strong> Circuits de tramitació i Portal de Transparència de l'AOC"
-          ],
-          [
-            "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
-            "1 hora",
-            "<strong>Taller 1.</strong> Disseny de la seu electrònica"
-          ],
-          [
-            "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
-            "1 hora",
-            "<strong>Taller 2.</strong> Disseny de tràmits externs"
-          ],
-          [
-            "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
-            "1 hora",
-            "<strong>Taller 3.</strong> Integracions AOC i Portal de Transparència"
-          ],
-          [
-            "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
-            "1 hora",
-            "<strong>Taller 4.</strong> Sessió de dubtes"
-          ],
-          [
-            "phase",
-            "Formació presencial",
-            "presencial"
-          ],
-          [
-            "row",
-            "Dijous 08/04/2027",
             "6 hores",
             "<strong>Jornada presencial</strong> d'atenció a la ciutadania i configuració de la seu"
           ]
