@@ -338,15 +338,47 @@ img { max-width: 100%; display: block; }
     font-size: .75rem; font-style: italic; color: var(--d-muted); }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
-/* Pròximament: programa sense dates. Recuadre discret amb «Pròximament». */
-.d-soon { padding: 1.2rem 1.35rem; border: 1px dashed #b5b9ae; border-radius: var(--d-radius); background: #fff; }
-.d-soon__title { margin: 0; font: 700 1.15rem/1.2 var(--d-slab); color: var(--d-green-deep); }
-.d-soon__text { max-width: 34rem; margin: .4rem 0 0; color: var(--d-muted); }
+/* Pròximament: programa sense dates. A la targeta, dades clau en fitxes (com les dates de les altres);
+   al calendari, una nota i les sessions sense data. */
+.d-soon__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; margin: 0; }
+.d-soon__title { font: 700 1.05rem/1.2 var(--d-slab); color: var(--d-green-deep); }
+.d-soon__note { font-size: .85rem; font-style: italic; color: var(--d-muted); }
+.d-soon__text { max-width: 34rem; margin: .35rem 0 0; color: var(--d-muted); }
+.d-soon { margin-bottom: 1.5rem; padding: 1rem 1.2rem; border-left: 3px solid var(--d-green); background: var(--d-stone); border-radius: 0 var(--d-radius) var(--d-radius) 0; }
 .d-soon-badge { display: inline-block; margin-left: .5rem; padding: .05rem .6rem; vertical-align: .1em;
     border: 1px solid rgba(185, 226, 111, .7); border-radius: 999px; font-size: .78em; }
-/* A la targeta: compacte, sense text */
-.d-soon--card { margin: 1.35rem 0 1.4rem; padding: .85rem 1rem 1rem; }
-.d-soon--card .d-soon__title { font-size: 1rem; }
+.d-soon--card { margin: 1.35rem 0 1.4rem; padding: 0; border: 0; background: none; border-radius: 0; }
+.d-soon--card .d-soon__title { font-size: .95rem; }
+.d-soon__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .65rem 0 0; padding: 0; list-style: none; }
+.d-soon__stat { display: flex; flex-direction: column; align-items: center; padding: .45rem .3rem .4rem;
+    border: 1px solid #c9ccc4; border-radius: 6px; background: #fff; text-align: center; }
+.d-soon__stat strong { font: 700 1.3rem/1.1 var(--d-slab); color: var(--d-ink); }
+.d-soon__stat span { margin-top: .15rem; font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--d-muted); }
+/* Crida a entitats pilot, a la manera del flyer del producte: degradat verd clar, titular slab amb
+   la segona part en verd i subratllat a mà, i el QR en una targeta blanca amb una fletxa. */
+.d-pilot {
+    display: flex; align-items: center; gap: 1rem 1.5rem; margin-top: 2rem; padding: 1.6rem 1.8rem;
+    border-radius: var(--d-radius); background: linear-gradient(120deg, #f1f7e6 0%, #e6f2ee 100%);
+    border-top: 3px solid var(--d-green);
+}
+.d-pilot__body { flex: 1; min-width: 0; }
+.d-pilot__question { margin: 0 0 .3rem; font-size: .9rem; font-weight: 700; color: var(--d-green-deep); }
+.d-pilot__title { margin: 0 0 .9rem; font: 700 clamp(1.5rem, 3vw, 2rem)/1.15 var(--d-slab); color: var(--d-ink); }
+.d-pilot__title em {
+    font-style: normal; color: var(--d-green-deep); padding-bottom: .18em; white-space: nowrap;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M3 9C60 2 140 2 197 6' fill='none' stroke='%237fb927' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom / 100% .28em;
+}
+.d-pilot__cta { font-weight: 700; color: var(--d-green-deep); text-decoration: none; }
+.d-pilot__cta:hover { color: var(--d-ink); text-decoration: underline; }
+.d-pilot__arrow { flex: none; width: 4.5rem; height: auto; color: var(--d-green-deep); align-self: flex-end; margin-bottom: .6rem; }
+.d-pilot__qr { flex: none; display: block; padding: .7rem; background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(38, 42, 36, .08); }
+.d-pilot__code { display: block; width: 7.5rem; height: 7.5rem; }
+@media (max-width: 44rem) { .d-pilot__arrow, .d-pilot__qr { display: none; } }
+/* A la targeta del catàleg: compacta, sense QR */
+.d-pilot--compact { display: block; margin: 1rem 0 0; padding: .9rem 1rem 1rem; border-top-width: 2px; }
+.d-pilot--compact .d-pilot__question { font-size: .78rem; margin-bottom: .2rem; }
+.d-pilot--compact .d-pilot__title { font-size: 1.15rem; margin-bottom: .55rem; }
+.d-pilot--compact .d-pilot__cta { font-size: .9rem; }
 
 /* ---------- Peu ---------- */
 .d-footer {
@@ -478,6 +510,9 @@ img { max-width: 100%; display: block; }
     .d-print-only { display: block; }
     .d-table { min-width: 0; font-size: 9pt; }
     .d-soon { break-inside: avoid; }
+    .d-pilot { break-inside: avoid; margin-top: 8mm; padding: 7mm 8mm; }
+    .d-pilot__code { width: 30mm; height: 30mm; }
+    .d-pilot__title { font-size: 20pt; }
 
     /* Contraportada fosca a pàgina completa */
     .d-footer {
