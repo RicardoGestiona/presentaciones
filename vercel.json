@@ -4,14 +4,6 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": ".",
-  "redirects": [
-    {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "presentaciones-medios.vercel.app" }],
-      "destination": "https://presentaciones-gestiona-avanza.vercel.app/:path*",
-      "permanent": true
-    }
-  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/$1" }
   ],
