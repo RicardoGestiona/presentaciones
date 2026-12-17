@@ -20,7 +20,7 @@
   "context": [
     "Moltes policies locals encara redacten les actes en Word, o fan servir DRAGOnline només per guardar-hi fitxers. Es pot fer molt més: el mòdul <em>Actas y Diligencias</em> permet reproduir els vostres models propis i omplir-los durant l'actuació, des del mòbil o la tauleta.",
     "En aquest curs aprendreu a personalitzar les actes amb camps, seccions i camps personalitzats, i veureu com integrar-hi la signatura biomètrica amb VIDSigner.",
-    "La part central és un taller presencial al Hub en grups molt reduïts, organitzats per corporació i per nivell, en què cada agent personalitza les seves pròpies actes amb un docent al costat."
+    "La part central és un taller presencial al Hub en grups organitzats per corporació i per nivell, en què cada agent personalitza les seves pròpies actes amb l'acompanyament dels docents."
   ],
   "objectives": {
     "intro": "En acabar el taller presencial, cada participant sabrà personalitzar al mòdul <em>Actas y Diligencias</em> el model amb què treballa en paper. En concret, aprendrà a:",
@@ -46,7 +46,7 @@
     ]
   },
   "teachers": {
-    "intro": "El taller l'imparteix l'equip de DRAG, amb un docent per cada quatre participants i el suport de l'equip d'Atenció al Client de DRAG.",
+    "intro": "El taller l'imparteix l'equip de DRAG, amb el suport de l'equip d'Atenció al Client de DRAG.",
     "names": [
       "Jordi Closas",
       "Miguel Ángel Larraga"
@@ -54,7 +54,7 @@
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>Abans del taller presencial, cada participant fa la teoria a l'Academy, pot seguir una demostració en línia i lliura un exercici pràctic. Així el taller es pot dedicar del tot a personalitzar les actes reals.</p>\n\n    <h3 class=\"d-subtitle\">Pla d'aprenentatge a l'Academy</h3>\n    <p>Catorze hores de contingut: un curs d'actes (10 hores) i un de signatura biomètrica amb VIDSigner (4 hores).</p>\n\n    <h3 class=\"d-subtitle\">Demostració en línia</h3>\n    <p>Una hora i mitja sobre un entorn demo: personalització d'una acta amb camps, seccions, camps personalitzats i la integració amb VIDSigner. L'assistència no és obligatòria i la sessió es grava.</p>\n\n    <h3 class=\"d-subtitle\">Exercici pràctic</h3>\n    <p>Una setmana després de la demostració lliurareu a l'Academy un exercici d'una hora. El docent el corregeix i us en dona retorn.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial</h3>\n    <p>Quatre hores al Hub de Lleida, de 10:30 a 14:30 h. Els participants s'agrupen per corporació i per nivell en quatre taules, i cada docent acompanya quatre persones mentre personalitzen les seves actes. També es fa una demostració de signatura des d'una tauleta.</p>\n\n    <h3 class=\"d-subtitle\">Acompanyament posterior</h3>\n    <p>Després del taller, l'equip d'Atenció al Client de DRAG resol els dubtes de cada policia local (fins a mitja hora per participant) i, una setmana després, comprova a l'entorn real com avança la personalització.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Pla d'aprenentatge:</strong> revisió completa dels cursos d'actes i de signatura biomètrica.</li>\n        <li><strong>Exercici pràctic:</strong> cal aprovar-lo.</li>\n        <li><strong>Taller presencial:</strong> assistència obligatòria, que es registra amb un codi QR.</li>\n        <li><strong>Una setmana després:</strong> enquesta de satisfacció i seguiment a l'entorn real.</li>\n    </ul>"
+    "html": "    <p>Abans del taller presencial, cada participant fa la teoria a l'Academy, pot seguir una demostració en línia i lliura un exercici pràctic. Així el taller es pot dedicar del tot a personalitzar les actes reals.</p>\n\n    <h3 class=\"d-subtitle\">Pla d'aprenentatge a l'Academy</h3>\n    <p>Catorze hores de contingut: un curs d'actes (10 hores) i un de signatura biomètrica amb VIDSigner (4 hores).</p>\n\n    <h3 class=\"d-subtitle\">Demostració en línia</h3>\n    <p>Una hora i mitja sobre un entorn demo: personalització d'una acta amb camps, seccions, camps personalitzats i la integració amb VIDSigner. L'assistència no és obligatòria i la sessió es grava.</p>\n\n    <h3 class=\"d-subtitle\">Exercici pràctic</h3>\n    <p>Una setmana després de la demostració lliurareu a l'Academy un exercici d'una hora. El docent el corregeix i us en dona retorn.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial</h3>\n    <p>Quatre hores al Hub de Lleida, de 10:30 a 14:30 h. Els participants s'agrupen per corporació i per nivell, i els docents els acompanyen mentre personalitzen les seves actes. També es fa una demostració de signatura des d'una tauleta.</p>\n\n    <h3 class=\"d-subtitle\">Acompanyament posterior</h3>\n    <p>Després del taller, l'equip d'Atenció al Client de DRAG resol els dubtes de cada policia local (fins a mitja hora per participant) i, una setmana després, comprova a l'entorn real com avança la personalització.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Pla d'aprenentatge:</strong> revisió completa dels cursos d'actes i de signatura biomètrica.</li>\n        <li><strong>Exercici pràctic:</strong> cal aprovar-lo.</li>\n        <li><strong>Taller presencial:</strong> assistència obligatòria, que es registra amb un codi QR.</li>\n        <li><strong>Una setmana després:</strong> enquesta de satisfacció i seguiment a l'entorn real.</li>\n    </ul>"
   },
   "modules": {
     "items": [
@@ -69,7 +69,7 @@
         "kicker": "Presencial · 4 h",
         "title": "Personalització d'actes a DRAGOnline",
         "paragraphs": [
-          "Actes i diligències de l'àmbit administratiu, amb demostració de signatura des d'una tauleta. El docent acompanya cada participant mentre personalitza les seves actes."
+          "Actes i diligències de l'àmbit administratiu, amb demostració de signatura des d'una tauleta. Els docents acompanyen els participants mentre personalitzen les seves actes."
         ]
       },
       {
