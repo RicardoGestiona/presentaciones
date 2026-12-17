@@ -10,13 +10,13 @@
     "ava"
   ],
   "sheet": {
-    "direction": "",
+    "direction": "Raúl Argente",
     "structure": {
-      "online": "2 cursos a l'Academy i 4 sessions en línia (2h)",
-      "onsite": "2 jornades presencials (3h i 5h)"
+      "online": "4 sessions en línia (2h)",
+      "onsite": "2 sessions presencials (3h i 5h)"
     },
-    "places": "",
-    "profile": ""
+    "places": "16",
+    "profile": "Usuaris apoderats, personal de secretaria i secretaris d'òrgans col·legiats"
   },
   "context": [
     "El maig de 2027 canvien les corporacions, i amb elles els plens, les juntes de govern i les comissions informatives. A Gestiona, això vol dir revisar òrgans, usuaris, grups, circuits i signatures, i tramitar les primeres sessions dels nous equips de govern. Si es prepara amb temps, el canvi és molt més tranquil.",
@@ -37,7 +37,8 @@
     "intro": "La formació s'adreça als perfils que configuren els òrgans col·legiats i als que en gestionen les sessions:",
     "tags": [
       "Usuaris apoderats",
-      "Personal de l'àrea de secretaria"
+      "Personal de l'àrea de secretaria",
+      "Secretaris d'òrgans col·legiats"
     ],
     "requirements_title": "Formacions relacionades",
     "requirements_intro": "Aquest curs encaixa amb altres formacions del Hub que us recomanem:",
