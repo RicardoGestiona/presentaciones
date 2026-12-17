@@ -402,6 +402,7 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
     <p class="d-nav__label">En aquest dossier</p>
     <ol data-nav></ol>
     <a class="d-nav__cta" href="{enrolment_url(c) or '#informacio'}">Inscriu-te</a>
+    <a class="d-nav__pdf" href="{c["slug"]}.pdf" download><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 2v8m0 0L4.5 6.5M8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarrega el dossier en PDF</a>
 </nav>
 
 <main class="d-main" id="contingut">
