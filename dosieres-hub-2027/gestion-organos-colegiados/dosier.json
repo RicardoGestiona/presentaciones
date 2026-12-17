@@ -13,7 +13,7 @@
     "direction": "Raúl Argente",
     "structure": {
       "online": "4 sessions en línia (2h)",
-      "onsite": "2 sessions presencials (3h i 5h)"
+      "onsite": "2 sessions presencials (4h)"
     },
     "places": "16",
     "profile": "Usuaris apoderats, personal de secretaria i secretaris d'òrgans col·legiats"
@@ -21,7 +21,7 @@
   "context": [
     "El maig de 2027 canvien les corporacions, i amb elles els plens, les juntes de govern i les comissions informatives. A Gestiona, això vol dir revisar òrgans, usuaris, grups, circuits i signatures, i tramitar les primeres sessions dels nous equips de govern. Si es prepara amb temps, el canvi és molt més tranquil.",
     "En aquest programa preparareu el canvi de corporació i recorrereu el circuit complet d'una sessió a Gestiona i a AVA: configuració de l'òrgan, convocatòria, celebració, acords, acta i publicació. Acabarem assajant el primer ple, el de constitució de la nova corporació, per equips i amb casos pràctics.",
-    "Aquesta vegada també hi seré com a docent, al costat de la Leyre, la Mónica i el Raúl. Serà un plaer compartir amb vosaltres una formació que coneixem molt de prop."
+    "Aquesta vegada també hi seré com a docent, al costat de la Leyre i la Mónica. Serà un plaer compartir amb vosaltres una formació que coneixem molt de prop."
   ],
   "objectives": {
     "intro": "En acabar el curs, les persones participants seran capaces de gestionar a Gestiona el circuit complet d'un òrgan col·legiat, incloent-hi l'ús d'AVA. En concret, sabran:",
@@ -52,13 +52,12 @@
     "names": [
       "Mireia Puig",
       "Leyre Martínez",
-      "Mónica Gálvez",
-      "Raúl Argente"
+      "Mónica Gálvez"
     ]
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El programa combina formació autònoma a l'Academy, tres tallers en línia amb exercicis d'entrega i dues jornades presencials al Hub.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Sis hores de contingut teòric sobre el mòdul d'òrgans col·legiats, amb un test final, i una hora del curs <em>Anticipa't als canvis electorals 2027</em>. És la base comuna per arribar als tallers amb els conceptes clars.</p>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <p>Tres tallers de dues hores per videoconferència, amb demostracions en un entorn demo de Gestiona i d'AVA i temps per a preguntes. Després de cada taller fareu un exercici d'entrega que corregirà el tutor:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1:</strong> configuració d'un òrgan col·legiat.</li>\n        <li><strong>Taller 2:</strong> acta d'una sessió.</li>\n        <li><strong>Taller 3:</strong> publicació d'una sessió a AVA.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Jornades presencials</h3>\n    <p>La primera jornada, abans de les eleccions, prepara Gestiona per al canvi de corporació. La segona és un <em>role play</em> per equips: el circuit complet del ple de constitució amb AVA, des de la convocatòria fins a la publicació de l'acta.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'avaluació és contínua: es valoren el test del curs de l'Academy, els tres exercicis d'entrega i el treball a les jornades presencials. En acabar, responeu una enquesta de satisfacció.</p>"
+    "html": "    <p>El programa combina formació autònoma a l'Academy, tres tallers en línia amb exercicis d'entrega i dues sessions presencials de quatre hores al Hub.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Sis hores de contingut teòric sobre el mòdul d'òrgans col·legiats, amb un test final, i una hora del curs <em>Anticipa't als canvis electorals 2027</em>. És la base comuna per arribar als tallers amb els conceptes clars.</p>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <p>Tres tallers de dues hores per videoconferència, amb demostracions en un entorn demo de Gestiona i d'AVA i temps per a preguntes. Després de cada taller fareu un exercici d'entrega que corregirà el tutor:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1:</strong> configuració d'un òrgan col·legiat.</li>\n        <li><strong>Taller 2:</strong> acta d'una sessió.</li>\n        <li><strong>Taller 3:</strong> publicació d'una sessió a AVA.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Sessions presencials</h3>\n    <p>La primera sessió, abans de les eleccions, prepara Gestiona per al canvi de corporació. La segona és un <em>role play</em> per equips: el circuit complet del ple de constitució amb AVA, des de la convocatòria fins a la publicació de l'acta.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'avaluació és contínua: es valoren el test del curs de l'Academy, els tres exercicis d'entrega i el treball a les sessions presencials. En acabar, responeu una enquesta de satisfacció.</p>"
   },
   "modules": {
     "items": [
@@ -96,7 +95,7 @@
       },
       {
         "num": "P1",
-        "kicker": "Jornada presencial 1 · 3 h",
+        "kicker": "Sessió presencial 1 · 4 h",
         "title": "Anticipa't al canvi de corporació",
         "paragraphs": [
           "Revisió i adaptació de Gestiona abans de les eleccions:"
@@ -116,7 +115,7 @@
       },
       {
         "num": "P2",
-        "kicker": "Jornada presencial 2 · 5 h",
+        "kicker": "Sessió presencial 2 · 4 h",
         "title": "Assaig del ple de constitució amb AVA",
         "paragraphs": [
           "Circuit complet del primer ple de la nova corporació, treballat per equips amb casos pràctics."
@@ -125,7 +124,7 @@
     ]
   },
   "itinerary": {
-    "intro": "Cada edició combina els tallers en línia amb dues jornades presencials al Hub, abans del canvi de corporació.",
+    "intro": "Cada edició combina els tallers en línia amb dues sessions presencials al Hub, abans del canvi de corporació.",
     "items": [
       {
         "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
@@ -137,7 +136,7 @@
         "text": "Òrgans col·legiats i canvis electorals, abans i durant els tallers."
       },
       {
-        "title": "Jornada presencial 1 · Canvi de corporació",
+        "title": "Sessió presencial 1 · Canvi de corporació",
         "text": "Configuracions de Gestiona que demana el canvi de corporació.",
         "onsite": true
       },
@@ -146,7 +145,7 @@
         "text": "Tres tallers amb el seu exercici d'entrega."
       },
       {
-        "title": "Jornada presencial 2 · Ple de constitució",
+        "title": "Sessió presencial 2 · Ple de constitució",
         "text": "Role play per equips amb el circuit complet d'una sessió a AVA.",
         "onsite": true
       }
@@ -154,7 +153,7 @@
   },
   "calendar": {
     "intro": [
-      "Hi ha dues edicions amb el mateix programa: la 1/2027, amb les jornades presencials el 18 de març i el 15 d'abril, i la 2/2027, el 24 de març i el 29 d'abril. Totes dues acaben abans del canvi de corporació."
+      "Hi ha dues edicions amb el mateix programa: la 1/2027, amb les sessions presencials el 18 de març i el 15 d'abril, i la 2/2027, el 24 de març i el 29 d'abril. Totes dues acaben abans del canvi de corporació."
     ],
     "tabs_label": "Edicions",
     "groups": [
@@ -180,8 +179,8 @@
           [
             "row",
             "Dijous 18/03/2027",
-            "3 hores",
-            "<strong>Jornada 1.</strong> Anticipa't al canvi de corporació"
+            "4 hores",
+            "<strong>Sessió 1.</strong> Anticipa't al canvi de corporació"
           ],
           [
             "phase",
@@ -189,19 +188,19 @@
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 1.</strong> Configuració dels òrgans col·legiats"
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 2.</strong> Gestió de sessions"
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 3.</strong> AVA"
           ],
@@ -213,8 +212,8 @@
           [
             "row",
             "Dijous 15/04/2027",
-            "5 hores",
-            "<strong>Jornada 2.</strong> Assaig del ple de constitució amb AVA"
+            "4 hores",
+            "<strong>Sessió 2.</strong> Assaig del ple de constitució amb AVA"
           ]
         ]
       },
@@ -240,8 +239,8 @@
           [
             "row",
             "Dimecres 24/03/2027",
-            "3 hores",
-            "<strong>Jornada 1.</strong> Anticipa't al canvi de corporació"
+            "4 hores",
+            "<strong>Sessió 1.</strong> Anticipa't al canvi de corporació"
           ],
           [
             "phase",
@@ -249,19 +248,19 @@
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 1.</strong> Configuració dels òrgans col·legiats"
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 2.</strong> Gestió de sessions"
           ],
           [
             "row",
-            "Entre jornades · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Entre sessions · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller 3.</strong> AVA"
           ],
@@ -273,8 +272,8 @@
           [
             "row",
             "Dijous 29/04/2027",
-            "5 hores",
-            "<strong>Jornada 2.</strong> Assaig del ple de constitució amb AVA"
+            "4 hores",
+            "<strong>Sessió 2.</strong> Assaig del ple de constitució amb AVA"
           ]
         ]
       }
@@ -291,15 +290,15 @@
         "2 hores cadascun · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
       ],
       [
-        "Jornades presencials",
-        "3 i 5 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
+        "Sessions presencials",
+        "2 × 4 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
       ]
     ],
     "extra": [
       {
         "title": "Entorn de pràctiques",
         "paragraphs": [
-          "Els tallers es fan sobre un entorn demo de Gestiona i d'AVA. A la jornada presencial cada participant treballa amb un portàtil <span class=\"pendent\">[PENDENT: confirmar si el porta l'alumne i si hi haurà maquinari de videoacta]</span>."
+          "Els tallers es fan sobre un entorn demo de Gestiona i d'AVA. A les sessions presencials cada participant treballa amb un portàtil <span class=\"pendent\">[PENDENT: confirmar si el porta l'alumne i si hi haurà maquinari de videoacta]</span>."
         ]
       }
     ]
