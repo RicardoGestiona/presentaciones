@@ -46,8 +46,12 @@
     ]
   },
   "teachers": {
-    "intro": "El programa l'imparteix un equip d'especialistes en contractació electrònica i en la tramitació reglada de Gestiona. <span class=\"pendent\">[PENDENT: noms dels dos docents]</span>",
-    "names": []
+    "intro": "El programa l'imparteix un equip d'especialistes en contractació electrònica i en la configuració i la tramitació reglada de Gestiona.",
+    "names": [
+      "Mireia Puig",
+      "Mónica Gálvez",
+      "Leyre Martínez"
+    ]
   },
   "methodology": {
     "title": "Metodologia híbrida",
@@ -118,31 +122,119 @@
       {
         "name": "Edició 1/2027",
         "rows": [
-          ["phase", "Arrencada", "kickoff"],
-          ["row", "Febrer · <span class=\"pendent\">[PENDENT: data]</span>", "1 hora", "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."],
-          ["phase", "Formació en línia"],
-          ["row", "Des de la inscripció", "Al vostre ritme", "<strong>Cursos a l'Academy.</strong> Tramitació reglada, Simplifica el contracte menor i Integració amb la PSCP"],
-          ["row", "Febrer · <span class=\"pendent\">[PENDENT: data]</span>", "2 hores", "<strong>Taller en línia 1.</strong> Tramitació reglada de contractació"],
-          ["row", "Març · <span class=\"pendent\">[PENDENT: data]</span>", "2 hores", "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP"],
-          ["phase", "Formació presencial", "presencial"],
-          ["row", "Març o abril · <span class=\"pendent\">[PENDENT: data]</span>", "4 hores", "<strong>Taller presencial.</strong> Automatitza la contractació pública"],
-          ["phase", "Tancament"],
-          ["row", "Abril · <span class=\"pendent\">[PENDENT: data]</span>", "1 hora", "<strong>Avaluació i tancament</strong> en línia"]
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "Febrer · <span class=\"pendent\">[PENDENT: data]</span>",
+            "1 hora",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Des de la inscripció",
+            "Al vostre ritme",
+            "<strong>Cursos a l'Academy.</strong> Tramitació reglada, Simplifica el contracte menor i Integració amb la PSCP"
+          ],
+          [
+            "row",
+            "Febrer · <span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia 1.</strong> Tramitació reglada de contractació"
+          ],
+          [
+            "row",
+            "Març · <span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP"
+          ],
+          [
+            "phase",
+            "Formació presencial",
+            "presencial"
+          ],
+          [
+            "row",
+            "Març o abril · <span class=\"pendent\">[PENDENT: data]</span>",
+            "4 hores",
+            "<strong>Taller presencial.</strong> Automatitza la contractació pública"
+          ],
+          [
+            "phase",
+            "Tancament"
+          ],
+          [
+            "row",
+            "Abril · <span class=\"pendent\">[PENDENT: data]</span>",
+            "1 hora",
+            "<strong>Avaluació i tancament</strong> en línia"
+          ]
         ]
       },
       {
         "name": "Edició 2/2027",
         "rows": [
-          ["phase", "Arrencada", "kickoff"],
-          ["row", "<span class=\"pendent\">[PENDENT: data]</span>", "1 hora", "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."],
-          ["phase", "Formació en línia"],
-          ["row", "Des de la inscripció", "Al vostre ritme", "<strong>Cursos a l'Academy.</strong> Tramitació reglada, Simplifica el contracte menor i Integració amb la PSCP"],
-          ["row", "<span class=\"pendent\">[PENDENT: data]</span>", "2 hores", "<strong>Taller en línia 1.</strong> Tramitació reglada de contractació"],
-          ["row", "<span class=\"pendent\">[PENDENT: data]</span>", "2 hores", "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP"],
-          ["phase", "Formació presencial", "presencial"],
-          ["row", "<span class=\"pendent\">[PENDENT: data]</span>", "4 hores", "<strong>Taller presencial.</strong> Automatitza la contractació pública"],
-          ["phase", "Tancament"],
-          ["row", "<span class=\"pendent\">[PENDENT: data]</span>", "1 hora", "<strong>Avaluació i tancament</strong> en línia"]
+          [
+            "phase",
+            "Arrencada",
+            "kickoff"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "1 hora",
+            "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
+          ],
+          [
+            "phase",
+            "Formació en línia"
+          ],
+          [
+            "row",
+            "Des de la inscripció",
+            "Al vostre ritme",
+            "<strong>Cursos a l'Academy.</strong> Tramitació reglada, Simplifica el contracte menor i Integració amb la PSCP"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia 1.</strong> Tramitació reglada de contractació"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "2 hores",
+            "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP"
+          ],
+          [
+            "phase",
+            "Formació presencial",
+            "presencial"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "4 hores",
+            "<strong>Taller presencial.</strong> Automatitza la contractació pública"
+          ],
+          [
+            "phase",
+            "Tancament"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "1 hora",
+            "<strong>Avaluació i tancament</strong> en línia"
+          ]
         ]
       }
     ]
@@ -153,8 +245,14 @@
       "Els cursos en línia són a l'Academy (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
     ],
     "schedule": [
-      ["Tallers en línia", "2 hores cadascun · <span class=\"pendent\">[PENDENT: dia i hora]</span>"],
-      ["Taller presencial", "4 hores, al matí · <span class=\"pendent\">[PENDENT: dia i hora]</span>"]
+      [
+        "Tallers en línia",
+        "2 hores cadascun · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ],
+      [
+        "Taller presencial",
+        "4 hores, al matí · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+      ]
     ],
     "extra": [
       {
