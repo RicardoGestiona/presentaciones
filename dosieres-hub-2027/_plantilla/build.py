@@ -286,8 +286,22 @@ def section_titles(sections_html: str) -> list[tuple[str, str]]:
     return SECTION_RE.findall(sections_html)
 
 
+HOURS_BY_ONSITE_DAYS = {1: 25, 2: 40}
+
+
+def course_duration(c: dict, groups: list[dict]) -> str | None:
+    """Total hours: sheet.duration if given; otherwise by the on-site days per edition (1 → 25 h, 2 → 40 h)."""
+    if c["sheet"].get("duration"):
+        return c["sheet"]["duration"]
+    counts = {len(g["days"]) for g in groups if g["days"]}
+    hours = HOURS_BY_ONSITE_DAYS.get(next(iter(counts))) if len(counts) == 1 else None
+    if hours is None:
+        log("duration_unresolved", course=c["slug"], onsite_days=sorted(counts))
+    return f"{hours} hores" if hours else None
+
+
 def render_sheet(c: dict) -> str:
-    """Course sheet: the six fixed fields, in order. Teachers and kickoff days come from the rest of the dossier."""
+    """Course sheet: the seven fixed fields, in order. Teachers, duration and kickoff days come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
@@ -297,6 +311,7 @@ def render_sheet(c: dict) -> str:
     fields = [("Direcció del curs", sh.get("direction")),
               ("Docents especialistes", ", ".join(names)),
               ("Estructura", structure),
+              ("Durada", course_duration(c, groups)),
               ("Places", sh.get("places")),
               ("Kick-off", kickoffs),
               ("Perfil de l'alumnat", sh.get("profile"))]
