@@ -214,8 +214,34 @@ def render_rows(rows: list[list[str]]) -> str:
     return "\n".join(out)
 
 
+SOON = "Pròximament"
+
+
+def is_soon(c: dict) -> bool:
+    """A programme without dates yet: no editions, a teaser instead of the calendar."""
+    return bool(c.get("coming_soon"))
+
+
+def soon_teaser(c: dict, variant: str = "") -> str:
+    """Dark teaser: the shape of the programme (calendar.soon_steps) with a "?" instead of each date."""
+    cal = c["calendar"]
+    steps = cal.get("soon_steps", [])
+    tiles = "".join(f'<li class="d-soon__tile" style="--i:{i}"><span class="d-soon__band">{step}</span>'
+                    f'<span class="d-soon__day">?</span></li>' for i, step in enumerate(steps))
+    cls = f"d-soon d-soon--{variant}" if variant else "d-soon"
+    text = "" if variant == "card" else paragraphs(cal.get("intro", []), "        ").replace("<p>", '<p class="d-soon__text">')
+    return f"""<div class="{cls}">
+        <p class="d-soon__kicker">Dates per anunciar</p>
+        <p class="d-soon__title">{SOON}</p>
+{text}
+        <ol class="d-soon__tiles" aria-hidden="true">{tiles}</ol>
+    </div>"""
+
+
 def render_calendar(c: dict) -> str:
     cal = c["calendar"]
+    if is_soon(c):
+        return section("calendari", cal.get("title", "Calendari de sessions"), f"    {soon_teaser(c)}")
     groups = cal["groups"]
     tables = []
     for i, g in enumerate(groups, 1):
@@ -305,7 +331,7 @@ def render_sheet(c: dict) -> str:
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
-    kickoffs = "<br>".join(f'<strong>{g["name"]}:</strong> {long_date(g["kickoff"]) if g["kickoff"] else PENDING}'
+    kickoffs = SOON if is_soon(c) else "<br>".join(f'<strong>{g["name"]}:</strong> {long_date(g["kickoff"]) if g["kickoff"] else PENDING}'
                            for g in groups if g["has_kickoff"])
     structure = f'{sh["structure"]["online"]}<br>{sh["structure"]["onsite"]}'
     fields = [("Direcció del curs", sh.get("direction")),
@@ -363,7 +389,7 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
 <header class="d-hero">
     <div class="d-hero__inner">
         <div>
-            <p class="d-hero__edition">Hub de Transformació Digital · Primer semestre 2027</p>
+            <p class="d-hero__edition">Hub de Transformació Digital · Primer semestre 2027{soon_badge(c)}</p>
             <h1 class="d-hero__title">{c["title"]}</h1>
             <p class="d-hero__subtitle">{c["subtitle"]}</p>
         </div>
@@ -479,8 +505,14 @@ def date_tile(d: dt.date | None, kind: str) -> str:
             f'<time class="d-dates__day" datetime="{d.isoformat()}" aria-label="Jornada presencial, {long_date(d)}">{d.day}</time></li>')
 
 
+def soon_badge(c: dict) -> str:
+    return f' <span class="d-soon-badge">{SOON}</span>' if is_soon(c) else ""
+
+
 def dates_block(c: dict) -> str:
-    """One row per edition: its kickoff and its on-site days, in order."""
+    """One row per edition: its kickoff and its on-site days, in order (a teaser while dates are pending)."""
+    if is_soon(c):
+        return soon_teaser(c, "card")
     groups = schedule(c)
     if not groups:
         return ""
@@ -507,7 +539,8 @@ def render_catalog(courses: list[tuple[Path, dict]]) -> str:
     for folder, c in courses:
         pdf = f"{folder.name}/{c['slug']}.pdf"
         tags = f'data-producte="{" ".join(c.get("products", []))}"'
-        cards.append(f"""        <li class="d-course" {tags}>
+        soon = " d-course--soon" if is_soon(c) else ""
+        cards.append(f"""        <li class="d-course{soon}" {tags}>
             {card_head(c)}
             <h3 class="d-course__title"><a href="{folder.name}/index.html">{c["title"]}</a></h3>
             <p class="d-course__text">{c["subtitle"]}</p>
