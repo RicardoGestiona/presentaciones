@@ -1,0 +1,9 @@
+# Source material and build tooling, not part of the published site
+README.md
+*.docx
+dosier_tramitacion_reglada.pdf
+Dosieres certificaciones
+**/*.py
+**/requirements.txt
+**/.venv
+**/.tools
