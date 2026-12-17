@@ -301,7 +301,7 @@ def course_duration(c: dict, groups: list[dict]) -> str | None:
 
 
 def render_sheet(c: dict) -> str:
-    """Course sheet: the seven fixed fields, in order. Teachers, duration and kickoff days come from the rest of the dossier."""
+    """Course sheet: the seven fixed fields, paired by row in the two-column grid (two-line Structure beside Kick-off, one-line Duration beside Places). Teachers, duration and kickoff days come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
@@ -311,9 +311,9 @@ def render_sheet(c: dict) -> str:
     fields = [("Direcció del curs", sh.get("direction")),
               ("Docents especialistes", ", ".join(names)),
               ("Estructura", structure),
+              ("Kick-off", kickoffs),
               ("Durada", course_duration(c, groups)),
               ("Places", sh.get("places")),
-              ("Kick-off", kickoffs),
               ("Perfil de l'alumnat", sh.get("profile"))]
     return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
 
