@@ -338,8 +338,7 @@ img { max-width: 100%; display: block; }
     font-size: .75rem; font-style: italic; color: var(--d-muted); }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
-/* Pròximament: programa sense dates. A la targeta, dades clau en fitxes (com les dates de les altres);
-   al calendari, una nota i les sessions sense data. */
+/* Pròximament: programa sense dates. Al calendari, una nota i les sessions sense data. */
 .d-soon__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; margin: 0; }
 .d-soon__title { font: 700 1.05rem/1.2 var(--d-slab); color: var(--d-green-deep); }
 .d-soon__note { font-size: .85rem; font-style: italic; color: var(--d-muted); }
@@ -347,13 +346,6 @@ img { max-width: 100%; display: block; }
 .d-soon { margin-bottom: 1.5rem; padding: 1rem 1.2rem; border-left: 3px solid var(--d-green); background: var(--d-stone); border-radius: 0 var(--d-radius) var(--d-radius) 0; }
 .d-soon-badge { display: inline-block; margin-left: .5rem; padding: .05rem .6rem; vertical-align: .1em;
     border: 1px solid rgba(185, 226, 111, .7); border-radius: 999px; font-size: .78em; }
-.d-soon--card { margin: 1.35rem 0 1.4rem; padding: 0; border: 0; background: none; border-radius: 0; }
-.d-soon--card .d-soon__title { font-size: .95rem; }
-.d-soon__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: .65rem 0 0; padding: 0; list-style: none; }
-.d-soon__stat { display: flex; flex-direction: column; align-items: center; padding: .45rem .3rem .4rem;
-    border: 1px solid #c9ccc4; border-radius: 6px; background: #fff; text-align: center; }
-.d-soon__stat strong { font: 700 1.3rem/1.1 var(--d-slab); color: var(--d-ink); }
-.d-soon__stat span { margin-top: .15rem; font-size: .62rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--d-muted); }
 /* Crida a entitats pilot, a la manera del flyer del producte: degradat verd clar, titular slab amb
    la segona part en verd i subratllat a mà, i el QR en una targeta blanca amb una fletxa. */
 .d-pilot {
@@ -374,11 +366,11 @@ img { max-width: 100%; display: block; }
 .d-pilot__qr { flex: none; display: block; padding: .7rem; background: #fff; border-radius: 12px; box-shadow: 0 2px 10px rgba(38, 42, 36, .08); }
 .d-pilot__code { display: block; width: 7.5rem; height: 7.5rem; }
 @media (max-width: 44rem) { .d-pilot__arrow, .d-pilot__qr { display: none; } }
-/* A la targeta del catàleg: compacta, sense QR */
-.d-pilot--compact { display: block; margin: 1rem 0 0; padding: .9rem 1rem 1rem; border-top-width: 2px; }
-.d-pilot--compact .d-pilot__question { font-size: .78rem; margin-bottom: .2rem; }
-.d-pilot--compact .d-pilot__title { font-size: 1.15rem; margin-bottom: .55rem; }
-.d-pilot--compact .d-pilot__cta { font-size: .9rem; }
+/* A la targeta del catàleg: només un enllaç discret */
+.d-pilot-link { margin: 1.2rem 0 1.3rem; font-size: .9rem; }
+.d-pilot-link a { color: var(--d-green-deep); font-weight: 500; text-decoration: underline;
+    text-decoration-color: rgba(75, 117, 18, .35); text-underline-offset: .2em; }
+.d-pilot-link a:hover { color: var(--d-ink); text-decoration-color: currentColor; }
 
 /* ---------- Peu ---------- */
 .d-footer {

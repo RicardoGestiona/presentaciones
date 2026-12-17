@@ -215,7 +215,6 @@ def render_rows(rows: list[list[str]]) -> str:
 
 
 SOON = "Pròximament"
-SELF_PACED = "Al vostre ritme"  # calendar.sessions modality that is not a session (Academy courses)
 
 
 def is_soon(c: dict) -> bool:
@@ -233,23 +232,22 @@ PILOT_ARROW = ('<svg class="d-pilot__arrow" aria-hidden="true" focusable="false"
                '<path d="M92 14l17 1-3 17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
-def pilot_block(c: dict, compact: bool = False, indent: str = "    ") -> str:
+def pilot_block(c: dict, indent: str = "    ") -> str:
     """Call to join as a pilot entity, styled like the product flyer (pilot: question, title, link_text, url).
-    The course page adds a QR code to the form; the catalog card stays compact."""
+    Used on the course page, with a QR code to the form."""
     p = c.get("pilot")
     if not p:
         return ""
     link = (f'<a class="d-pilot__cta" href="{p["url"]}" target="_blank" rel="noopener">'
             f'{p["link_text"]}<span aria-hidden="true"> →</span></a>')
     qr = ""
-    if not compact and segno is not None:
+    if segno is not None:
         code = segno.make(p["url"], error="m").svg_inline(scale=4, border=0, dark="#2f3031", omitsize=True,
                                                          svgclass="d-pilot__code")
         qr = f'{PILOT_ARROW}<a class="d-pilot__qr" href="{p["url"]}" target="_blank" rel="noopener" aria-label="{p["link_text"]}">{code}</a>'
-    elif not compact:
+    else:
         log("qr_skipped", course=c["slug"], reason="segno not installed", target="pilot")
-    cls = "d-pilot d-pilot--compact" if compact else "d-pilot"
-    return f"""{indent}<aside class="{cls}" aria-label="{p["question"]}">
+    return f"""{indent}<aside class="d-pilot" aria-label="{p["question"]}">
 {indent}    <div class="d-pilot__body">
 {indent}        <p class="d-pilot__question">{p["question"]}</p>
 {indent}        <p class="d-pilot__title">{p["title"]}</p>
@@ -259,16 +257,12 @@ def pilot_block(c: dict, compact: bool = False, indent: str = "    ") -> str:
 
 
 def soon_card(c: dict) -> str:
-    """Catalog card while dates are pending: "Pròximament" plus key facts as tiles (duration, places, sessions)."""
-    duration = (course_duration(c, []) or "").replace(" hores", " h")
-    facts = [(duration, "Durada"), (c["sheet"].get("places", ""), "Places"),
-             (str(sum(1 for r in soon_sessions(c) if r[0] != SELF_PACED) or ""), "Sessions")]
-    tiles = "".join(f'<li class="d-soon__stat"><strong>{v}</strong><span>{k}</span></li>' for v, k in facts if v)
-    return f"""<div class="d-soon d-soon--card">
-                <p class="d-soon__head"><span class="d-soon__title">{SOON}</span><span class="d-soon__note">Dates per anunciar</span></p>
-                <ul class="d-soon__stats">{tiles}</ul>
-{pilot_block(c, compact=True, indent="                ")}
-            </div>"""
+    """Catalog card while dates are pending: no dates block, only a discreet pilot link (if any)."""
+    p = c.get("pilot")
+    if not p:
+        return ""
+    return (f'<p class="d-pilot-link"><a href="{p["url"]}" target="_blank" rel="noopener">'
+            f'{p["question"]}<span aria-hidden="true"> →</span></a></p>')
 
 
 def render_soon_calendar(c: dict) -> str:
