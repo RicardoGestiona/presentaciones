@@ -19,7 +19,7 @@
   "context": [
     "La integració de Gestiona amb la Plataforma de Serveis de Contractació Pública (PSCP) permet tramitar la contractació de manera 100 % electrònica: les dades de l'expedient s'envien al perfil de contractant, l'anunci es publica a la PSCP, les empreses liciten amb el Sobre digital o l'Oferta telemàtica i, un cop obertes, les ofertes tornen a l'expedient de Gestiona.",
     "És una funcionalitat nova i hem pensat aquest programa perquè els departaments de contractació de Catalunya la coneguin de primera mà i la facin servir des del primer dia. L'acompanyem amb la tramitació reglada: definir per endavant les tasques d'un procediment de contractació és el que permet automatitzar-lo de debò.",
-    "Combina dos tallers en línia amb un matí de treball al Hub, a Lleida, on per equips configurareu un procediment i publicareu un contracte. I és, a més, una oportunitat per conèixer altres entitats catalanes que treballen amb Gestiona i compartir-hi experiències."
+    "Combina dos tallers en línia amb una sessió de treball al Hub, a Lleida, on per equips configurareu un procediment i publicareu un contracte. I és, a més, una oportunitat per conèixer altres entitats catalanes que treballen amb Gestiona i compartir-hi experiències."
   ],
   "objectives": {
     "intro": "En acabar el programa, les persones participants seran capaces de:",
@@ -53,26 +53,26 @@
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El programa segueix un enfocament de «aprendre fent»: als tallers en línia es treballa sobre un entorn demo i al Hub es posa tot en pràctica per equips, de la configuració del procediment fins a la publicació del contracte.</p>\n\n    <h3 class=\"d-subtitle\">Cursos en línia a l'Academy</h3>\n    <p>Al vostre ritme, a l'Academy Gestiona Avança (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>):</p>\n    <ul class=\"d-checks\">\n        <li><strong>Tramitació reglada</strong> (3 hores).</li>\n        <li><strong>Simplifica el contracte menor</strong> (30 minuts).</li>\n        <li><strong>Integració amb la PSCP</strong> (1,5 hores).</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1 · Tramitació reglada de contractació</strong> (2 hores): «segueix el xef». Configurem pas a pas la tramitació reglada d'un procediment de contractació, que després replicareu a l'entorn demo.</li>\n        <li><strong>Taller 2 · Abast de la integració amb la PSCP</strong> (2 hores): a partir d'un plec real, publiqueu un contracte des de l'entorn demo integrat amb la PSCP.</li>\n    </ul>\n    <p>Després de cada taller lliurareu un exercici (1,5 hores el primer i 1 hora el segon), amb tutoria del docent.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial: Automatitza la contractació pública</h3>\n    <p>Quatre hores al Hub de Lleida. Per equips, configureu un procediment de contractació amb tasques reglades i publiqueu un contracte fent servir la integració amb la PSCP.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>A la inscripció,</strong> una consulta sobre el vostre coneixement de la tramitació reglada de Gestiona.</li>\n        <li><strong>Després de cada taller en línia,</strong> l'exercici lliurat: tenir configurades tasques reglades a l'entorn demo.</li>\n        <li><strong>Al final,</strong> una demostració del que heu après i, si és possible, la publicació d'algun expedient amb la integració.</li>\n        <li><strong>En acabar,</strong> responeu una enquesta de satisfacció.</li>\n    </ul>"
+    "html": "    <p>El programa segueix un enfocament de «aprendre fent»: als tallers en línia es treballa sobre un entorn demo i al Hub es posa tot en pràctica per equips, de la configuració del procediment fins a la publicació del contracte.</p>\n\n    <h3 class=\"d-subtitle\">Cursos en línia a l'Academy</h3>\n    <p>Al vostre ritme, a l'Academy Gestiona Avança (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>):</p>\n    <ul class=\"d-checks\">\n        <li><strong>Tramitació reglada</strong>.</li>\n        <li><strong>Simplifica el contracte menor</strong>.</li>\n        <li><strong>Integració amb la PSCP</strong>.</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Tallers en línia</h3>\n    <ul class=\"d-checks\">\n        <li><strong>Taller 1 · Tramitació reglada de contractació</strong>: «segueix el xef». Configurem pas a pas la tramitació reglada d'un procediment de contractació, que després replicareu a l'entorn demo.</li>\n        <li><strong>Taller 2 · Abast de la integració amb la PSCP</strong>: a partir d'un plec real, publiqueu un contracte des de l'entorn demo integrat amb la PSCP.</li>\n    </ul>\n    <p>Després de cada taller lliurareu un exercici, amb tutoria del docent.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial: Automatitza la contractació pública</h3>\n    <p>Al Hub de Lleida. Per equips, configureu un procediment de contractació amb tasques reglades i publiqueu un contracte fent servir la integració amb la PSCP.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <ul class=\"d-checks\">\n        <li><strong>A la inscripció,</strong> una consulta sobre el vostre coneixement de la tramitació reglada de Gestiona.</li>\n        <li><strong>Després de cada taller en línia,</strong> l'exercici lliurat: tenir configurades tasques reglades a l'entorn demo.</li>\n        <li><strong>Al final,</strong> una demostració del que heu après i, si és possible, la publicació d'algun expedient amb la integració.</li>\n        <li><strong>En acabar,</strong> responeu una enquesta de satisfacció.</li>\n    </ul>"
   },
   "modules": {
     "items": [
       {
-        "kicker": "En línia · 2 h",
+        "kicker": "En línia",
         "title": "Tramitació reglada de contractació",
         "paragraphs": [
           "Configuració de tasques reglades en un procediment de contractació, amb un exercici posterior a l'entorn demo."
         ]
       },
       {
-        "kicker": "En línia · 2 h",
+        "kicker": "En línia",
         "title": "Abast de la integració amb la PSCP",
         "paragraphs": [
           "Enviament de dades al perfil de contractant, publicació a la PSCP, licitació electrònica amb e-LICITA i retorn de les ofertes a l'expedient."
         ]
       },
       {
-        "kicker": "Presencial · 4 h",
+        "kicker": "Presencial",
         "title": "Taller: Automatitza la contractació pública",
         "paragraphs": [
           "Per equips, configuració d'un procediment i publicació d'un contracte amb la integració."
@@ -94,20 +94,20 @@
       },
       {
         "title": "Taller en línia 1",
-        "text": "Dues hores de tramitació reglada de contractació i, després, el primer exercici."
+        "text": "Tramitació reglada de contractació i, després, el primer exercici."
       },
       {
         "title": "Taller en línia 2",
-        "text": "Dues setmanes després, dues hores sobre la integració amb la PSCP i el segon exercici."
+        "text": "Integració amb la PSCP i el segon exercici."
       },
       {
         "title": "Taller presencial al Hub",
-        "text": "Quatre hores per automatitzar per equips un procediment de contractació i publicar-ne el contracte.",
+        "text": "Per equips, automatitzeu un procediment de contractació i en publiqueu el contracte.",
         "onsite": true
       },
       {
         "title": "Avaluació i tancament",
-        "text": "Sessió en línia d'una hora i enquesta de satisfacció."
+        "text": "Sessió en línia i enquesta de satisfacció."
       }
     ]
   },
@@ -119,32 +119,26 @@
     "sessions": [
       [
         "En línia",
-        "1 hora",
         "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
       ],
       [
         "Al vostre ritme",
-        "5 hores",
         "<strong>Cursos a l'Academy.</strong> Tramitació reglada, Simplifica el contracte menor i Integració amb la PSCP"
       ],
       [
         "En línia",
-        "2 hores",
         "<strong>Taller en línia 1.</strong> Tramitació reglada de contractació"
       ],
       [
         "En línia",
-        "2 hores",
-        "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP, dues setmanes després"
+        "<strong>Taller en línia 2.</strong> Abast de la integració amb la PSCP"
       ],
       [
         "Presencial",
-        "4 hores",
         "<strong>Taller presencial al Hub.</strong> Automatitza la contractació pública"
       ],
       [
         "En línia",
-        "1 hora",
         "<strong>Avaluació i tancament</strong>"
       ]
     ]
@@ -156,15 +150,7 @@
     ],
     "schedule": [
       [
-        "Tallers en línia",
-        "2 hores cadascun"
-      ],
-      [
-        "Taller presencial",
-        "4 hores, al matí"
-      ],
-      [
-        "Dates",
+        "Dates i horaris",
         "Pròximament"
       ]
     ],

@@ -223,7 +223,7 @@ def is_soon(c: dict) -> bool:
 
 
 def soon_sessions(c: dict) -> list[list[str]]:
-    """calendar.sessions: [modality, duration, description] per session, without dates."""
+    """calendar.sessions: [modality, description] per session, without dates or durations."""
     return c["calendar"].get("sessions", [])
 
 
@@ -256,10 +256,10 @@ def render_soon_calendar(c: dict) -> str:
     """Calendar section while dates are pending: a short note and the sessions (modality, duration), no editions."""
     cal = c["calendar"]
     text = paragraphs(cal.get("intro", []), "        ").replace("<p>", '<p class="d-soon__text">')
-    rows = render_rows([["row", *r] for r in soon_sessions(c)])
+    rows = "\n".join(f"                <tr><td>{m}</td><td>{desc}</td></tr>" for m, desc in soon_sessions(c))
     table = f"""    <div class="d-table-wrap">
-        <table class="d-table">
-            <thead><tr><th scope="col">Modalitat</th><th scope="col">Durada</th><th scope="col">Sessió</th></tr></thead>
+        <table class="d-table d-table--sessions">
+            <thead><tr><th scope="col">Modalitat</th><th scope="col">Sessió</th></tr></thead>
             <tbody>
 {rows}
             </tbody>

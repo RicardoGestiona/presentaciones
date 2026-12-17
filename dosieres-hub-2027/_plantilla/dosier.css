@@ -277,6 +277,7 @@ img { max-width: 100%; display: block; }
 .d-table td:nth-child(2) { width: 8rem; white-space: nowrap; color: var(--d-muted); }
 .d-table .d-phase td { padding: 1.4rem 0 .4rem; font: 700 1rem var(--d-slab); color: var(--d-green-deep); border-bottom: 0; }
 .d-table tbody .d-phase:first-child td { padding-top: .8rem; }
+.d-table--sessions td:nth-child(2) { width: auto; white-space: normal; color: inherit; }
 
 /* ---------- Informació d'interès ---------- */
 .d-kv { display: grid; grid-template-columns: 11rem 1fr; margin: 0 0 1.5rem; }
