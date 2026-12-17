@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vcast · Seminarios privados en directo — Gestiona Avanza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/corporate.css">
+    <style>
+        /* ===== Estilos específicos de esta presentación ===== */
+        .slide-title { border-left-color: var(--color-primary); }
+
+        /* Portada */
+        .cover-logo {
+            display: block;
+            width: 340px;
+            height: auto;
+            margin: -32px auto 48px;
+        }
+        .title-eyebrow {
+            font-size: 21px;
+            font-weight: 300;
+            color: var(--color-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin: 4px 0 10px;
+        }
+        .title-layout h1 { font-weight: 600; }
+
+        /* Isotipo fijo arriba a la derecha; fuera en portada y en slides oscuras */
+        .brand-isotipo {
+            position: absolute;
+            top: 22px;
+            right: 26px;
+            width: 40px;
+            height: auto;
+            z-index: 40;
+            pointer-events: none;
+        }
+        .stage.is-first-slide .brand-isotipo,
+        .stage.is-dark-slide .brand-isotipo { display: none; }
+
+        /* Diagrama de arquitectura (SVG inline, colores por token de marca) */
+        .arch-diagram { width: 1100px; height: auto; margin: 0 auto; display: block; }
+        .arch-box { fill: white; stroke: var(--color-text-subtle); stroke-width: 1.5; }
+        .arch-box--main { fill: var(--color-primary-soft); stroke: var(--color-primary); stroke-width: 3; }
+        .arch-line { fill: none; stroke: var(--color-text-subtle); stroke-width: 2; }
+        .arch-arrowhead { fill: var(--color-text-subtle); }
+        .arch-name { font: 700 20px var(--font-family); fill: var(--color-text-dark); text-anchor: middle; }
+        .arch-text { font: 400 15px var(--font-family); fill: var(--color-text-muted); text-anchor: middle; }
+        .arch-label { font: 500 15px var(--font-family); fill: var(--color-text-muted); text-anchor: middle; }
+        .arch-badge { fill: var(--color-primary); }
+        .arch-badge-num { font: 700 15px var(--font-family); fill: white; text-anchor: middle; }
+
+        /* Tablas densas */
+        .table-layout.table-compact th { font-size: 17px; padding: 14px 20px; }
+        .table-layout.table-compact td { font-size: 17px; line-height: 1.4; padding: 14px 20px; vertical-align: top; }
+        .table-layout.table-compact td:first-child { font-weight: 600; color: var(--color-text-dark); }
+        .row-chosen td { background: var(--color-primary-soft); }
+
+        /* 4 pasos: contener dentro de los márgenes del slide */
+        .step-cards--four { width: 1120px; max-width: 100%; margin-left: auto; margin-right: auto; gap: 24px; }
+        .step-cards--four .step-card { padding: 24px 20px; min-width: 0; }
+        .step-cards--four .step-card p { font-size: 16px; }
+        .lead { font-size: 22px; color: var(--color-text-body); line-height: 1.5; margin-bottom: 28px; }
+    </style>
+</head>
+<body data-brand="gestiona-avanza">
+<div class="stage">
+<main role="presentation">
+
+    <!-- 1. PORTADA -->
+    <section class="slide-container" aria-label="Portada: vcast, seminarios privados en directo">
+        <div class="title-layout">
+            <img class="cover-logo" src="../assets/img/gestiona-avanza-logo.png" alt="Gestiona Avanza">
+            <p class="title-eyebrow">Propuesta de proyecto</p>
+            <h1><span>vcast</span> · Seminarios privados en directo</h1>
+            <p class="subtitle">Emitir a miles de alumnos sin que el enlace se pueda compartir</p>
+        </div>
+    </section>
+
+    <!-- 2. EL PROBLEMA -->
+    <section class="slide-container" aria-label="El problema">
+        <h2 class="slide-title">El problema</h2>
+        <div class="content-area">
+            <p class="lead">Queremos emitir seminarios formativos privados a miles de usuarios de Docebo. Con YouTube, cualquier asistente puede compartir el enlace del directo.</p>
+            <div class="two-column">
+                <ul class="bullet-list">
+                    <li class="phase" data-phase="1"><i class="fa-solid fa-xmark" aria-hidden="true"></i> El navegador necesita el ID del vídeo para reproducirlo: está en la red, en la memoria y en cualquier proxy.</li>
+                    <li class="phase" data-phase="2"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Una web no puede bloquear las herramientas de desarrollador del usuario.</li>
+                    <li class="phase" data-phase="3"><i class="fa-solid fa-xmark" aria-hidden="true"></i> YouTube no permite limitar el embed a nuestro dominio.</li>
+                </ul>
+                <div class="highlight-box phase phase--slide-right" data-phase="4">
+                    <p><strong>Conclusión:</strong> la URL no se puede ocultar. Lo que sí se puede es hacer que una URL copiada <strong>no sirva</strong> fuera de la sesión de su usuario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SEPARADOR: LA SOLUCIÓN -->
+    <section class="slide-container" aria-label="Sección: la solución">
+        <div class="section-title-layout">
+            <h2>La solución: vcast</h2>
+            <hr aria-hidden="true">
+            <p class="subtitle">Plataforma propia sobre AWS IVS con acceso mediante la cuenta de Docebo</p>
+        </div>
+    </section>
+
+    <!-- 4. ARQUITECTURA -->
+    <section class="slide-container" aria-label="Arquitectura: cómo llega el directo al alumno">
+        <h2 class="slide-title">Solo una URL firmada por vcast abre el canal privado</h2>
+        <div class="content-area">
+            <svg class="arch-diagram" viewBox="0 0 1100 470" role="img" aria-label="Diagrama: alumno, vcast, Docebo, AWS IVS y ponente">
+                <defs>
+                    <marker id="arch-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                        <path class="arch-arrowhead" d="M0 0L10 5L0 10z"/>
+                    </marker>
+                </defs>
+                <!-- Conectores -->
+                <path class="arch-line" d="M800 90H300" marker-end="url(#arch-arrow)"/>
+                <path class="arch-line" d="M300 345H420" marker-end="url(#arch-arrow)"/>
+                <path class="arch-line" d="M420 385H300" marker-end="url(#arch-arrow)"/>
+                <path class="arch-line" d="M680 365H800" marker-start="url(#arch-arrow)" marker-end="url(#arch-arrow)"/>
+                <path class="arch-line" d="M170 310V140" marker-end="url(#arch-arrow)"/>
+                <text class="arch-label" x="550" y="76">Emisión en directo desde OBS (RTMPS)</text>
+
+                <!-- Fila superior -->
+                <rect class="arch-box" x="40" y="40" width="260" height="100" rx="14"/>
+                <text class="arch-name" x="170" y="78">AWS IVS · canal privado</text>
+                <text class="arch-text" x="170" y="104">Solo acepta URLs firmadas</text>
+                <text class="arch-text" x="170" y="124">Rechaza enlaces sin token</text>
+
+                <rect class="arch-box" x="800" y="40" width="260" height="100" rx="14"/>
+                <text class="arch-name" x="930" y="84">Ponente</text>
+                <text class="arch-text" x="930" y="110">Emite desde OBS</text>
+
+                <!-- Fila inferior -->
+                <rect class="arch-box" x="40" y="310" width="260" height="110" rx="14"/>
+                <text class="arch-name" x="170" y="350">Alumno (navegador)</text>
+                <text class="arch-text" x="170" y="376">Reproductor propio con</text>
+                <text class="arch-text" x="170" y="396">marca de agua personal</text>
+
+                <rect class="arch-box arch-box--main" x="420" y="310" width="260" height="110" rx="14"/>
+                <text class="arch-name" x="550" y="350">vcast (servidor)</text>
+                <text class="arch-text" x="550" y="376">Comprueba sesión y horario</text>
+                <text class="arch-text" x="550" y="396">Firma URL: 1 uso, 3 min</text>
+
+                <rect class="arch-box" x="800" y="310" width="260" height="110" rx="14"/>
+                <text class="arch-name" x="930" y="350">Docebo</text>
+                <text class="arch-text" x="930" y="376">Login (OAuth2)</text>
+                <text class="arch-text" x="930" y="396">Solo identidad (SSO)</text>
+
+                <!-- Pasos -->
+                <circle class="arch-badge" cx="360" cy="322" r="15"/><text class="arch-badge-num" x="360" y="327">1</text>
+                <circle class="arch-badge" cx="740" cy="340" r="15"/><text class="arch-badge-num" x="740" y="345">2</text>
+                <circle class="arch-badge" cx="360" cy="410" r="15"/><text class="arch-badge-num" x="360" y="415">3</text>
+                <circle class="arch-badge" cx="200" cy="225" r="15"/><text class="arch-badge-num" x="200" y="230">4</text>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 5. LOS CUATRO PASOS -->
+    <section class="slide-container" aria-label="Los cuatro pasos hasta la reproducción">
+        <div class="section-title-layout">
+            <h2>Cuatro pasos hasta la reproducción</h2>
+            <hr aria-hidden="true">
+            <div class="step-cards step-cards--four mt-lg">
+                <div class="step-card phase" data-phase="1">
+                    <div class="step-number">1</div>
+                    <p>El alumno abre el seminario en vcast</p>
+                </div>
+                <div class="step-card phase" data-phase="2">
+                    <div class="step-number">2</div>
+                    <p>vcast lo identifica con su cuenta de Docebo (SSO)</p>
+                </div>
+                <div class="step-card phase" data-phase="3">
+                    <div class="step-number">3</div>
+                    <p>Si hay emisión, recibe una URL firmada de un solo uso</p>
+                </div>
+                <div class="step-card phase" data-phase="4">
+                    <div class="step-number">4</div>
+                    <p>El reproductor abre el canal privado con su marca de agua</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. QUÉ GARANTIZA -->
+    <section class="slide-container" aria-label="Qué garantiza la plataforma">
+        <h2 class="slide-title">Una URL copiada no sirve a nadie más</h2>
+        <div class="content-area">
+            <div class="tiled-content">
+                <article class="tile phase phase--fade" data-phase="1">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-user-check"></i></div>
+                    <h3>Solo usuarios de Docebo</h3>
+                    <p>Sin sesión de Docebo no se emite ninguna URL. Docebo solo actúa como SSO.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="2">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-ticket"></i></div>
+                    <h3>Un solo uso, 3 minutos</h3>
+                    <p>La URL se invalida al usarse y caduca a los 3 minutos.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="3">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Solo desde vcast</h3>
+                    <p>IVS solo la acepta desde nuestro dominio; el canal sin token se rechaza.</p>
+                </article>
+                <article class="tile phase phase--fade" data-phase="4">
+                    <div class="icon" aria-hidden="true"><i class="fa-solid fa-user-slash"></i></div>
+                    <h3>Corte y trazabilidad</h3>
+                    <p>Se puede cortar a un espectador concreto y cada acceso queda registrado.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MARCA DE AGUA -->
+    <section class="slide-container" aria-label="Marca de agua personal">
+        <h2 class="slide-title">Marca de agua: disuade y permite rastrear</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <ul class="bullet-list">
+                    <li><i class="fa-solid fa-signature" aria-hidden="true"></i> Nombre, email y hora del alumno, en mosaico por toda la imagen y con una etiqueta que cambia de posición.</li>
+                    <li><i class="fa-solid fa-rotate" aria-hidden="true"></i> Si se borra u oculta, se vuelve a dibujar y el vídeo se pausa.</li>
+                    <li><i class="fa-solid fa-expand" aria-hidden="true"></i> Sin controles nativos: ni ventana flotante ni pantalla completa sin la marca.</li>
+                </ul>
+                <div class="card card--bordered">
+                    <h3>Por qué importa</h3>
+                    <p>Nadie puede impedir una grabación de pantalla. La marca de agua hace que cada grabación lleve el nombre de quien la hizo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ALTERNATIVAS -->
+    <section class="slide-container" aria-label="Alternativas evaluadas">
+        <h2 class="slide-title">Alternativas evaluadas</h2>
+        <div class="content-area">
+            <div class="table-layout table-compact">
+                <table>
+                    <thead>
+                        <tr><th>Opción</th><th>Impide reutilizar el enlace</th><th>Escala a miles</th><th>Decisión</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr class="row-chosen"><td>AWS IVS, canal privado</td><td>Sí: token por usuario, de un solo uso y ligado al dominio</td><td>Sí</td><td><strong>Elegida.</strong> Permite además cortar a un espectador.</td></tr>
+                        <tr><td>YouTube + ofuscación</td><td>No: el ID siempre es visible en el cliente</td><td>Sí</td><td>Solo dificulta; no impide compartir.</td></tr>
+                        <tr><td>Vimeo Live / Events</td><td>Parcial: restringe el dominio, sin token por usuario</td><td>Sí</td><td>Un usuario puede pasar su sesión a otro.</td></tr>
+                        <tr><td>Navegador remoto (píxeles)</td><td>Sí</td><td>No: un navegador en servidor por espectador</td><td>Coste inasumible y contrario a las condiciones de YouTube.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. LÍMITES -->
+    <section class="slide-container" aria-label="Límites de cualquier sistema web">
+        <h2 class="slide-title">Lo que ningún sistema web puede garantizar</h2>
+        <div class="content-area">
+            <ul class="bullet-list">
+                <li class="phase" data-phase="1"><i class="fa-solid fa-video" aria-hidden="true"></i> Impedir que alguien grabe la pantalla o la filme con el móvil. <em>Mitigación: la marca de agua identifica al autor.</em></li>
+                <li class="phase" data-phase="2"><i class="fa-solid fa-code" aria-hidden="true"></i> Impedir que un usuario técnico quite la marca en su navegador. <em>Mitigación: se repara sola y pausa el vídeo.</em></li>
+                <li class="phase" data-phase="3"><i class="fa-solid fa-key" aria-hidden="true"></i> Impedir que un alumno preste su usuario y contraseña. <em>Mitigación: registro de accesos y opción de una sesión simultánea por usuario.</em></li>
+            </ul>
+            <div class="highlight-box mt-md phase phase--fade" data-phase="4">
+                <p><strong>La protección real está en el servidor:</strong> la URL de un solo uso. La marca de agua disuade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. SEPARADOR: PLAN -->
+    <section class="slide-container" aria-label="Sección: plan de trabajo">
+        <div class="section-title-layout">
+            <h2>Plan de trabajo</h2>
+            <hr aria-hidden="true">
+            <p class="subtitle">El prototipo ya funciona en local; lo siguiente depende de accesos a Docebo y AWS</p>
+        </div>
+    </section>
+
+    <!-- 11. FASES -->
+    <section class="slide-container" aria-label="Fases del proyecto">
+        <h2 class="slide-title">Seis fases, cada una con su criterio de salida</h2>
+        <div class="content-area">
+            <div class="table-layout table-compact">
+                <table>
+                    <thead>
+                        <tr><th>Fase</th><th>Qué se hace</th><th>Criterio de salida</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr class="row-chosen"><td>1 · Prototipo <span class="text-primary">(hecho)</span></td><td>Login, tokens IVS, reproductor y marca de agua, verificados en local</td><td>Flujo completo con Docebo simulado</td></tr>
+                        <tr><td>2 · Integración Docebo</td><td>App OAuth2 y confirmación de la llamada de perfil de usuario</td><td>Un usuario real entra; uno sin sesión es rechazado</td></tr>
+                        <tr><td>3 · Infraestructura AWS</td><td>Clave de firma, canal privado y aumento de cuota de espectadores</td><td>Emisión de prueba visible solo con token</td></tr>
+                        <tr><td>4 · Piloto</td><td>Un seminario real con un grupo reducido</td><td>Sin incidencias de acceso ni de reproducción</td></tr>
+                        <tr><td>5 · Prueba de carga</td><td>Simular miles de accesos simultáneos al inicio</td><td>Pico de inicios de sesión y tokens sin errores</td></tr>
+                        <tr><td>6 · Producción</td><td>Despliegue y primer seminario abierto</td><td>Seminario completo para todos los usuarios de Docebo</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. COSTE -->
+    <section class="slide-container" aria-label="Coste por seminario">
+        <h2 class="slide-title">7.000 asistentes × 30 min ≈ 252 USD en 720p</h2>
+        <div class="content-area">
+            <div class="table-layout table-compact">
+                <table>
+                    <thead>
+                        <tr><th>Resolución máxima</th><th>Emisión (canal)</th><th>Visualización (3.500 h)</th><th>Total por seminario</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Full HD (1080p) · canal Standard</td><td>1,00 USD</td><td>504 USD</td><td>~505 USD</td></tr>
+                        <tr class="row-chosen"><td>HD (720p) · canal Advanced HD</td><td>0,43 USD</td><td>252 USD</td><td><strong>~252 USD</strong></td></tr>
+                        <tr><td>SD (480p) · canal Advanced SD</td><td>0,25 USD</td><td>126 USD</td><td>~126 USD</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-muted mt-md">Tarifa oficial de AWS IVS para Europa, sin impuestos, suponiendo que todos lo ven entero. A partir de unos 3 seminarios así al mes el precio baja un 8 %. Docebo no añade coste por uso.</p>
+        </div>
+    </section>
+
+    <!-- 13. RIESGOS -->
+    <section class="slide-container" aria-label="Riesgos y mitigaciones">
+        <h2 class="slide-title">El riesgo principal es la cuota de espectadores de IVS</h2>
+        <div class="content-area">
+            <div class="table-layout table-compact">
+                <table>
+                    <thead>
+                        <tr><th>Riesgo</th><th>Mitigación</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Cuota de espectadores simultáneos de IVS</td><td>Solicitar el aumento a AWS antes del piloto</td></tr>
+                        <tr><td>Pico de inicios de sesión en Docebo (2 llamadas por usuario)</td><td>Invitar a entrar con antelación (la sesión dura 8 h), confirmar con Docebo y prueba de carga</td></tr>
+                        <tr><td>Llamada de perfil de Docebo sin documentación pública</td><td>Verificarla en el API browser del tenant al inicio de la fase 2</td></tr>
+                        <tr><td>Grabación de pantalla</td><td>Marca de agua con nombre, email y hora</td></tr>
+                        <tr><td>Préstamo de credenciales</td><td>Registro de accesos, revocación manual y opción de sesión única</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. PRÓXIMOS PASOS -->
+    <section class="slide-container" aria-label="Decisiones pendientes">
+        <h2 class="slide-title">Qué necesitamos para arrancar la fase 2</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <ul class="bullet-list">
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Aprobar el cambio de YouTube a AWS IVS.</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Crear la app OAuth2 en Docebo.</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Cuenta AWS con permisos sobre IVS y región.</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Decidir el alojamiento: Vercel o infraestructura propia.</li>
+                </ul>
+                <ul class="bullet-list">
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Decidir la resolución máxima: 720p recomendada (~252 USD por seminario).</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Decidir si se limita a una sesión simultánea por usuario.</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Elegir el seminario piloto y su grupo de alumnos.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. CIERRE -->
+    <section class="slide-container" aria-label="Cierre">
+        <div class="section-title-layout">
+            <h2>¡Gracias!</h2>
+            <hr aria-hidden="true">
+            <p class="subtitle">vcast · Gestiona Avanza</p>
+        </div>
+    </section>
+
+</main>
+<img class="brand-isotipo" src="../assets/img/gestiona-avanza-isotipo.png" alt="" aria-hidden="true">
+</div>
+<script src="../assets/js/navigation.js"></script>
+</body>
+</html>
