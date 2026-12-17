@@ -338,49 +338,25 @@ img { max-width: 100%; display: block; }
     font-size: .75rem; font-style: italic; color: var(--d-muted); }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
-/* Pròximament: programa sense dates. Teaser fosc amb la forma del programa i un «?» a cada data. */
-.d-soon {
-    position: relative; overflow: hidden; isolation: isolate;
-    padding: clamp(1.6rem, 3vw, 2.4rem); border-radius: var(--d-radius);
-    background: var(--d-dark); color: #fff;
-}
-.d-soon::before {
-    content: ""; position: absolute; inset: -40% -20% auto auto; z-index: -1;
-    width: 70%; aspect-ratio: 1; border-radius: 50%;
-    background: radial-gradient(circle, rgba(127, 185, 39, .45), rgba(127, 185, 39, 0) 65%);
-    animation: d-soon-glow 6s ease-in-out infinite alternate;
-}
-.d-soon__kicker { margin: 0 0 .3rem; font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #b9e26f; }
-.d-soon__title { margin: 0; font: 700 clamp(2rem, 4.2vw, 3rem)/1.05 var(--d-slab); color: #fff; }
-.d-soon__title::after { content: "…"; color: var(--d-green); animation: d-soon-blink 1.6s steps(2, jump-none) infinite; }
-.d-soon__text { max-width: 34rem; margin: .9rem 0 0; color: #d9dad6; }
-.d-soon__tiles { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.6rem 0 0; padding: 0; list-style: none; }
-.d-soon__tile {
-    display: flex; flex-direction: column; min-width: 4.6rem; overflow: hidden; text-align: center;
-    border: 1px dashed rgba(255, 255, 255, .35); border-radius: 6px; background: rgba(255, 255, 255, .04);
-}
-.d-soon__band { padding: .25rem .5rem; font-size: .6rem; font-weight: 700; letter-spacing: .06em; line-height: 1.2;
-    text-transform: uppercase; color: var(--d-green); border-bottom: 1px dashed rgba(255, 255, 255, .25); }
-.d-soon__day { padding: .2rem .5rem .3rem; font: 700 1.5rem/1.1 var(--d-slab); color: #fff;
-    animation: d-soon-pulse 2.4s ease-in-out infinite; animation-delay: calc(var(--i, 0) * .3s); }
-.d-soon-badge {
-    display: inline-block; margin-left: .5rem; padding: .1rem .65rem; vertical-align: .1em;
-    border: 1px solid #b9e26f; border-radius: 999px; font-size: .78em; letter-spacing: .08em; text-transform: uppercase;
-}
+/* Pròximament: programa sense dates. Recuadre discret amb la forma del programa i un «?» a cada data. */
+.d-soon { padding: 1.2rem 1.35rem; border: 1px dashed #b5b9ae; border-radius: var(--d-radius); background: #fff; }
+.d-soon__title { margin: 0; font: 700 1.15rem/1.2 var(--d-slab); color: var(--d-green-deep); }
+.d-soon__text { max-width: 34rem; margin: .4rem 0 0; color: var(--d-muted); }
+.d-soon__tiles { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.d-soon__tile { display: flex; flex-direction: column; min-width: 4.4rem; overflow: hidden; text-align: center;
+    border: 1px dashed #b5b9ae; border-radius: 6px; background: var(--d-stone); }
+.d-soon__band { padding: .2rem .45rem; font-size: .6rem; font-weight: 700; letter-spacing: .05em; line-height: 1.2;
+    text-transform: uppercase; color: var(--d-muted); }
+.d-soon__day { padding: 0 .45rem .25rem; font: 700 1.2rem/1.1 var(--d-slab); color: #9aa095; }
+.d-soon-badge { display: inline-block; margin-left: .5rem; padding: .05rem .6rem; vertical-align: .1em;
+    border: 1px solid rgba(185, 226, 111, .7); border-radius: 999px; font-size: .78em; }
 /* A la targeta: compacte, sense text */
-.d-soon--card { margin: 1.35rem 0 1.4rem; padding: 1.1rem 1.2rem 1.2rem; }
-.d-soon--card .d-soon__title { font-size: 1.6rem; }
-.d-soon--card .d-soon__tiles { gap: .4rem; margin-top: .9rem; }
+.d-soon--card { margin: 1.35rem 0 1.4rem; padding: .85rem 1rem 1rem; }
+.d-soon--card .d-soon__title { font-size: 1rem; }
+.d-soon--card .d-soon__tiles { gap: .35rem; margin-top: .65rem; }
 .d-soon--card .d-soon__tile { min-width: 0; flex: 1; }
-.d-soon--card .d-soon__band { padding: .2rem .25rem; font-size: .52rem; letter-spacing: .03em; }
-.d-soon--card .d-soon__day { font-size: 1.15rem; }
-@keyframes d-soon-pulse { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
-@keyframes d-soon-blink { 50% { opacity: 0; } }
-@keyframes d-soon-glow { from { transform: translate(0, 0) scale(1); } to { transform: translate(-12%, 10%) scale(1.15); } }
-@media (prefers-reduced-motion: reduce) {
-    .d-soon::before, .d-soon__title::after, .d-soon__day { animation: none; }
-    .d-soon__day { opacity: .8; }
-}
+.d-soon--card .d-soon__band { padding: .18rem .2rem; font-size: .52rem; letter-spacing: .02em; }
+.d-soon--card .d-soon__day { font-size: 1rem; }
 
 /* ---------- Peu ---------- */
 .d-footer {
@@ -511,11 +487,7 @@ img { max-width: 100%; display: block; }
     .d-kv dt { font-size: inherit; }
     .d-print-only { display: block; }
     .d-table { min-width: 0; font-size: 9pt; }
-    /* Pròximament en paper: sense animació, tot visible */
-    .d-soon { break-inside: avoid; padding: 9mm 10mm; }
-    .d-soon::before, .d-soon__title::after, .d-soon__day { animation: none; }
-    .d-soon__title { font-size: 28pt; }
-    .d-soon__day { opacity: 1; }
+    .d-soon { break-inside: avoid; }
 
     /* Contraportada fosca a pàgina completa */
     .d-footer {

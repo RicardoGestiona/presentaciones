@@ -223,7 +223,7 @@ def is_soon(c: dict) -> bool:
 
 
 def soon_teaser(c: dict, variant: str = "") -> str:
-    """Dark teaser: the shape of the programme (calendar.soon_steps) with a "?" instead of each date."""
+    """Light teaser: the shape of the programme (calendar.soon_steps) with a "?" instead of each date."""
     cal = c["calendar"]
     steps = cal.get("soon_steps", [])
     tiles = "".join(f'<li class="d-soon__tile" style="--i:{i}"><span class="d-soon__band">{step}</span>'
@@ -231,7 +231,6 @@ def soon_teaser(c: dict, variant: str = "") -> str:
     cls = f"d-soon d-soon--{variant}" if variant else "d-soon"
     text = "" if variant == "card" else paragraphs(cal.get("intro", []), "        ").replace("<p>", '<p class="d-soon__text">')
     return f"""<div class="{cls}">
-        <p class="d-soon__kicker">Dates per anunciar</p>
         <p class="d-soon__title">{SOON}</p>
 {text}
         <ol class="d-soon__tiles" aria-hidden="true">{tiles}</ol>

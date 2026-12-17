@@ -33,4 +33,4 @@ Tots els programes anomenen els grups del calendari «Edició n/2027», numerats
 
 ## Programes sense dates («Pròximament»)
 
-Si un programa encara no té dates, posa `"coming_soon": true` al `dosier.json` i deixa `calendar.groups` buit. En comptes de les edicions surt un teaser fosc amb «Pròximament» a la targeta del catàleg i a la secció de calendari, i una etiqueta a la portada. A la fitxa, el kick-off surt com «Pròximament». `calendar.soon_steps` són les etapes que es mostren amb un «?» a cada data (etiquetes curtes, fins a 8 caràcters), i `calendar.intro` és el text del teaser.
+Si un programa encara no té dates, posa `"coming_soon": true` al `dosier.json` i deixa `calendar.groups` buit. En comptes de les edicions surt un recuadre discret amb «Pròximament» a la targeta del catàleg i a la secció de calendari, i una etiqueta a la portada. A la fitxa, el kick-off surt com «Pròximament». `calendar.soon_steps` són les etapes que es mostren amb un «?» a cada data (etiquetes curtes, fins a 8 caràcters), i `calendar.intro` és el text del teaser.
