@@ -369,7 +369,8 @@ def render_sheet(c: dict) -> str:
     groups = schedule(c)
     kickoffs = SOON if is_soon(c) else "<br>".join(f'<strong>{g["name"]}:</strong> {long_date(g["kickoff"]) if g["kickoff"] else PENDING}'
                            for g in groups if g["has_kickoff"])
-    structure = f'{sh["structure"]["online"]}<br>{sh["structure"]["onsite"]}'
+    st = sh["structure"]
+    structure = st if isinstance(st, str) else f'{st["online"]}<br>{st["onsite"]}'
     fields = [("Direcció del curs", sh.get("direction")),
               ("Docents especialistes", ", ".join(names)),
               ("Estructura", structure),
