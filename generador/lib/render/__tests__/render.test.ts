@@ -9,6 +9,7 @@ describe('renderDeck', () => {
       name: 'test-deck',
       title: 'Test Presentation',
       brand: 'gestiona',
+      images: [],
       slides: [
         {
           type: 'title',
@@ -34,6 +35,7 @@ describe('renderDeck', () => {
       name: 'multi-slide',
       title: 'Multi Slide',
       brand: 'esfirma',
+      images: [],
       slides: [
         { type: 'title', h1: 'Slide 1' },
         { type: 'closing', h2: 'Slide 2' },
@@ -51,6 +53,7 @@ describe('renderDeck', () => {
       name: 'xss-test',
       title: 'XSS <script>alert("test")</script>',
       brand: 'gestiona',
+      images: [],
       slides: [
         {
           type: 'title',
@@ -71,6 +74,7 @@ describe('renderDeck', () => {
       name: 'brand-override',
       title: 'Brand Override',
       brand: 'gestiona',
+      images: [],
       slides: [
         {
           type: 'title',
@@ -105,6 +109,7 @@ describe('renderSlide', () => {
       type: 'section',
       h2: 'New Section',
       subtitle: 'Details here',
+      dark: false,
     };
 
     const html = renderSlide(slide, 'gestiona');
@@ -118,6 +123,7 @@ describe('renderSlide', () => {
     const slide: Slide = {
       type: 'tiled',
       title: 'Features',
+      variant: '2x2',
       tiles: [
         {
           icon: 'star',
@@ -311,12 +317,14 @@ describe('parity vs showcase canonical classes', () => {
     name: 'parity',
     title: 'Parity',
     brand: 'gestiona',
+    images: [],
     slides: [
       { type: 'title', h1: 'T' },
-      { type: 'section', h2: 'S' },
+      { type: 'section', h2: 'S', dark: false },
       {
         type: 'tiled',
         title: 'X',
+        variant: '2x2',
         tiles: [{ icon: 'fa-bolt', title: 'A', text: 'a' }],
       },
       {
@@ -333,6 +341,7 @@ describe('parity vs showcase canonical classes', () => {
       {
         type: 'bullet-list',
         title: 'X',
+        progressive: false,
         bullets: [
           { icon: 'fa-bolt', text: 'a' },
           { icon: 'fa-bolt', text: 'b' },

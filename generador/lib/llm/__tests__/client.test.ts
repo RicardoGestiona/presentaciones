@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach, afterEach, type MockInstance } from 'vitest';
 import { callOllama, OllamaError } from '../client';
 
 const config = { url: 'http://localhost:11434', model: 'test' };
@@ -35,10 +35,10 @@ function streamResponse(lines: string[]): Response {
 }
 
 describe('callOllama', () => {
-  let fetchMock: ReturnType<typeof vi.spyOn>;
+  let fetchMock: MockInstance<typeof fetch>;
 
   beforeEach(() => {
-    fetchMock = vi.spyOn(global, 'fetch') as ReturnType<typeof vi.spyOn>;
+    fetchMock = vi.spyOn(globalThis, 'fetch');
   });
 
   afterEach(() => {
@@ -75,7 +75,7 @@ describe('callOllama', () => {
     });
 
     expect(tokens).toEqual(['{"actio', 'ns":[{"type":"change_brand","brand":"esfirma"}]}']);
-    expect(accumulated.at(-1)).toBe('{"actions":[{"type":"change_brand","brand":"esfirma"}]}');
+    expect(accumulated[accumulated.length - 1]).toBe('{"actions":[{"type":"change_brand","brand":"esfirma"}]}');
     expect(result.actions[0]).toEqual({ type: 'change_brand', brand: 'esfirma' });
   });
 

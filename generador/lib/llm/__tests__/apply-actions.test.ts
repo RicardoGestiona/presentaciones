@@ -9,9 +9,10 @@ describe('applyActions', () => {
     brand: 'gestiona',
     slides: [
       { type: 'title', h1: 'Slide 1' },
-      { type: 'section', h2: 'Slide 2' },
+      { type: 'section', h2: 'Slide 2', dark: false },
       { type: 'closing', h2: 'Slide 3' },
     ],
+    images: [],
   };
 
   it('updates a slide', () => {
@@ -33,7 +34,7 @@ describe('applyActions', () => {
       {
         type: 'add_slide',
         index: 1,
-        slide: { type: 'section', h2: 'New Section' },
+        slide: { type: 'section', h2: 'New Section', dark: false },
       },
     ];
 
@@ -98,7 +99,7 @@ describe('applyActions', () => {
   it('applies multiple actions in sequence', () => {
     const actions: Action[] = [
       { type: 'update_slide', index: 0, patch: { h1: 'Updated' } },
-      { type: 'add_slide', index: 1, slide: { type: 'section', h2: 'New' } },
+      { type: 'add_slide', index: 1, slide: { type: 'section', h2: 'New', dark: false } },
       { type: 'change_brand', brand: 'esfirma' },
     ];
 
