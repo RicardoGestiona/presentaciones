@@ -9,13 +9,13 @@
     "drag"
   ],
   "sheet": {
-    "direction": "",
+    "direction": "Pablo Puértolas",
     "structure": {
-      "online": "Pla d'aprenentatge a l'Academy, 2 sessions en línia (1,5h) i 1 exercici pràctic",
+      "online": "2 sessions en línia (1,5h)",
       "onsite": "1 taller presencial (4h)"
     },
-    "places": "",
-    "profile": ""
+    "places": "16",
+    "profile": "Usuaris administradors de DRAGOnline o amb permisos al mòdul Documents personalitzats"
   },
   "context": [
     "Moltes policies locals encara redacten les actes en Word, o fan servir DRAGOnline només per guardar-hi fitxers. Es pot fer molt més: el mòdul <em>Actas y Diligencias</em> permet reproduir els vostres models propis i omplir-los durant l'actuació, des del mòbil o la tauleta.",
@@ -48,7 +48,6 @@
   "teachers": {
     "intro": "El taller l'imparteix l'equip de DRAG, amb un docent per cada quatre participants i el suport de l'equip d'Atenció al Client de DRAG.",
     "names": [
-      "Pablo Puértolas",
       "Jordi Closas"
     ]
   },
