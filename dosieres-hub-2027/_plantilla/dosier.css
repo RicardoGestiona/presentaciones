@@ -340,22 +340,20 @@ img { max-width: 100%; display: block; }
 .d-course__links { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap; margin: 0; font-weight: 500; }
 
 /* Pròximament: programa sense dates. Al calendari, una nota i les sessions sense data. */
-.d-soon__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; margin: 0; }
-.d-soon__title { font: 700 1.05rem/1.2 var(--d-slab); color: var(--d-green-deep); }
-.d-soon__note { font-size: .85rem; font-style: italic; color: var(--d-muted); }
-.d-soon__text { max-width: 34rem; margin: .35rem 0 0; color: var(--d-muted); }
-.d-soon { margin-bottom: 1.5rem; padding: 1rem 1.2rem; border-left: 3px solid var(--d-green); background: var(--d-stone); border-radius: 0 var(--d-radius) var(--d-radius) 0; }
+.d-soon__text { max-width: 34rem; margin: .45rem auto 0; color: var(--d-muted); }
+.d-soon { margin-bottom: 1.5rem; padding: 1.4rem 1.5rem; border-left: 3px solid var(--d-green); background: var(--d-stone); border-radius: 0 var(--d-radius) var(--d-radius) 0; text-align: center; }
 .d-soon-badge { display: inline-block; margin-left: .5rem; padding: .05rem .6rem; vertical-align: .1em;
     border: 1px solid rgba(185, 226, 111, .7); border-radius: 999px; font-size: .78em; }
 /* Crida a entitats pilot: una línia discreta dins la nota «Pròximament» (en paper, amb un QR petit) */
-.d-pilot { display: flex; align-items: center; gap: 4mm; margin: .6rem 0 0; font-size: .95rem; color: var(--d-ink); }
+.d-pilot { display: flex; align-items: center; justify-content: center; gap: 4mm; margin: .6rem 0 0; font-size: .95rem; color: var(--d-ink); }
 .d-pilot a { color: var(--d-green-deep); font-weight: 500; text-decoration: underline;
     text-decoration-color: rgba(75, 117, 18, .35); text-underline-offset: .2em; }
 .d-pilot a:hover { color: var(--d-ink); text-decoration-color: currentColor; }
 .d-pilot .d-pilot__qr { flex: none; padding: 1.5mm; background: #fff; border-radius: 4px; }
 .d-pilot__code { display: block; width: 18mm; height: 18mm; }
 /* A la targeta del catàleg: «Pròximament» amb punts animats i un enllaç discret */
-.d-soon-card { margin: 1.2rem 0 1.3rem; text-align: center; }
+.d-course--soon .d-course__text { flex: none; }
+.d-soon-card { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: 1.2rem 0 1.3rem; text-align: center; }
 .d-soon-card__title { margin: 0; font: 700 1.45rem/1.25 var(--d-slab); color: var(--d-ink); }
 .d-dots span { animation: d-dots 1.4s infinite both; }
 .d-dots span:nth-child(2) { animation-delay: .2s; }
@@ -497,6 +495,7 @@ img { max-width: 100%; display: block; }
     .d-print-only { display: block; }
     .d-table { min-width: 0; font-size: 9pt; }
     .d-soon { break-inside: avoid; }
+    .d-dots span { animation: none; opacity: 1; }
 
     /* Contraportada fosca a pàgina completa */
     .d-footer {

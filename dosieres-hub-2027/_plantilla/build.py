@@ -270,7 +270,7 @@ def render_soon_calendar(c: dict) -> str:
         </table>
     </div>""" if rows else ""
     body = f"""    <div class="d-soon">
-        <p class="d-soon__head"><span class="d-soon__title">{SOON}</span><span class="d-soon__note">Dates per anunciar</span></p>
+        <p class="d-soon-card__title">{SOON}{DOTS}</p>
 {text}
 {pilot_line(c)}
     </div>
