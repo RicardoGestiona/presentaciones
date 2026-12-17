@@ -12,7 +12,7 @@
     "direction": "Leyre Martínez",
     "structure": {
       "online": "2 sessions en línia (2h)",
-      "onsite": "1 jornada presencial (3h)"
+      "onsite": "1 jornada presencial (4h)"
     },
     "places": "12",
     "profile": "Personal administratiu de tresoreria, gestió tributària o comptabilitat"
@@ -53,7 +53,7 @@
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i un taller presencial per equips.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Sis hores de contingut teòric al vostre ritme sobre la configuració i tramitació de taxes, preus públics, ICIO i plusvàlua. Teniu tutoria si la necessiteu.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre l'abast del mòdul de gestió d'ingressos, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial</h3>\n    <p>Tres hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles, per configurar i tramitar ingressos a partir de casos pràctics.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és el pagament d'ingressos amb el mòdul. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
+    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i un taller presencial per equips.</p>\n\n    <h3 class=\"d-subtitle\">Curs a l'Academy</h3>\n    <p>Sis hores de contingut teòric al vostre ritme sobre la configuració i tramitació de taxes, preus públics, ICIO i plusvàlua. Teniu tutoria si la necessiteu.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre l'abast del mòdul de gestió d'ingressos, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Taller presencial</h3>\n    <p>Quatre hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles, per configurar i tramitar ingressos a partir de casos pràctics.</p>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és el pagament d'ingressos amb el mòdul. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
   },
   "modules": {
     "items": [
@@ -72,7 +72,7 @@
         ]
       },
       {
-        "kicker": "Taller presencial · 3 h",
+        "kicker": "Taller presencial · 4 h",
         "title": "Pràctiques de configuració i tramitació",
         "paragraphs": [
           "Configuració i tramitació de taxes, preus públics, ICIO i plusvàlua a partir de casos pràctics."
@@ -98,7 +98,7 @@
       },
       {
         "title": "Taller presencial al Hub",
-        "text": "Tres hores de pràctiques per equips.",
+        "text": "Quatre hores de pràctiques per equips.",
         "onsite": true
       }
     ]
@@ -147,7 +147,7 @@
           [
             "row",
             "Dijous 25/02/2027",
-            "3 hores",
+            "4 hores",
             "<strong>Taller presencial.</strong> Configuració i tramitació d'ingressos"
           ]
         ]
@@ -190,7 +190,7 @@
           [
             "row",
             "Dijous 22/04/2027",
-            "3 hores",
+            "4 hores",
             "<strong>Taller presencial.</strong> Configuració i tramitació d'ingressos"
           ]
         ]
@@ -209,7 +209,7 @@
       ],
       [
         "Taller presencial",
-        "3 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
+        "4 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
       ]
     ]
   }
