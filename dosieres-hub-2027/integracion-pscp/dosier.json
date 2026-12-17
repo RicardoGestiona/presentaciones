@@ -1,7 +1,7 @@
 {
   "order": 8,
   "slug": "integracio-pscp-contractacio",
-  "title": "Integració amb la PSCP i automatització de la contractació",
+  "title": "Contractació 100 % electrònica integrada amb la PSCP i Via Oberta",
   "subtitle": "Configura la tramitació reglada d'un procediment de contractació i publica un contracte a la PSCP sense sortir de Gestiona.",
   "description": "Programa de formació híbrid per al personal dels departaments de contractació, al Hub de Transformació Digital d'ecityclic (Lleida), primer semestre 2027.",
   "pictogram": "contractacio",
@@ -19,7 +19,7 @@
     "duration": "16 hores"
   },
   "context": [
-    "La integració de Gestiona amb la Plataforma de Serveis de Contractació Pública (PSCP) permet tramitar la contractació de manera 100 % electrònica: les dades de l'expedient s'envien al perfil de contractant, l'anunci es publica a la PSCP, les empreses liciten amb el Sobre digital o l'Oferta telemàtica i, un cop obertes, les ofertes tornen a l'expedient de Gestiona.",
+    "La integració de Gestiona amb la Plataforma de Serveis de Contractació Pública (PSCP) permet tramitar la contractació de manera 100 % electrònica: les dades de l'expedient s'envien al perfil de contractant, l'anunci es publica a la PSCP, les empreses liciten amb el Sobre digital o l'Oferta telemàtica i, un cop obertes, les ofertes tornen a l'expedient de Gestiona.",
     "És una funcionalitat nova i hem pensat aquest programa perquè els departaments de contractació de Catalunya la coneguin de primera mà i la facin servir des del primer dia. L'acompanyem amb la tramitació reglada: definir per endavant les tasques d'un procediment de contractació és el que permet automatitzar-lo de debò.",
     "Combina dos tallers en línia amb un matí de treball al Hub, a Lleida, on per equips configurareu un procediment i publicareu un contracte. I és, a més, una oportunitat per conèixer altres entitats catalanes que treballen amb Gestiona i compartir-hi experiències."
   ],
