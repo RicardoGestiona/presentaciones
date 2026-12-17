@@ -129,12 +129,12 @@
   },
   "calendar": {
     "intro": [
-      "Aquest semestre hi ha dues promocions amb el mateix programa: la 3, amb les jornades presencials el 9 i el 23 de febrer, i la 4, el 6 i el 20 d'abril.",
+      "Aquest semestre hi ha dues edicions amb el mateix programa: la 1/2027, amb les jornades presencials el 9 i el 23 de febrer, i la 2/2027, el 6 i el 20 d'abril.",
       "El <strong>taller 4 de resolució de dubtes</strong> se celebra entre les dues jornades presencials, per reforçar els coneixements abans del taller individual."
     ],
     "groups": [
       {
-        "name": "Promoció 3",
+        "name": "Edició 1/2027",
         "rows": [
           [
             "phase",
@@ -195,7 +195,7 @@
         ]
       },
       {
-        "name": "Promoció 4",
+        "name": "Edició 2/2027",
         "rows": [
           [
             "phase",
@@ -256,7 +256,7 @@
         ]
       }
     ],
-    "tabs_label": "Promocions"
+    "tabs_label": "Edicions"
   },
   "info": {
     "enrolment": [

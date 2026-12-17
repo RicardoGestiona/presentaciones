@@ -287,7 +287,7 @@ def section_titles(sections_html: str) -> list[tuple[str, str]]:
 
 
 def render_sheet(c: dict) -> str:
-    """Course sheet: the six fixed fields, in order. Teachers, kickoff days and the number of 2027 promotions come from the rest of the dossier."""
+    """Course sheet: the six fixed fields, in order. Teachers, kickoff days and the number of 2027 editions come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
@@ -299,7 +299,7 @@ def render_sheet(c: dict) -> str:
               ("Estructura", structure),
               ("Places", sh.get("places")),
               ("Kick-off", kickoffs),
-              ("Promocions 2027", str(len(groups)))]
+              ("Edicions 2027", str(len(groups)))]
     return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
 
 
@@ -465,17 +465,10 @@ def date_tile(d: dt.date | None, kind: str) -> str:
 
 
 def dates_block(c: dict) -> str:
-    """One row per edition/promotion: its kickoff and its on-site days, in order."""
+    """One row per edition: its kickoff and its on-site days, in order."""
     groups = schedule(c)
     if not groups:
         return ""
-    n = len(groups)
-    if n == 1:
-        head = "Calendari"
-    elif c["calendar"].get("tabs_label", "").lower().startswith("edic"):
-        head = f"{n} edicions amb el mateix programa: trieu-ne una"
-    else:
-        head = f"{n} promocions"
     rows = []
     for g in groups:
         tiles = ([date_tile(g["kickoff"], "kickoff")] if g["has_kickoff"] else []) + [date_tile(d, "presencial") for d in g["days"]]
@@ -483,7 +476,6 @@ def dates_block(c: dict) -> str:
                     f'<ol class="d-dates__seq">{"".join(tiles)}</ol></li>')
     body = f'<ul class="d-dates__groups">{"".join(rows)}</ul>'
     return (f'<div class="d-dates">\n'
-            f'                <p class="d-dates__head">{head}</p>\n'
             f'                {body}\n'
             f'            </div>')
 

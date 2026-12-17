@@ -123,7 +123,7 @@
     ]
   },
   "itinerary": {
-    "intro": "Cada promoció combina els tallers en línia amb dues jornades presencials al Hub, abans del canvi de corporació.",
+    "intro": "Cada edició combina els tallers en línia amb dues jornades presencials al Hub, abans del canvi de corporació.",
     "items": [
       {
         "title": "Sessió en línia d'arrencada (<em>Kickoff</em>)",
@@ -152,12 +152,12 @@
   },
   "calendar": {
     "intro": [
-      "Hi ha dues promocions amb el mateix programa: la 1, amb les jornades presencials el 18 de març i el 15 d'abril, i la 2, el 24 de març i el 29 d'abril. Totes dues acaben abans del canvi de corporació."
+      "Hi ha dues edicions amb el mateix programa: la 1/2027, amb les jornades presencials el 18 de març i el 15 d'abril, i la 2/2027, el 24 de març i el 29 d'abril. Totes dues acaben abans del canvi de corporació."
     ],
-    "tabs_label": "Promocions",
+    "tabs_label": "Edicions",
     "groups": [
       {
-        "name": "Promoció 1",
+        "name": "Edició 1/2027",
         "rows": [
           [
             "phase",
@@ -217,7 +217,7 @@
         ]
       },
       {
-        "name": "Promoció 2",
+        "name": "Edició 2/2027",
         "rows": [
           [
             "phase",

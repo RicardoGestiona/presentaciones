@@ -308,7 +308,6 @@ img { max-width: 100%; display: block; }
 /* Calendari de la fitxa: una fila per edició o promoció, amb el kick-off (si n'hi ha) i les jornades presencials.
    Cada data és una fulla de calendari: el mes a la franja i el dia a sota. */
 .d-dates { margin: 1.35rem 0 1.4rem; }
-.d-dates__head { margin: 0 0 .65rem; font-size: .85rem; font-weight: 500; color: var(--d-muted); }
 .d-dates__groups { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
 .d-dates__group { display: grid; grid-template-columns: 5.6rem 1fr; align-items: center; gap: .75rem; }
 .d-dates__name { font: 700 .85rem/1.2 var(--d-slab); color: var(--d-ink); }
