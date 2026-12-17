@@ -287,7 +287,7 @@ def section_titles(sections_html: str) -> list[tuple[str, str]]:
 
 
 def render_sheet(c: dict) -> str:
-    """Course sheet: the six fixed fields, in order. Teachers, kickoff days and the number of 2027 editions come from the rest of the dossier."""
+    """Course sheet: the six fixed fields, in order. Teachers and kickoff days come from the rest of the dossier."""
     sh = c["sheet"]
     names = c["teachers"].get("names", [])
     groups = schedule(c)
@@ -299,7 +299,7 @@ def render_sheet(c: dict) -> str:
               ("Estructura", structure),
               ("Places", sh.get("places")),
               ("Kick-off", kickoffs),
-              ("Edicions 2027", str(len(groups)))]
+              ("Perfil de l'alumnat", sh.get("profile"))]
     return "\n".join(f'            <div><dt>{k}</dt><dd>{v or PENDING}</dd></div>' for k, v in fields)
 
 

@@ -14,7 +14,8 @@
       "online": "2 sessions en línia (2h)",
       "onsite": "1 jornada presencial (4h)"
     },
-    "places": "12"
+    "places": "12",
+    "profile": "Usuaris administradors de Gestiona"
   },
   "context": [
     "Darrere de cada Gestiona que funciona bé hi ha una persona apoderada que el coneix a fons: qui hi té accés, què pot fer cada usuari, quins mòduls estan configurats i com. És una feina amb molta responsabilitat i que sovint s'aprèn sobre la marxa.",
