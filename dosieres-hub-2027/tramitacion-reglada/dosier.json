@@ -9,13 +9,14 @@
     "gestiona"
   ],
   "sheet": {
-    "direction": "",
+    "direction": "Javier García-Aráez",
     "structure": {
-      "online": "3 mòduls i 5 sessions en línia (1,5h)",
+      "online": "3 mòduls i 5 sessions en línia (2h)",
       "onsite": "2 jornades presencials (5h)"
     },
-    "places": "",
-    "profile": ""
+    "places": "12",
+    "profile": "Usuaris tramitadors, apoderats i tècnics de processos",
+    "duration": "50 hores"
   },
   "context": [
     "La tramitació reglada és una de les eines amb més impacte en la modernització d'una entitat. Definir per endavant fluxos, tasques, responsables i terminis redueix la variabilitat, reforça la seguretat jurídica i allibera temps de tasques repetitives per dedicar-lo al que aporta valor: l'anàlisi, el criteri tècnic i l'atenció a la ciutadania.",
@@ -47,14 +48,7 @@
   "teachers": {
     "intro": "El curs l'imparteix un equip d'especialistes en la plataforma Gestiona, amb àmplia experiència en la seva implantació, configuració i ús en l'àmbit de l'administració local.",
     "names": [
-      "Raúl Mestre",
-      "Elena Serrano",
-      "Javier García-Aráez",
-      "Leyre Martínez",
-      "Pablo Ferrer",
       "Raúl Argente",
-      "José Manuel Juan",
-      "Pablo Puértolas",
       "Miguel Ángel Larraga",
       "Mónica Gálvez"
     ]
@@ -145,7 +139,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [
@@ -155,25 +149,25 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 2.</strong> Circuit de resolució"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 3.</strong> Tramitació reglada"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 4.</strong> Resolució de dubtes"
           ],
           [
@@ -206,7 +200,7 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Kick off.</strong> Presentació del programa: desenvolupament, metodologia i calendari."
           ],
           [
@@ -216,25 +210,25 @@
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 1.</strong> Tràmits externs intel·ligents"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 2.</strong> Circuit de resolució"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 3.</strong> Tramitació reglada"
           ],
           [
             "row",
             "<span class=\"pendent\">[PENDENT: data]</span>",
-            "08:00 – 09:30 h",
+            "08:00 – 10:00 h",
             "<strong>Taller 4.</strong> Resolució de dubtes"
           ],
           [
@@ -267,7 +261,7 @@
     "schedule": [
       [
         "Sessions en línia",
-        "De 08:00 a 09:30 h"
+        "De 08:00 a 10:00 h"
       ],
       [
         "Sessions presencials",
