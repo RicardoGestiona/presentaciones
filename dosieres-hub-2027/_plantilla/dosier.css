@@ -96,6 +96,8 @@ img { max-width: 100%; display: block; }
 }
 .d-summary__facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.1rem 2.5rem; }
 .d-summary__facts div { min-width: 0; }
+/* Last fact alone in its row (odd count) takes the full width instead of leaving an empty cell. */
+.d-summary__facts div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .d-summary__facts dt { font-size: .85rem; color: var(--d-muted); margin-bottom: .2rem; }
 .d-summary__facts dd { margin: 0; font-weight: 500; line-height: 1.4; }
 

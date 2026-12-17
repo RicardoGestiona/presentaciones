@@ -15,7 +15,7 @@
       "onsite": "1 taller presencial (4h)"
     },
     "places": "12",
-    "profile": "Usuaris administradors de DRAGOnline o amb permisos al mòdul Documents personalitzats"
+    "profile": "Administradors de DRAGOnline o amb permisos al mòdul Documents personalitzats"
   },
   "context": [
     "Moltes policies locals encara redacten les actes en Word, o fan servir DRAGOnline només per guardar-hi fitxers. Es pot fer molt més: el mòdul <em>Actas y Diligencias</em> permet reproduir els vostres models propis i omplir-los durant l'actuació, des del mòbil o la tauleta.",
