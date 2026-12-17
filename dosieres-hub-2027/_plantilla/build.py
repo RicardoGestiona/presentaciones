@@ -243,13 +243,17 @@ def pilot_line(c: dict, indent: str = "        ") -> str:
             f'<a href="{p["url"]}" target="_blank" rel="noopener">{p["link_text"]}<span aria-hidden="true"> →</span></a></span></p>')
 
 
+DOTS = '<span class="d-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>'
+
+
 def soon_card(c: dict) -> str:
-    """Catalog card while dates are pending: no dates block, only a discreet pilot link (if any)."""
+    """Catalog card while dates are pending: "Pròximament" with animated dots and, if any, a discreet pilot link."""
     p = c.get("pilot")
-    if not p:
-        return ""
-    return (f'<p class="d-pilot-link"><a href="{p["url"]}" target="_blank" rel="noopener">'
-            f'{p["question"]}<span aria-hidden="true"> →</span></a></p>')
+    link = (f'\n                <p class="d-pilot-link"><a href="{p["url"]}" target="_blank" rel="noopener">'
+            f'{p["question"]}<span aria-hidden="true"> →</span></a></p>') if p else ""
+    return f"""<div class="d-soon-card">
+                <p class="d-soon-card__title">{SOON}{DOTS}</p>{link}
+            </div>"""
 
 
 def render_soon_calendar(c: dict) -> str:
