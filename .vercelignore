@@ -3,3 +3,6 @@
 **/*.py
 **/.tools
 **/.venv
+
+# Local Next.js app, not part of the static site
+generador
