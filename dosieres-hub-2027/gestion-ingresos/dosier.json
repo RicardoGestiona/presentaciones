@@ -9,13 +9,13 @@
     "gestiona"
   ],
   "sheet": {
-    "direction": "",
+    "direction": "Leyre Martínez",
     "structure": {
-      "online": "1 curs a l'Academy i 2 sessions en línia (2h)",
+      "online": "2 sessions en línia (2h)",
       "onsite": "1 jornada presencial (3h)"
     },
-    "places": "",
-    "profile": ""
+    "places": "12",
+    "profile": "Personal administratiu de tresoreria, gestió tributària o comptabilitat"
   },
   "context": [
     "Cobrar una taxa o un preu públic hauria de ser tan senzill per a la ciutadania com per a l'ajuntament. El mòdul de gestió d'ingressos de Gestiona ho fa possible: des de la configuració de cada ingrés fins al pagament a través de la passarel·la.",
