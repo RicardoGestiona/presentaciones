@@ -9,13 +9,14 @@
     "gestiona"
   ],
   "sheet": {
-    "direction": "",
+    "direction": "Raúl Mestre",
     "structure": {
-      "online": "2 cursos a l'Academy i 2 sessions en línia (2h)",
-      "onsite": "1 jornada presencial (7h)"
+      "online": "2 sessions en línia (2h)",
+      "onsite": "2 sessions presencials (4h)"
     },
     "places": "",
-    "profile": ""
+    "profile": "Usuaris de les àrees d'intervenció, comptabilitat i tresoreria",
+    "duration": "40 hores"
   },
   "context": [
     "Subvencions, ajudes, contractes, processos de selecció… Els expedients amb despesa són una part molt important del catàleg de procediments de qualsevol entitat, i la seva tramitació forma part del dia a dia de l'àrea econòmica i de la intervenció.",
@@ -50,12 +51,12 @@
     "intro": "El curs l'imparteixen especialistes en l'àrea econòmica de Gestiona.",
     "names": [
       "Elena Serrano",
-      "Raúl Mestre"
+      "Leyre Martínez"
     ]
   },
   "methodology": {
     "title": "Metodologia híbrida",
-    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i una jornada presencial de pràctiques per equips.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Dos cursos al vostre ritme, amb tutoria si la necessiteu: sis hores sobre el mòdul d'Hacienda Local i els circuits de resolució amb despesa, i tres hores sobre l'aplicació de factures.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre Hacienda Local i l'abast del mòdul de control intern, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Jornada presencial</h3>\n    <p>Set hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Mòdul d'Hacienda Local</strong> (2 hores).</li>\n        <li><strong>Configuració i tramitació d'expedients amb despesa</strong> (3 hores).</li>\n        <li><strong>Casos d'ús de tramitació de factures</strong> (2 hores).</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és l'ús dels circuits de resolució amb despesa i de l'aplicació de factures. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
+    "html": "    <p>El curs combina contingut teòric a l'Academy, un taller en línia i dues sessions presencials de pràctiques per equips.</p>\n\n    <h3 class=\"d-subtitle\">Cursos a l'Academy</h3>\n    <p>Dos cursos al vostre ritme, amb tutoria si la necessiteu: sis hores sobre el mòdul d'Hacienda Local i els circuits de resolució amb despesa, i tres hores sobre l'aplicació de factures.</p>\n\n    <h3 class=\"d-subtitle\">Taller en línia</h3>\n    <p>Dues hores per videoconferència sobre Hacienda Local i l'abast del mòdul de control intern, amb temps per a preguntes.</p>\n\n    <h3 class=\"d-subtitle\">Sessions presencials</h3>\n    <p>Dues sessions de quatre hores al Hub de Lleida, en grups de tres o quatre persones amb monitors i pantalles:</p>\n    <ul class=\"d-checks\">\n        <li><strong>Sessió 1:</strong> mòdul d'Hacienda Local i configuració d'expedients amb despesa (4 hores).</li>\n        <li><strong>Sessió 2:</strong> tramitació d'expedients amb despesa i casos d'ús de tramitació de factures (4 hores).</li>\n    </ul>\n\n    <h3 class=\"d-subtitle\">Avaluació</h3>\n    <p>L'evidència d'aprenentatge és l'ús dels circuits de resolució amb despesa i de l'aplicació de factures. <span class=\"pendent\">[PENDENT: definir els instruments d'avaluació]</span></p>"
   },
   "modules": {
     "items": [
@@ -81,10 +82,10 @@
         ]
       },
       {
-        "kicker": "Jornada presencial · 7 h",
+        "kicker": "Sessions presencials · 2 × 4 h",
         "title": "Pràctiques d'expedients amb despesa i factures",
         "paragraphs": [
-          "Dues hores dedicades al mòdul d'Hacienda Local, tres a configurar i tramitar expedients amb despesa i dues als casos d'ús de tramitació de factures."
+          "La primera sessió es dedica al mòdul d'Hacienda Local i a configurar expedients amb despesa; la segona, a tramitar-los i als casos d'ús de tramitació de factures."
         ]
       }
     ]
@@ -106,15 +107,15 @@
         "text": "Dues hores sobre Hacienda Local i l'abast del control intern."
       },
       {
-        "title": "Jornada presencial al Hub",
-        "text": "Set hores de pràctiques per equips: Hacienda Local, expedients amb despesa i factures.",
+        "title": "Sessions presencials al Hub",
+        "text": "Dues sessions de quatre hores de pràctiques per equips: Hacienda Local, expedients amb despesa i factures.",
         "onsite": true
       }
     ]
   },
   "calendar": {
     "intro": [
-      "Hi ha 2 edicions amb el mateix programa. La jornada presencial al Hub és el 4 de març o el 6 de maig: trieu la que us vagi millor."
+      "Hi ha 2 edicions amb el mateix programa. La primera sessió presencial al Hub és el 4 de març (edició 1) o el 6 de maig (edició 2): trieu la que us vagi millor."
     ],
     "tabs_label": "Edicions",
     "groups": [
@@ -144,7 +145,7 @@
           ],
           [
             "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Abans de les sessions presencials · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller en línia.</strong> Hacienda Local i abast del control intern"
           ],
@@ -156,8 +157,14 @@
           [
             "row",
             "Dijous 04/03/2027",
-            "7 hores",
-            "<strong>Jornada presencial.</strong> Hacienda Local, expedients amb despesa i factures"
+            "4 hores",
+            "<strong>Sessió 1.</strong> Hacienda Local i configuració d'expedients amb despesa"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "4 hores",
+            "<strong>Sessió 2.</strong> Tramitació d'expedients amb despesa i factures"
           ]
         ]
       },
@@ -187,7 +194,7 @@
           ],
           [
             "row",
-            "Abans de la jornada · <span class=\"pendent\">[PENDENT: data]</span>",
+            "Abans de les sessions presencials · <span class=\"pendent\">[PENDENT: data]</span>",
             "2 hores",
             "<strong>Taller en línia.</strong> Hacienda Local i abast del control intern"
           ],
@@ -199,8 +206,14 @@
           [
             "row",
             "Dijous 06/05/2027",
-            "7 hores",
-            "<strong>Jornada presencial.</strong> Hacienda Local, expedients amb despesa i factures"
+            "4 hores",
+            "<strong>Sessió 1.</strong> Hacienda Local i configuració d'expedients amb despesa"
+          ],
+          [
+            "row",
+            "<span class=\"pendent\">[PENDENT: data]</span>",
+            "4 hores",
+            "<strong>Sessió 2.</strong> Tramitació d'expedients amb despesa i factures"
           ]
         ]
       }
@@ -217,8 +230,8 @@
         "2 hores · <span class=\"pendent\">[PENDENT: dia i hora]</span>"
       ],
       [
-        "Jornada presencial",
-        "7 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
+        "Sessions presencials",
+        "2 × 4 hores · <span class=\"pendent\">[PENDENT: horari]</span>"
       ]
     ]
   }
