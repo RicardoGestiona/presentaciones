@@ -227,33 +227,20 @@ def soon_sessions(c: dict) -> list[list[str]]:
     return c["calendar"].get("sessions", [])
 
 
-PILOT_ARROW = ('<svg class="d-pilot__arrow" aria-hidden="true" focusable="false" viewBox="0 0 120 60">'
-               '<path d="M4 44c30 14 70 10 104-28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'
-               '<path d="M92 14l17 1-3 17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>')
-
-
-def pilot_block(c: dict, indent: str = "    ") -> str:
-    """Call to join as a pilot entity, styled like the product flyer (pilot: question, title, link_text, url).
-    Used on the course page, with a QR code to the form."""
+def pilot_line(c: dict, indent: str = "        ") -> str:
+    """Discreet pilot call for the course page (pilot: question, link_text, url); print adds a small QR."""
     p = c.get("pilot")
     if not p:
         return ""
-    link = (f'<a class="d-pilot__cta" href="{p["url"]}" target="_blank" rel="noopener">'
-            f'{p["link_text"]}<span aria-hidden="true"> →</span></a>')
     qr = ""
     if segno is not None:
         code = segno.make(p["url"], error="m").svg_inline(scale=4, border=0, dark="#2f3031", omitsize=True,
                                                          svgclass="d-pilot__code")
-        qr = f'{PILOT_ARROW}<a class="d-pilot__qr" href="{p["url"]}" target="_blank" rel="noopener" aria-label="{p["link_text"]}">{code}</a>'
+        qr = f'<span class="d-pilot__qr d-print-only">{code}</span>'
     else:
         log("qr_skipped", course=c["slug"], reason="segno not installed", target="pilot")
-    return f"""{indent}<aside class="d-pilot" aria-label="{p["question"]}">
-{indent}    <div class="d-pilot__body">
-{indent}        <p class="d-pilot__question">{p["question"]}</p>
-{indent}        <p class="d-pilot__title">{p["title"]}</p>
-{indent}        {link}
-{indent}    </div>{qr}
-{indent}</aside>"""
+    return (f'{indent}<p class="d-pilot">{qr}<span>{p["question"]} '
+            f'<a href="{p["url"]}" target="_blank" rel="noopener">{p["link_text"]}<span aria-hidden="true"> →</span></a></span></p>')
 
 
 def soon_card(c: dict) -> str:
@@ -281,9 +268,9 @@ def render_soon_calendar(c: dict) -> str:
     body = f"""    <div class="d-soon">
         <p class="d-soon__head"><span class="d-soon__title">{SOON}</span><span class="d-soon__note">Dates per anunciar</span></p>
 {text}
+{pilot_line(c)}
     </div>
-{table}
-{pilot_block(c)}"""
+{table}"""
     return section("calendari", cal.get("title", "Calendari de sessions"), body)
 
 

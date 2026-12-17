@@ -182,7 +182,6 @@
   },
   "pilot": {
     "question": "Vols sumar-te com a entitat pilot?",
-    "title": "Fes que la teva entitat <em>sigui pionera!</em>",
     "link_text": "Proposa la teva entitat",
     "url": "https://forms.cloud.microsoft/e/r7bJERTn7d?origin=QRCode"
   }
