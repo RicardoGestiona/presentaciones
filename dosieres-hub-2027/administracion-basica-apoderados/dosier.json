@@ -192,9 +192,10 @@
       }
     ]
   },
+  "enrolment_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUQjRWTjU1NjlUT0ZITldWMFY1MjA0OVQzTSQlQCN0PWcu&origin=lprLink&route=shorturl",
   "info": {
     "enrolment": [
-      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>."
+      "La inscripció es fa a través d'aquest <a href=\"https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUQjRWTjU1NjlUT0ZITldWMFY1MjA0OVQzTSQlQCN0PWcu&amp;origin=lprLink&amp;route=shorturl\" target=\"_blank\" rel=\"noopener\">formulari d'inscripció</a>."
     ],
     "schedule": [
       [

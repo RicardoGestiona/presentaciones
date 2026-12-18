@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import html
 import json
 import re
 import unicodedata
@@ -114,7 +115,6 @@ def render_letter(c: dict, hub: dict) -> str:
         <div class="d-portrait" data-name="Mireia Puig" aria-hidden="true"></div>
         <p class="d-letter__who"><span class="d-letter__name">Mireia Puig</span><span class="d-letter__role">Directora del Hub de Transformació Digital d'ecityclic</span></p>
     </div>
-    <p class="pendent">[PENDENT: validar el text amb Mireia Puig i afegir-ne la foto]</p>
     <div class="d-letter__body">
         <h3 class="d-subtitle">{hub["title"]}</h3>
 {hub_body}
@@ -240,7 +240,7 @@ def pilot_line(c: dict, indent: str = "        ") -> str:
     else:
         log("qr_skipped", course=c["slug"], reason="segno not installed", target="pilot")
     return (f'{indent}<p class="d-pilot">{qr}<span>{p["question"]} '
-            f'<a href="{p["url"]}" target="_blank" rel="noopener">{p["link_text"]}<span aria-hidden="true"> →</span></a></span></p>')
+            f'<a href="{html.escape(p["url"])}" target="_blank" rel="noopener">{p["link_text"]}<span aria-hidden="true"> →</span></a></span></p>')
 
 
 DOTS = '<span class="d-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>'
@@ -249,7 +249,7 @@ DOTS = '<span class="d-dots" aria-hidden="true"><span>.</span><span>.</span><spa
 def soon_card(c: dict) -> str:
     """Catalog card while dates are pending: "Pròximament" with animated dots and, if any, a discreet pilot link."""
     p = c.get("pilot")
-    link = (f'\n                <p class="d-pilot-link"><a href="{p["url"]}" target="_blank" rel="noopener">'
+    link = (f'\n                <p class="d-pilot-link"><a href="{html.escape(p["url"])}" target="_blank" rel="noopener">'
             f'{p["question"]}<span aria-hidden="true"> →</span></a></p>') if p else ""
     return f"""<div class="d-soon-card">
                 <p class="d-soon-card__title">{SOON}{DOTS}</p>{link}
@@ -311,6 +311,12 @@ HUB_URL = "https://www.ecityclic.com/ca/hub-de-transformacio-digital-lleida"
 
 def enrolment_url(c: dict) -> str:
     return c.get("enrolment_url", "")
+
+
+def enrolment_cta(c: dict) -> str:
+    """Attributes of the "Inscriu-te" button: the form in a new tab, or the practical information while it is pending."""
+    url = enrolment_url(c)
+    return f'href="{html.escape(url)}" target="_blank" rel="noopener"' if url else 'href="#informacio"'
 
 
 def render_qr(c: dict) -> str:
@@ -442,7 +448,7 @@ def render_course(c: dict, bios: dict, hub: dict, pages: dict[str, int] | None =
 <nav class="d-nav" aria-label="Capítols del dossier">
     <p class="d-nav__label">En aquest dossier</p>
     <ol data-nav></ol>
-    <a class="d-nav__cta" href="{enrolment_url(c) or '#informacio'}">Inscriu-te</a>
+    <a class="d-nav__cta" {enrolment_cta(c)}>Inscriu-te</a>
     <a class="d-nav__pdf" href="{c["slug"]}.pdf" download><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 2v8m0 0L4.5 6.5M8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarrega el dossier en PDF</a>
 </nav>
 

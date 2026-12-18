@@ -33,4 +33,6 @@ Tots els programes anomenen els grups del calendari «Edició n/2027», numerats
 
 ## Programes sense dates («Pròximament»)
 
+L'enllaç d'inscripció va a `enrolment_url` del `dosier.json` (botó «Inscriu-te» i codis QR del PDF) i a `info.enrolment` (text, amb `&amp;`). Sense ell, el botó porta a «Informació d'interès» i els QR, a la web del Hub amb un avís «[PENDENT]».
+
 Si un programa encara no té dates, posa `"coming_soon": true` al `dosier.json` i deixa `calendar.groups` buit. La targeta del catàleg mostra «Pròximament» amb punts suspensius animats en comptes de les dates. La secció de calendari mostra una nota (`calendar.intro`) i la taula de sessions sense data, a partir de `calendar.sessions` (`[modalitat, descripció]` per sessió). A la portada surt una etiqueta i, a la fitxa, el kick-off surt com «Pròximament». Amb el bloc opcional `pilot` (`question`, `link_text`, `url`), la targeta i la nota del calendari mostren un enllaç discret per sumar-se com a entitat pilot (al PDF, amb un QR petit).

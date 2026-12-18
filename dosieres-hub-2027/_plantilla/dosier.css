@@ -185,7 +185,7 @@ img { max-width: 100%; display: block; }
 .d-letter__role { color: var(--d-muted); }
 .d-letter__body > p:first-child { font-size: 1.2rem; line-height: 1.6; }
 .d-letter .d-subtitle { margin-top: 2.5rem; }
-.d-letter .d-letter__head + .pendent + .d-letter__body .d-subtitle { margin-top: 1.5rem; }
+.d-letter .d-letter__head + .d-letter__body .d-subtitle { margin-top: 1.5rem; }
 /* Els tres valors del Hub */
 .d-values { display: grid; grid-template-columns: 1fr; gap: .75rem; margin: 1.5rem 0 0; }
 @media (min-width: 46rem) { .d-values { grid-template-columns: repeat(3, 1fr); } }

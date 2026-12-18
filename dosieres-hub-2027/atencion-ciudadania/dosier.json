@@ -271,9 +271,10 @@
       }
     ]
   },
+  "enrolment_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUM0wyTzZPRk9BSlkzRUVTNkxZVlAzRk44UCQlQCN0PWcu&origin=lprLink&route=shorturl",
   "info": {
     "enrolment": [
-      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "La inscripció es fa a través d'aquest <a href=\"https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUM0wyTzZPRk9BSlkzRUVTNkxZVlAzRk44UCQlQCN0PWcu&amp;origin=lprLink&amp;route=shorturl\" target=\"_blank\" rel=\"noopener\">formulari d'inscripció</a>.",
       "Els cursos i els tallers en línia es fan des de l'Academy de Gestiona (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>)."
     ],
     "schedule": [

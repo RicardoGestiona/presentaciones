@@ -253,9 +253,10 @@
     ],
     "tabs_label": "Edicions"
   },
+  "enrolment_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUNVM0MjlISE1VSEZSS0o0VFMzTUJORDdBRyQlQCN0PWcu&origin=lprLink&route=shorturl",
   "info": {
     "enrolment": [
-      "La inscripció es fa a través d'aquest formulari: <span class=\"pendent\">[PENDENT: enllaç d'inscripció]</span>.",
+      "La inscripció es fa a través d'aquest <a href=\"https://forms.cloud.microsoft/pages/responsepage.aspx?id=U5FaI2jDvE2buXd_A2opWT1gSspqFvNGiNnw01Z8RJtUNVM0MjlISE1VSEZSS0o0VFMzTUJORDdBRyQlQCN0PWcu&amp;origin=lprLink&amp;route=shorturl\" target=\"_blank\" rel=\"noopener\">formulari d'inscripció</a>.",
       "Els alumnes tindran accés a un pla d'aprenentatge específic a l'entorn de teleformació d'esPublico (<a href=\"https://espublico.gestiona.academy\">espublico.gestiona.academy</a>), de manera il·limitada, excepte en el cas d'aquells que per qualsevol motiu causin baixa o abandonin el programa."
     ],
     "schedule": [
