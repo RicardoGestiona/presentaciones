@@ -4,6 +4,10 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": ".",
+  "redirects": [
+    { "source": "/dosieres-hub-2027", "destination": "https://hub-formacio-2027.vercel.app/", "permanent": true },
+    { "source": "/dosieres-hub-2027/(.*)", "destination": "https://hub-formacio-2027.vercel.app/$1", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/$1" }
   ],
